@@ -44,7 +44,7 @@ TARGET_SPECIES = 5
 # --- Main Execution ---
 async def run_evolution():
     # 1. Initialize API and Core Tools (Required for both new runs and rehydrated runs)
-    llm_client = LLM(model_name=QWEN_MODEL_NAME, base_url=BASE_URL) 
+    llm_client = LLM(model_name=GEMMA_MODEL_NAME, base_url=BASE_URL) 
     fitness_evaluator = Fitness(llm=llm_client, use_reasoning=False)
     mutator = Mutator(breeder_llm_client=llm_client)
     dataset_manager = StepGameManager()
