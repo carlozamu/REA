@@ -4,11 +4,11 @@
 
 📊 Generation 0 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA initialized in 3.11s. with 11.11% accuracy and 9.44 fitness.
+ERA initialized in 2.96s. with 31.11% accuracy and 30.89 fitness.
 
 ------------------------------
 
@@ -16,7 +16,7 @@ ERA initialized in 3.11s. with 11.11% accuracy and 9.44 fitness.
 
 🧬 Speciating and Breeding Generation 1...
 
-⏱️ Breeding completed in 1.51 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 2.03 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 1: 1
 
@@ -25,32 +25,32 @@ ERA initialized in 3.11s. with 11.11% accuracy and 9.44 fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 1 Report
-**Active Species:** 2 | **Global Best Fitness:** 17.7778
+**Active Species:** 2 | **Global Best Fitness:** 32.2222
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 6.82% | Best Fit: 17.7778   | 87.91s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 32.22% / Avg Acc: 12.64% | Best Fit: 32.2222   | 45.20s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `0` | 1 | 0 | 16 | 10.0000 | 8.9236 | 11.1111 | 10.2778 |
-| `1` | 0 | 0 | 34 | 17.7778 | 6.8339 | 17.7778 | 6.8316 |
+| `0` | 1 | 0 | 14 | 31.1111 | 30.9068 | 31.1111 | 31.1111 |
+| `1` | 0 | 0 | 36 | 32.2222 | 12.1296 | 32.2222 | 12.1296 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `0` Champion
-- **Genome ID:** `a2a0107f-179b-4e85-8062-4e2ade6d7c3f`
-- **Fitness:** 10.0000
-- **Accuracy:** 11.1111
+- **Genome ID:** `2f8aaa74-43f3-48ed-b062-e3b0a3e35b1b`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
@@ -59,13 +59,13 @@ ERA initialized in 3.11s. with 11.11% accuracy and 9.44 fitness.
 <br>
 
 #### Species `1` Champion
-- **Genome ID:** `b7d7ad80-8949-4ca0-9083-383e8f829c58`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+- **Genome ID:** `b2a6c111-e275-45a7-b62e-275923c4430e`
+- **Fitness:** 32.2222
+- **Accuracy:** 32.2222
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
@@ -73,19 +73,19 @@ ERA initialized in 3.11s. with 11.11% accuracy and 9.44 fitness.
 ====================================================================
 📊 Generation 1 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 87.91s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 45.20s. with 32.22% accuracy, 32.22 best fitness.
 
-⏱️ Generation 1 completed in 89.42 seconds.
+⏱️ Generation 1 completed in 47.23 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 2...
 
-⏱️ Breeding completed in 2.43 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 1.75 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 2: 2
 
@@ -94,35 +94,35 @@ ERA run in 87.91s. with 17.78% accuracy, 17.78 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 2 Report
-**Active Species:** 1 | **Global Best Fitness:** 17.7778
+**Active Species:** 1 | **Global Best Fitness:** 32.2222
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 9.30% | Best Fit: 17.7778   | 146.59s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 32.22% / Avg Acc: 10.41% | Best Fit: 32.2222   | 43.50s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 1 | 0 | 50 | 17.7778 | 10.6499 | 17.7778 | 10.7556 |
+| `1` | 1 | 0 | 50 | 32.2222 | 14.9289 | 32.2222 | 14.9333 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `fc9570a1-c1d8-4670-a824-07b733019be7`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+- **Genome ID:** `e59a20a4-1097-4568-a4ce-4b8f58810be7`
+- **Fitness:** 32.2222
+- **Accuracy:** 32.2222
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
@@ -130,19 +130,19 @@ ERA run in 87.91s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 2 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 146.59s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 43.50s. with 32.22% accuracy, 32.22 best fitness.
 
-⏱️ Generation 2 completed in 149.02 seconds.
+⏱️ Generation 2 completed in 45.25 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 3...
 
-⏱️ Breeding completed in 3.33 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 2.32 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 3: 1
 
@@ -151,36 +151,35 @@ ERA run in 146.59s. with 17.78% accuracy, 17.78 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 3 Report
-**Active Species:** 1 | **Global Best Fitness:** 17.7778
+**Active Species:** 1 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 8.62% | Best Fit: 17.7778   | 160.62s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.68% | Best Fit: 33.3333   | 121.26s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 2 | 1 | 50 | 17.7778 | 10.8162 | 17.7778 | 10.9344 |
+| `1` | 2 | 1 | 50 | 33.3333 | 18.9189 | 33.3333 | 18.9333 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `f8fa7dd8-cee2-4892-a766-0244a4e8f1fe`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `eb77ffb1-4238-4543-bcfe-a0007e9f74dd`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
@@ -188,19 +187,19 @@ ERA run in 146.59s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 3 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 160.62s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 121.26s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 3 completed in 163.96 seconds.
+⏱️ Generation 3 completed in 123.58 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 4...
 
-⏱️ Breeding completed in 3.33 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 1.96 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 4: 1
 
@@ -209,48 +208,50 @@ ERA run in 160.62s. with 17.78% accuracy, 17.78 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 4 Report
-**Active Species:** 2 | **Global Best Fitness:** 17.7778
+**Active Species:** 2 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 10.24% | Best Fit: 17.7778   | 164.26s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.40% | Best Fit: 33.3333   | 156.51s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `0` | 2 | 1 | 1 | 14.4444 | 14.4444 | 14.4444 | 14.4444 |
-| `1` | 3 | 2 | 49 | 17.7778 | 12.0235 | 17.7778 | 12.1542 |
+| `1` | 3 | 0 | 47 | 33.3333 | 20.8988 | 33.3333 | 20.8983 |
+| `2` | 0 | 0 | 3 | 18.5674 | 12.7632 | 21.1111 | 14.4444 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `0` Champion
-- **Genome ID:** `3b05cd04-ebc6-4321-b4ba-1ada283c0ac3`
-- **Fitness:** 14.4444
-- **Accuracy:** 14.4444
+#### Species `1` Champion
+- **Genome ID:** `f15a755c-6625-4bef-9f40-6b5f49685b26`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relation label. Select the most appropriate label from the provided options and provide the final answer using exactly one word.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
-#### Species `1` Champion
-- **Genome ID:** `b47588bb-f419-4efe-b563-6f6b72c590d0`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `2` Champion
+- **Genome ID:** `13f00aee-5d40-49b9-8ed1-32d3b83a8bae`
+- **Fitness:** 18.5674
+- **Accuracy:** 21.1111
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 2: Node 2** *(Waits for: 1)* -> Determine the boundaries of the task to be performed.
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
@@ -258,19 +259,19 @@ ERA run in 160.62s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 4 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 164.26s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 156.51s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 4 completed in 167.59 seconds.
+⏱️ Generation 4 completed in 158.47 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 5...
 
-⏱️ Breeding completed in 2.21 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 1.87 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 5: 2
 
@@ -279,62 +280,62 @@ ERA run in 164.26s. with 17.78% accuracy, 17.78 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 5 Report
-**Active Species:** 3 | **Global Best Fitness:** 17.7778
+**Active Species:** 3 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 9.42% | Best Fit: 17.7778   | 193.79s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.82% | Best Fit: 33.3333   | 234.84s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 4 | 3 | 31 | 17.7778 | 12.4021 | 17.7778 | 12.4014 |
-| `2` | 0 | 0 | 18 | 13.3333 | 10.0617 | 13.3333 | 10.0617 |
-| `3` | 0 | 0 | 1 | 4.7222 | 4.7222 | 5.5556 | 5.5556 |
+| `0` | 2 | 1 | 10 | 30.0000 | 18.2222 | 30.0000 | 18.2222 |
+| `1` | 4 | 1 | 23 | 33.3333 | 22.4655 | 33.3333 | 22.4638 |
+| `2` | 1 | 0 | 17 | 18.4444 | 13.4149 | 21.1111 | 15.2941 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `acea3728-92fd-4cd7-90f8-a8e0164db900`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+#### Species `0` Champion
+- **Genome ID:** `c41d57f6-506b-4766-9b4f-fd68cfa7f9f3`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `e28043a2-3e75-494a-baa0-ebc86650e2a3`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `4de61cec-67f3-4fd9-b1aa-18e6d21243d5`
-- **Fitness:** 13.3333
-- **Accuracy:** 13.3333
-- **Topology:** 1 Nodes, 0 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relation label. Select the most appropriate label from the provided options and provide the final answer using exactly one word.
-
-<br>
-
-#### Species `3` Champion
-- **Genome ID:** `f1402b70-9ec6-4f5a-ac58-cfe47ca0f9c6`
-- **Fitness:** 4.7222
-- **Accuracy:** 5.5556
+- **Genome ID:** `53f887e1-41a4-4062-9d37-4ee5f07fa5cb`
+- **Fitness:** 18.4444
+- **Accuracy:** 21.1111
 - **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the location or position of the variables within the context.
-> **Step 3: Node 3** *(Waits for: 4)* -> Analyze the information to identify the spatial relationship between the entities.
-> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Classify the identified spatial relationship using exactly one word.
+> **Step 2: Node 2** *(Waits for: 1)* -> Determine the boundaries of the task to be performed.
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
@@ -342,19 +343,19 @@ ERA run in 164.26s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 5 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 193.79s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 234.84s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 5 completed in 196.00 seconds.
+⏱️ Generation 5 completed in 236.71 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 6...
 
-⏱️ Breeding completed in 2.35 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 2.49 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 6: 3
 
@@ -363,63 +364,74 @@ ERA run in 193.79s. with 17.78% accuracy, 17.78 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 6 Report
-**Active Species:** 3 | **Global Best Fitness:** 17.7778
+**Active Species:** 4 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 8.16% | Best Fit: 17.7778   | 231.72s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 11.08% | Best Fit: 33.3333   | 211.45s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 5 | 4 | 28 | 17.7778 | 12.1293 | 17.7778 | 12.1825 |
-| `2` | 1 | 0 | 14 | 14.4444 | 10.7944 | 14.4444 | 10.7937 |
-| `3` | 1 | 0 | 8 | 4.7222 | 1.8969 | 5.5556 | 2.2287 |
+| `0` | 3 | 2 | 6 | 30.0000 | 17.4091 | 30.0000 | 17.4074 |
+| `1` | 5 | 2 | 25 | 33.3333 | 16.9794 | 33.3333 | 16.9778 |
+| `2` | 2 | 1 | 11 | 18.4444 | 11.8366 | 21.1111 | 13.6364 |
+| `3` | 0 | 0 | 8 | 25.5556 | 11.2525 | 25.5556 | 11.2500 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `faf9d26e-e05f-4086-bc7f-86ba05c9227a`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `6bb58675-b99d-4374-b72c-a4e34d4ec3ad`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `9383edbc-7cd9-4022-bd73-e3aff0a422b4`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `accccad0-f528-41e7-b80a-608ae420ec5c`
-- **Fitness:** 14.4444
-- **Accuracy:** 14.4444
-- **Topology:** 1 Nodes, 0 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relation label. Select the most appropriate label from the provided options and provide the final answer using exactly one word.
-
-<br>
-
-#### Species `3` Champion
-- **Genome ID:** `9c04c69d-4475-4151-8f62-3d1adade33be`
-- **Fitness:** 4.7222
-- **Accuracy:** 5.5556
+- **Genome ID:** `8ff7e11d-5459-401a-b3c6-8a7ad76c8f6c`
+- **Fitness:** 18.4444
+- **Accuracy:** 21.1111
 - **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 4** *(Waits for: 1)* -> Identify the location or position of each variable within the given context.
-> **Step 3: Node 3** *(Waits for: 4)* -> Analyze the information to identify the spatial relationship between the entities.
-> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Classify the identified spatial relationship using exactly one word.
+> **Step 2: Node 2** *(Waits for: 1)* -> Determine the boundaries of the task to be performed.
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
+
+<br>
+
+#### Species `3` Champion
+- **Genome ID:** `7a7b5488-10fa-437a-a580-e2ad15964dfc`
+- **Fitness:** 25.5556
+- **Accuracy:** 25.5556
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> State the spatial relation and answer with exactly one word.
 
 <br>
 
@@ -427,135 +439,135 @@ ERA run in 193.79s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 6 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 231.72s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 211.45s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 6 completed in 234.08 seconds.
+⏱️ Generation 6 completed in 213.94 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 7...
 
-⏱️ Breeding completed in 2.43 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 2.87 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 7: 3
+📊 Active Species count for generation 7: 4
 
-🌡️ Current Compatibility Threshold: 0.56
+🌡️ Current Compatibility Threshold: 0.53
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 7 Report
-**Active Species:** 7 | **Global Best Fitness:** 17.7778
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 17.78% / Avg Acc: 9.57% | Best Fit: 17.7778   | 159.89s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.87% | Best Fit: 33.3333   | 200.53s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 6 | 5 | 15 | 17.7778 | 12.8896 | 17.7778 | 12.8889 |
-| `2` | 2 | 0 | 24 | 15.5556 | 10.5093 | 15.5556 | 10.5093 |
-| `3` | 2 | 1 | 3 | 4.7222 | 1.5807 | 5.5556 | 1.8519 |
-| `4` | 0 | 0 | 3 | 17.7778 | 14.8148 | 17.7778 | 14.8148 |
-| `5` | 0 | 0 | 2 | 17.7778 | 15.9722 | 17.7778 | 17.2222 |
-| `6` | 0 | 0 | 2 | 6.6667 | 6.1111 | 6.6667 | 6.1111 |
-| `7` | 0 | 0 | 1 | 6.6667 | 6.6667 | 6.6667 | 6.6667 |
+| `0` | 4 | 3 | 2 | 6.6667 | 6.1111 | 6.6667 | 6.1111 |
+| `1` | 6 | 3 | 14 | 33.3333 | 32.3810 | 33.3333 | 32.3810 |
+| `2` | 3 | 2 | 6 | 18.4444 | 13.8924 | 21.1111 | 15.5556 |
+| `3` | 1 | 0 | 22 | 31.1111 | 19.4458 | 31.1111 | 19.4444 |
+| `4` | 0 | 0 | 2 | 13.3333 | 11.1111 | 13.3333 | 11.1111 |
+| `5` | 0 | 0 | 3 | 15.5547 | 10.1938 | 15.5556 | 10.7407 |
+| `6` | 0 | 0 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `ed3742b8-69fa-4e90-8cd6-4cb02493d52c`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+#### Species `0` Champion
+- **Genome ID:** `077dad64-6ba9-442a-ad5d-46105f578a22`
+- **Fitness:** 6.6667
+- **Accuracy:** 6.6667
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What single word signifies the final outcome?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `81b22fe4-4471-42af-b11a-0088eb8f905b`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `6a007c30-a6ab-4bb3-8f87-cce27bbe7d8c`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 1 Nodes, 0 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the question. Identify the spatial relation label that best answers the question. Provide the label using exactly one word.
-
-<br>
-
-#### Species `3` Champion
-- **Genome ID:** `a72d8d30-c251-44d6-bbb4-7bf1ffffe8dc`
-- **Fitness:** 4.7222
-- **Accuracy:** 5.5556
+- **Genome ID:** `5a0d4f43-a6c5-4f03-8ad7-02b146279826`
+- **Fitness:** 18.4444
+- **Accuracy:** 21.1111
 - **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 4** *(Waits for: 1)* -> Identify the location or position of each variable within the given context.
-> **Step 3: Node 3** *(Waits for: 4)* -> Analyze the information to identify the spatial relationship between the entities.
-> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Classify the identified spatial relationship using exactly one word.
+> **Step 2: Node 2** *(Waits for: 1)* -> Determine the boundaries of the task to be performed.
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
+
+<br>
+
+#### Species `3` Champion
+- **Genome ID:** `55fa73e3-ec38-41f3-b541-5a392a46eaa3`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `162a66f8-072a-46fe-9bf8-97512d207e4f`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+- **Genome ID:** `70f7890f-9139-4f30-84e1-deee77af1dc1`
+- **Fitness:** 13.3333
+- **Accuracy:** 13.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented.
+> **Step 2: Node 4** **[END]** *(Waits for: 0)* -> Identify the spatial relationship and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `7b4dc189-e271-4282-ba6a-b64b7c64a1da`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `719121ee-4f2c-4461-9aad-74e9caf5e5d5`
+- **Fitness:** 15.5547
+- **Accuracy:** 15.5556
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation label. Analyze the provided information to identify the appropriate label. Output only the label.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe, in detail, the specific steps and data points necessary to fulfill the request.
+> **Step 3: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities described. Provide the final answer using exactly one word.
 
 <br>
 
 #### Species `6` Champion
-- **Genome ID:** `21392a50-3033-4dee-b6fe-c38eee8839f9`
-- **Fitness:** 6.6667
-- **Accuracy:** 6.6667
+- **Genome ID:** `50eedf0b-ac46-4b10-971d-e5ad26e57d84`
+- **Fitness:** 0.0100
+- **Accuracy:** 0.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the provided text to identify the spatial relationship between the entities.
-> **Step 2: Node 5** **[END]** *(Waits for: 3)* -> Choose the most appropriate label from the provided options and provide the final answer using exactly one word.
-
-<br>
-
-#### Species `7` Champion
-- **Genome ID:** `ac7e4962-7e55-4f7e-a0fd-be8cc25def95`
-- **Fitness:** 6.6667
-- **Accuracy:** 6.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the provided information to identify the spatial relationship between entities.
-> **Step 2: Node 0** **[END]** *(Waits for: 3)* -> Output only the spatial relationship label.
+> **Step 1: Node 5** **[START]** -> Examine the text for spatial relationships and identify the dominant types (e.g., proximity, containment, separation).
+> **Step 2: Node 4** **[END]** *(Waits for: 5)* -> Analyze the entities and determine their spatial relationship (e.g., adjacent, separated, overlapping).
 
 <br>
 
@@ -563,134 +575,122 @@ ERA run in 231.72s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 7 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 159.89s. with 17.78% accuracy, 17.78 best fitness.
+ERA run in 200.53s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 7 completed in 162.32 seconds.
+⏱️ Generation 7 completed in 203.40 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 8...
 
-⏱️ Breeding completed in 4.61 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.78 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 8: 7
+📊 Active Species count for generation 8: 6
 
-🌡️ Current Compatibility Threshold: 0.49
+🌡️ Current Compatibility Threshold: 0.46
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 8 Report
-**Active Species:** 7 | **Global Best Fitness:** 20.0000
+**Active Species:** 6 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 20.00% / Avg Acc: 10.94% | Best Fit: 20.0000   | 257.79s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.03% | Best Fit: 33.3333   | 188.36s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 7 | 6 | 9 | 17.7778 | 14.1975 | 17.7778 | 14.1975 |
-| `2` | 3 | 0 | 9 | 15.5556 | 11.7295 | 15.5556 | 11.7284 |
-| `3` | 3 | 2 | 3 | 12.2778 | 5.9815 | 14.4444 | 7.0370 |
-| `4` | 1 | 1 | 11 | 17.7778 | 11.3788 | 17.7778 | 11.5152 |
-| `5` | 1 | 1 | 12 | 20.0000 | 14.5093 | 20.0000 | 14.8148 |
-| `6` | 1 | 0 | 2 | 7.7778 | 6.7222 | 7.7778 | 7.2222 |
-| `7` | 1 | 1 | 4 | 11.1111 | 7.5000 | 11.1111 | 7.5000 |
+| `0` | 5 | 4 | 3 | 17.7778 | 12.2222 | 17.7778 | 12.2222 |
+| `1` | 7 | 4 | 21 | 33.3333 | 18.7302 | 33.3333 | 18.7302 |
+| `2` | 4 | 3 | 9 | 18.5958 | 12.9587 | 21.1111 | 14.5679 |
+| `3` | 2 | 0 | 11 | 31.1111 | 25.0505 | 31.1111 | 25.0505 |
+| `4` | 1 | 0 | 3 | 16.6667 | 14.8148 | 16.6667 | 14.8148 |
+| `5` | 1 | 0 | 3 | 12.2222 | 7.6803 | 12.2222 | 7.7778 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `55ec5aec-6110-4099-85b9-b9abe102716c`
+#### Species `0` Champion
+- **Genome ID:** `7ad49071-4f7a-41b2-ae81-dd3b86579b02`
 - **Fitness:** 17.7778
 - **Accuracy:** 17.7778
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `0919ea6c-b9c5-47d9-9f59-f891245e3955`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `ad088c2b-62a0-4126-8eb5-df85d2850126`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `5e67dc15-c870-46a0-a7d0-f9c534f07d80`
+- **Fitness:** 18.5958
+- **Accuracy:** 21.1111
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the question. Identify the spatial relation label that best answers the question. Provide the label using exactly one word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> Determine the boundaries of the task to be performed.
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `623687a8-731b-49c7-b913-06728996b598`
-- **Fitness:** 12.2778
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `91d4ba0f-66fa-4adf-8e27-22ae9eec180d`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> As a data analysis engineer, identify the key variables required for the final execution.
-> **Step 2: Node 4** *(Waits for: 1)* -> Identify the location of the relevant elements within the context.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation label and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `0da725de-9b9f-49d6-8cc4-b8300aa670b7`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+- **Genome ID:** `1ff254d7-1f1f-44cc-9eb9-ed4d7f3cbe90`
+- **Fitness:** 16.6667
+- **Accuracy:** 16.6667
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 4** **[END]** *(Waits for: 0)* -> Identify the spatial relationship and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `49255f4d-e186-4a84-ae44-e96a445f54f8`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `4a992bf3-3574-46e5-bf29-204aaa2e80a6`
+- **Fitness:** 12.2222
+- **Accuracy:** 12.2222
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `32d20b8f-b192-4224-8f1c-acd1c6bff2c1`
-- **Fitness:** 7.7778
-- **Accuracy:** 7.7778
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the provided text to identify the spatial relationship between the entities.
-> **Step 2: Node 5** **[END]** *(Waits for: 3)* -> Choose the most appropriate label from the provided options and provide the final answer using exactly one word.
-
-<br>
-
-#### Species `7` Champion
-- **Genome ID:** `ece1f6b6-6977-4c26-9d33-0c125de21e70`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the provided information to identify the spatial relationship between entities. Focus on identifying proximity, distance, and any directional relationships.
-> **Step 2: Node 0** **[END]** *(Waits for: 3)* -> Output only the spatial relationship label.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe, in detail, the specific steps and data points necessary to fulfill the request.
+> **Step 3: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities described. Provide the final answer using exactly one word.
 
 <br>
 
@@ -698,149 +698,136 @@ ERA run in 159.89s. with 17.78% accuracy, 17.78 best fitness.
 ====================================================================
 📊 Generation 8 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 257.79s. with 20.00% accuracy, 20.00 best fitness.
+ERA run in 188.36s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 8 completed in 262.41 seconds.
+⏱️ Generation 8 completed in 192.14 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 9...
 
-⏱️ Breeding completed in 7.18 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.04 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 9: 7
+📊 Active Species count for generation 9: 6
 
 🌡️ Current Compatibility Threshold: 0.42
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 9 Report
-**Active Species:** 8 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 21.11% / Avg Acc: 8.43% | Best Fit: 21.1111   | 268.93s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.28% | Best Fit: 33.3333   | 214.87s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 8 | 7 | 5 | 17.7778 | 12.8909 | 17.7778 | 12.8889 |
-| `2` | 4 | 1 | 8 | 15.5556 | 12.9167 | 15.5556 | 12.9167 |
-| `3` | 4 | 0 | 6 | 11.3500 | 6.6156 | 13.3333 | 7.7778 |
-| `4` | 2 | 2 | 6 | 21.1111 | 12.5943 | 21.1111 | 12.5926 |
-| `5` | 2 | 0 | 11 | 20.0000 | 12.0220 | 20.0000 | 12.0202 |
-| `6` | 2 | 0 | 3 | 11.3942 | 9.2795 | 13.3333 | 10.3704 |
-| `7` | 2 | 0 | 7 | 10.0000 | 5.5981 | 10.0000 | 5.7143 |
-| `8` | 0 | 0 | 4 | 11.1111 | 3.7416 | 11.1111 | 3.9087 |
+| `0` | 6 | 5 | 6 | 17.7778 | 12.9630 | 17.7778 | 12.9630 |
+| `1` | 8 | 5 | 10 | 33.3333 | 30.3333 | 33.3333 | 30.3333 |
+| `2` | 5 | 4 | 5 | 19.4544 | 15.9364 | 21.1111 | 17.7778 |
+| `3` | 3 | 1 | 18 | 31.1111 | 19.9388 | 31.1111 | 19.9383 |
+| `4` | 2 | 0 | 5 | 16.6633 | 13.5549 | 16.6667 | 13.5556 |
+| `5` | 2 | 1 | 4 | 16.0647 | 7.3543 | 18.8889 | 8.0556 |
+| `7` | 0 | 0 | 2 | 22.2222 | 18.3333 | 22.2222 | 18.3333 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `79696e25-fa27-46ec-adb2-a5bb3361cb97`
+#### Species `0` Champion
+- **Genome ID:** `87c136b4-1dda-446e-83a4-e4985456e8c9`
 - **Fitness:** 17.7778
 - **Accuracy:** 17.7778
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `f0259cb4-7dbe-4e4e-8a40-781c04688ebb`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `b477bb4c-d351-4de2-a5b9-5a22c262a8d2`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `4507777d-fc1e-413d-a8f1-25ca2a8fa931`
+- **Fitness:** 19.4544
+- **Accuracy:** 21.1111
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the question. Identify the spatial relation label that best answers the question. Provide the label using exactly one word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> What is the scope of this task?
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `1d42e5d9-8e91-4b39-9b60-5cb8b05bc1e0`
-- **Fitness:** 11.3500
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `c5e456b8-76f4-4bdd-a008-f6db5ef015ab`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> As a data analyst, identify the key variables required for the final execution.
-> **Step 2: Node 2** *(Waits for: 1)* -> As a data governance expert, define the boundaries of this task and the data it will operate on.
-> **Step 3: Node 3** **[END]** *(Waits for: 2)* -> Identify the spatial relation label from the provided options and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `8ac761a4-c475-4e8b-9ea7-b1190e941804`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `ad02eb5a-9fa0-4d4d-a59f-6e0b5612aa9e`
+- **Fitness:** 16.6633
+- **Accuracy:** 16.6667
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or positioning of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> Identify the spatial relationship. Analyze the provided information to determine the final answer. Respond using exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `270ae244-3df7-4a16-aef2-664ab7204de3`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `e3709b45-e09d-4ffc-b766-06fe59e31934`
+- **Fitness:** 16.0647
+- **Accuracy:** 18.8889
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `1b3da3a8-571f-4f26-a249-58c16cc9c07d`
-- **Fitness:** 11.3942
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Describe the spatial relationships (e.g., near, far, adjacent, overlapping) between the entities described in the text.
-> **Step 2: Node 8** *(Waits for: 3)* -> Where are the entities located in relation to each other?
-> **Step 3: Node 5** **[END]** *(Waits for: 8)* -> As a data labeler, choose the most appropriate label and provide the final answer using exactly one word.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `5c79aa49-28f8-40c3-b2c0-94b288daebbe`
-- **Fitness:** 10.0000
-- **Accuracy:** 10.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `2788e7e4-aac8-4d1f-9649-e758cc3104b1`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Perform a spatial analysis of the provided data, identifying and describing the spatial relationships between the entities represented within it.
-> **Step 2: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relationship. Identify the relationship between the objects or elements being described. Output only the spatial relationship label.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `24e89896-4d2f-46d2-9e80-1c1f2db67cda`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Determine the spatial relation label and answer with exactly one word.
-> **Step 2: Node 5** *(Waits for: 0)* -> Analyze the provided options and select the most appropriate label.
-> **Step 3: Node 7** **[END]** *(Waits for: 5)* -> Output only the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -848,150 +835,136 @@ ERA run in 257.79s. with 20.00% accuracy, 20.00 best fitness.
 ====================================================================
 📊 Generation 9 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 268.93s. with 21.11% accuracy, 21.11 best fitness.
+ERA run in 214.87s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 9 completed in 276.11 seconds.
+⏱️ Generation 9 completed in 218.91 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 10...
 
-⏱️ Breeding completed in 4.09 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.76 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 10: 8
+📊 Active Species count for generation 10: 7
 
-🌡️ Current Compatibility Threshold: 0.32
+🌡️ Current Compatibility Threshold: 0.35
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 10 Report
-**Active Species:** 8 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 21.11% / Avg Acc: 8.43% | Best Fit: 21.1111   | 260.77s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.84% | Best Fit: 33.3333   | 214.86s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 9 | 8 | 8 | 17.7778 | 7.2260 | 17.7778 | 7.2222 |
-| `2` | 5 | 2 | 8 | 15.5556 | 10.9735 | 15.5556 | 10.9722 |
-| `3` | 5 | 1 | 2 | 1.8889 | 1.5604 | 2.2222 | 1.8357 |
-| `4` | 3 | 0 | 8 | 21.1111 | 12.6279 | 21.1111 | 12.9167 |
-| `5` | 3 | 1 | 12 | 20.0000 | 13.6829 | 20.0000 | 14.2593 |
-| `6` | 3 | 0 | 7 | 11.4692 | 6.6005 | 13.3333 | 7.3561 |
-| `7` | 3 | 1 | 3 | 11.1111 | 10.0000 | 11.1111 | 10.0000 |
-| `8` | 1 | 1 | 2 | 11.1111 | 5.5606 | 11.1111 | 5.5556 |
+| `0` | 7 | 6 | 5 | 17.7778 | 17.3333 | 17.7778 | 17.3333 |
+| `1` | 9 | 6 | 13 | 33.3333 | 22.9915 | 33.3333 | 22.9915 |
+| `2` | 6 | 5 | 6 | 19.8739 | 15.3569 | 22.2222 | 17.2222 |
+| `3` | 4 | 2 | 11 | 31.1111 | 20.6070 | 31.1111 | 20.6061 |
+| `4` | 3 | 1 | 5 | 16.6633 | 11.7683 | 16.6667 | 11.7778 |
+| `5` | 3 | 0 | 2 | 17.9444 | 16.1944 | 21.1111 | 17.7778 |
+| `7` | 1 | 0 | 8 | 22.2222 | 10.0000 | 22.2222 | 10.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `16451336-dd20-4465-a097-79b889db9bbe`
+#### Species `0` Champion
+- **Genome ID:** `bcda007a-bf6e-4062-a9c7-342b1b077ff1`
 - **Fitness:** 17.7778
 - **Accuracy:** 17.7778
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `ecfa5fbc-ff44-41fa-a7ce-9b07ec5c7182`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `0a378142-4c21-47cf-b6df-32ae32668b0d`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `c0eea98e-70c3-4062-a780-c14040e5422d`
+- **Fitness:** 19.8739
+- **Accuracy:** 22.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the question. Identify the spatial relation label that best answers the question. Provide the label using exactly one word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> What is the scope of this task?
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `27f15915-5696-47ec-ac75-296ffd7f7852`
-- **Fitness:** 1.8889
-- **Accuracy:** 2.2222
-- **Topology:** 4 Nodes, 3 Enabled Connections
+- **Genome ID:** `cd747ea4-d6a5-44f5-b832-d2ff49a94b45`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the context and identify all relevant variables, detailing their purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> Output a list of the identified variables and their respective purposes.
-> **Step 3: Node 4** *(Waits for: 9)* -> Determine the scope of the variables and their roles in the final operation.
-> **Step 4: Node 0** **[END]** *(Waits for: 4)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `f3f61e27-f5f2-4528-b824-fda71fe47a17`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `4d464518-450b-40bb-90cc-59eb52d0bb28`
+- **Fitness:** 16.6633
+- **Accuracy:** 16.6667
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or positioning of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> Identify the spatial relationship. Analyze the provided information to determine the final answer. Respond using exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `7e5ed068-4336-4446-a02b-dac682738f35`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `05ae5efb-2d93-4096-8d99-03e2dd9aead7`
+- **Fitness:** 17.9444
+- **Accuracy:** 21.1111
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `1b1e20f3-1b37-4b49-bbcd-897a68cdd0d6`
-- **Fitness:** 11.4692
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Describe the spatial relationships (e.g., near, far, adjacent, overlapping) between the entities described in the text.
-> **Step 2: Node 8** *(Waits for: 3)* -> Where are the entities located in relation to each other?
-> **Step 3: Node 5** **[END]** *(Waits for: 8)* -> As a data labeler, choose the most appropriate label and provide the final answer using exactly one word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `1dfccbcc-3548-4dfe-aed9-4897091eb5ad`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `2417ac39-bf68-4361-a79c-8c511eff5ada`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relationship between the entities described in the information.
-> **Step 2: Node 0** **[END]** *(Waits for: 3)* -> Based on the identified spatial relationship, respond with the appropriate label.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `eed7a767-440a-40a2-ab88-a7e7514bff25`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Determine the spatial relation label and answer with exactly one word.
-> **Step 2: Node 5** *(Waits for: 0)* -> Analyze the provided options and select the most appropriate label.
-> **Step 3: Node 7** **[END]** *(Waits for: 5)* -> Output only the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -999,149 +972,136 @@ ERA run in 268.93s. with 21.11% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 10 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 260.77s. with 21.11% accuracy, 21.11 best fitness.
+ERA run in 214.86s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 10 completed in 264.86 seconds.
+⏱️ Generation 10 completed in 218.62 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 11...
 
-⏱️ Breeding completed in 4.94 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.01 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 11: 8
+📊 Active Species count for generation 11: 7
 
-🌡️ Current Compatibility Threshold: 0.22
+🌡️ Current Compatibility Threshold: 0.28
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 11 Report
-**Active Species:** 8 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 21.11% / Avg Acc: 9.79% | Best Fit: 21.1111   | 237.24s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.47% | Best Fit: 33.3333   | 232.02s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 10 | 9 | 6 | 17.7778 | 12.4074 | 17.7778 | 12.4074 |
-| `2` | 6 | 3 | 7 | 15.5556 | 12.2237 | 15.5556 | 12.2222 |
-| `3` | 6 | 2 | 1 | 4.7222 | 4.7222 | 5.5556 | 5.5556 |
-| `4` | 4 | 1 | 10 | 21.1111 | 14.0039 | 21.1111 | 14.1111 |
-| `5` | 4 | 2 | 13 | 20.0000 | 13.4052 | 20.0000 | 13.5897 |
-| `6` | 4 | 1 | 7 | 11.4692 | 6.9232 | 13.3333 | 7.6411 |
-| `7` | 4 | 2 | 4 | 8.8889 | 4.1717 | 8.8889 | 4.1667 |
-| `8` | 2 | 2 | 2 | 13.3333 | 8.6117 | 13.3333 | 8.9394 |
+| `0` | 8 | 7 | 7 | 18.8889 | 12.5425 | 18.8889 | 12.5397 |
+| `1` | 10 | 7 | 14 | 33.3333 | 23.4127 | 33.3333 | 23.4127 |
+| `2` | 7 | 0 | 6 | 19.8739 | 14.8239 | 22.2222 | 17.2222 |
+| `3` | 5 | 3 | 9 | 31.1111 | 17.2851 | 31.1111 | 17.2840 |
+| `4` | 4 | 2 | 3 | 16.6633 | 14.7711 | 16.6667 | 15.5556 |
+| `5` | 4 | 0 | 6 | 18.8972 | 13.5445 | 22.2222 | 15.9259 |
+| `7` | 2 | 1 | 5 | 22.2222 | 18.6667 | 22.2222 | 18.6667 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `51abda1b-77a8-4c72-9f01-f05dd4297c56`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+#### Species `0` Champion
+- **Genome ID:** `4afd017a-3868-452d-b7ef-5050379e46a5`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `15bbb831-57c0-4a39-ab11-1cf827eea124`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `a46997ee-d569-47ad-936b-d07b9a661400`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `7b93eed8-710d-42d8-8f98-ecd1f5f75ec6`
+- **Fitness:** 19.8739
+- **Accuracy:** 22.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the question. Identify the spatial relation label that best answers the question. Provide the label using exactly one word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> What is the scope of this task?
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `636b75b1-7e5d-44e5-b397-1a472400f6c3`
-- **Fitness:** 4.7222
-- **Accuracy:** 5.5556
-- **Topology:** 4 Nodes, 3 Enabled Connections
+- **Genome ID:** `902ed9bf-cbf2-4392-9299-f0e1cbf9e4fd`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> What are the key variables required for the next step?
-> **Step 2: Node 9** *(Waits for: 1)* -> Output a list of the identified variables and their respective purposes.
-> **Step 3: Node 4** *(Waits for: 9)* -> Determine the spatial relationship between the variables in the text.
-> **Step 4: Node 0** **[END]** *(Waits for: 4)* -> Based on the identified relationship, output the appropriate label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `846d0e11-1b13-498f-a8dc-b900d16239e7`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `ba5a7b49-0f81-4fdf-97af-826f8e760fa6`
+- **Fitness:** 16.6633
+- **Accuracy:** 16.6667
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or positioning of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> Identify the spatial relationship. Analyze the provided information to determine the final answer. Respond using exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `5e6c92f6-41fa-41e8-bc7b-859b62b1cdee`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `8b9f10e9-1ba5-41f0-848c-489fe482014a`
+- **Fitness:** 18.8972
+- **Accuracy:** 22.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `33f7dca4-7efc-4a38-9812-c562c7de4792`
-- **Fitness:** 11.4692
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Describe the spatial relationships (e.g., near, far, adjacent, overlapping) between the entities described in the text.
-> **Step 2: Node 8** *(Waits for: 3)* -> Where are the entities located in relation to each other?
-> **Step 3: Node 5** **[END]** *(Waits for: 8)* -> As a data labeler, choose the most appropriate label and provide the final answer using exactly one word.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `3c83394e-ddb9-4997-9ca6-c484f6dfa4d7`
-- **Fitness:** 8.8889
-- **Accuracy:** 8.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `247200c3-6915-4f25-8cba-e35199dfddd0`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relationship between the entities described in the information.
-> **Step 2: Node 0** **[END]** *(Waits for: 3)* -> Based on the identified spatial relationship, respond with the appropriate label.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `13f097d9-9898-410f-8deb-6f7f4e992e89`
-- **Fitness:** 13.3333
-- **Accuracy:** 13.3333
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 7** **[END]** *(Waits for: 0)* -> Provide the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -1149,152 +1109,136 @@ ERA run in 260.77s. with 21.11% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 11 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 237.24s. with 21.11% accuracy, 21.11 best fitness.
+ERA run in 232.02s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 11 completed in 242.18 seconds.
+⏱️ Generation 11 completed in 236.03 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 12...
 
-⏱️ Breeding completed in 7.38 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.70 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 12: 8
+📊 Active Species count for generation 12: 7
 
-🌡️ Current Compatibility Threshold: 0.15
+🌡️ Current Compatibility Threshold: 0.21
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 12 Report
-**Active Species:** 8 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 21.11% / Avg Acc: 8.72% | Best Fit: 21.1111   | 231.72s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.25% | Best Fit: 33.3333   | 224.42s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 11 | 10 | 11 | 17.7778 | 7.0743 | 17.7778 | 7.0707 |
-| `2` | 7 | 4 | 11 | 15.5556 | 10.7937 | 16.6667 | 11.3131 |
-| `3` | 7 | 3 | 4 | 12.2778 | 4.4911 | 14.4444 | 5.2778 |
-| `4` | 5 | 2 | 10 | 21.1111 | 15.4399 | 21.1111 | 15.5556 |
-| `5` | 5 | 3 | 8 | 20.0000 | 13.0556 | 20.0000 | 13.0556 |
-| `6` | 5 | 2 | 1 | 8.5000 | 8.5000 | 10.0000 | 10.0000 |
-| `7` | 5 | 3 | 1 | 4.7222 | 4.7222 | 5.5556 | 5.5556 |
-| `8` | 3 | 0 | 4 | 13.3333 | 10.4467 | 13.3333 | 10.5745 |
+| `0` | 9 | 8 | 5 | 18.8889 | 14.2242 | 18.8889 | 14.2222 |
+| `1` | 11 | 8 | 13 | 33.3333 | 25.3846 | 33.3333 | 25.3846 |
+| `2` | 8 | 1 | 6 | 19.8739 | 9.8853 | 22.2222 | 11.1111 |
+| `3` | 6 | 4 | 9 | 31.1111 | 22.4691 | 31.1111 | 22.4691 |
+| `4` | 5 | 3 | 7 | 21.0819 | 18.0646 | 21.1111 | 18.0952 |
+| `5` | 5 | 0 | 5 | 18.8972 | 10.7703 | 22.2222 | 12.6667 |
+| `7` | 3 | 2 | 5 | 22.2222 | 14.6687 | 22.2222 | 14.6667 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `232591b0-e586-44d2-b559-5f0c902bb119`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+#### Species `0` Champion
+- **Genome ID:** `371793e9-717a-439c-86ca-baf51a59b824`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `77777842-3c8b-4e79-825a-1e3468018ecd`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `c6a7eeda-dea9-4961-8932-18e5b01daf2c`
-- **Fitness:** 15.5556
-- **Accuracy:** 16.6667
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `c9fd7dd7-d1e6-4fcf-b806-9a176555b4c5`
+- **Fitness:** 19.8739
+- **Accuracy:** 22.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Describe the spatial relationships (e.g., near, far, adjacent, overlapping) between the entities described in the text.
-> **Step 2: Node 8** *(Waits for: 3)* -> Identify and map the locations of all entities within the text, providing a visual representation of their relative positions to one another.
-> **Step 3: Node 5** **[END]** *(Waits for: 8)* -> Select the most appropriate label. Provide the final answer using exactly one word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> What is the scope of this task?
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `115b69a8-ff3e-4957-a204-7f4bae7e1de8`
-- **Fitness:** 12.2778
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `3f9b0d1b-256d-4009-aac9-b35f0601cdae`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 9** *(Waits for: 1)* -> Map the variables within the text to their specific functions and how they contribute to the overall outcome. Provide a clear explanation of each function's role.
-> **Step 3: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `2569e59e-e088-4f39-b37e-c34917480904`
-- **Fitness:** 21.1111
+- **Genome ID:** `3b441698-c556-47bb-97b4-a19d79933440`
+- **Fitness:** 21.0819
 - **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `34ec7cc9-6aae-4691-a972-f21aa426d3a1`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `93a0380f-771b-4c24-a5ae-3c1a4567b767`
-- **Fitness:** 8.5000
-- **Accuracy:** 10.0000
+- **Genome ID:** `2d70c9b7-43b2-4039-b7e4-b0b256320093`
+- **Fitness:** 18.8972
+- **Accuracy:** 22.2222
 - **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Analyze the provided text to determine the spatial relationship label (e.g., ‘left’, ‘right’, ‘above’, ‘below’, ‘inside’, ‘outside’).
-> **Step 2: Node 0** *(Waits for: 3)* -> Classify the identified spatial relation label using a single word.
-> **Step 3: Node 8** *(Waits for: 0)* -> Determine the spatial position of the identified entity within the text.
-> **Step 4: Node 7** **[END]** *(Waits for: 8)* -> Output only the final answer using exactly one word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `67a7dfb8-33e8-45bf-b276-efb79ae63301`
-- **Fitness:** 4.7222
-- **Accuracy:** 5.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `f33cb4cd-3f72-42b1-b5de-4848ed3862b5`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relationship between the entities described in the information.
-> **Step 2: Node 8** *(Waits for: 3)* -> As a spatial reasoning expert, analyze the text to determine the spatial relationships between entities and assign the most appropriate label.
-> **Step 3: Node 0** **[END]** *(Waits for: 8)* -> Based on the identified spatial relationship, respond with the appropriate label.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `c2adc535-f7be-4039-abe7-7f75d43c5c59`
-- **Fitness:** 13.3333
-- **Accuracy:** 13.3333
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 7** **[END]** *(Waits for: 0)* -> Provide the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -1302,152 +1246,136 @@ ERA run in 237.24s. with 21.11% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 12 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 231.72s. with 21.11% accuracy, 21.11 best fitness.
+ERA run in 224.42s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 12 completed in 239.10 seconds.
+⏱️ Generation 12 completed in 229.12 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 13...
 
-⏱️ Breeding completed in 5.85 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.37 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 13: 8
+📊 Active Species count for generation 13: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 13 Report
-**Active Species:** 8 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 9.72% | Best Fit: 21.1111   | 276.89s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.10% | Best Fit: 33.3333   | 213.19s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 12 | 11 | 3 | 17.7778 | 13.3333 | 17.7778 | 13.3333 |
-| `2` | 8 | 0 | 2 | 12.3011 | 11.3454 | 14.4444 | 13.3333 |
-| `3` | 8 | 4 | 5 | 7.5556 | 4.1596 | 8.8889 | 4.8889 |
-| `4` | 6 | 3 | 9 | 21.1111 | 14.9507 | 21.1111 | 15.1852 |
-| `5` | 6 | 4 | 14 | 20.0000 | 13.4881 | 22.2222 | 13.8095 |
-| `6` | 6 | 3 | 8 | 13.9119 | 8.1835 | 14.4444 | 9.1667 |
-| `7` | 6 | 4 | 4 | 8.5000 | 5.9608 | 10.0000 | 6.6667 |
-| `8` | 4 | 1 | 5 | 13.3333 | 10.5333 | 13.3333 | 10.6667 |
+| `0` | 10 | 9 | 6 | 18.8889 | 9.8181 | 18.8889 | 9.8148 |
+| `1` | 12 | 9 | 9 | 33.3333 | 24.1986 | 33.3333 | 24.1975 |
+| `2` | 9 | 2 | 4 | 19.8739 | 11.6203 | 22.2222 | 12.7778 |
+| `3` | 7 | 5 | 10 | 31.1111 | 21.6667 | 31.1111 | 21.6667 |
+| `4` | 6 | 0 | 8 | 21.0819 | 17.7548 | 21.1111 | 17.7778 |
+| `5` | 6 | 1 | 4 | 18.8972 | 12.4992 | 22.2222 | 14.1667 |
+| `7` | 4 | 3 | 9 | 22.2222 | 12.3468 | 22.2222 | 12.3457 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `65a48359-4eb2-489a-8832-c094e3b6cfe9`
-- **Fitness:** 17.7778
-- **Accuracy:** 17.7778
+#### Species `0` Champion
+- **Genome ID:** `5676b5aa-0d40-40ff-ac73-52c1fe6f6c50`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `4d10864b-cd8e-43cc-94a2-694f7b95f03a`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `c95f79c8-782a-46d5-8f9a-31c8a473e6ff`
-- **Fitness:** 12.3011
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `221f6866-b396-4401-a715-00f03956b9f3`
+- **Fitness:** 19.8739
+- **Accuracy:** 22.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
 > **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
-> **Step 2: Node 8** *(Waits for: 1)* -> Analyze the relationships between the variables presented in the text and identify any spatial connections or dependencies.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation between the objects in the image and output only the label.
+> **Step 2: Node 2** *(Waits for: 1)* -> What is the scope of this task?
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `aa30ce52-1cb3-461a-ae18-f4181a30cc6a`
-- **Fitness:** 7.5556
-- **Accuracy:** 8.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `ba757a51-cfa5-4524-9f8e-46fa743ccdb5`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> Outline the key variables present in the context and describe how they relate to each other.
-> **Step 3: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `416fe4fc-59e9-4b8d-a506-8efd2be46bbf`
-- **Fitness:** 21.1111
+- **Genome ID:** `e5b86384-beb4-4478-b6be-e03ddcf7c123`
+- **Fitness:** 21.0819
 - **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `14d76ec3-8679-419b-a573-b44c38c5f34b`
-- **Fitness:** 20.0000
+- **Genome ID:** `04e95bc7-baf6-4ac4-a867-a10c5bdd33ac`
+- **Fitness:** 18.8972
 - **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `54820353-ee3d-471b-ac91-2e6bac73659d`
-- **Fitness:** 13.9119
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `e731df22-bb54-49f9-b27b-b93dbc532441`
-- **Fitness:** 8.5000
-- **Accuracy:** 10.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `66a701b9-110e-4996-952b-328d75e703b0`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 3** **[START]** -> Determine the spatial relationship between the entities described in the information. Consider proximity, distance, and any directional cues.
-> **Step 2: Node 8** *(Waits for: 3)* -> As a spatial reasoning expert, analyze the text to determine the spatial relationships between entities and assign the most appropriate label.
-> **Step 3: Node 0** **[END]** *(Waits for: 8)* -> Based on the identified spatial relationship, respond with the appropriate label.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `cb12fa76-503a-4330-91b3-85a631d8aa51`
-- **Fitness:** 13.3333
-- **Accuracy:** 13.3333
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Determine the spatial relationship label associated with the subject and provide it with a single word.
-> **Step 2: Node 7** **[END]** *(Waits for: 0)* -> Provide the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -1455,137 +1383,136 @@ ERA run in 231.72s. with 21.11% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 13 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 276.89s. with 22.22% accuracy, 21.11 best fitness.
+ERA run in 213.19s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 13 completed in 282.74 seconds.
+⏱️ Generation 13 completed in 216.56 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 14...
 
-⏱️ Breeding completed in 4.95 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.00 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 14: 8
+📊 Active Species count for generation 14: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 14 Report
-**Active Species:** 7 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 8.83% | Best Fit: 21.1111   | 270.69s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.34% | Best Fit: 33.3333   | 235.25s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 13 | 12 | 5 | 16.6667 | 7.3333 | 16.6667 | 7.3333 |
-| `2` | 9 | 1 | 15 | 20.0000 | 8.1229 | 22.2222 | 8.8889 |
-| `3` | 9 | 5 | 3 | 10.3889 | 8.8448 | 12.2222 | 10.3704 |
-| `4` | 7 | 4 | 10 | 21.1111 | 13.6954 | 21.1111 | 13.7778 |
-| `5` | 7 | 0 | 7 | 20.0000 | 9.9459 | 20.0000 | 10.1587 |
-| `6` | 7 | 0 | 9 | 13.9119 | 10.8276 | 14.4444 | 11.1111 |
-| `7` | 7 | 5 | 1 | 14.4444 | 14.4444 | 14.4444 | 14.4444 |
+| `0` | 11 | 10 | 5 | 18.8889 | 9.1111 | 18.8889 | 9.1111 |
+| `1` | 13 | 10 | 10 | 33.3333 | 30.0000 | 33.3333 | 30.0000 |
+| `2` | 10 | 3 | 4 | 13.2647 | 12.1421 | 15.5556 | 14.1667 |
+| `3` | 8 | 6 | 10 | 31.1111 | 22.4440 | 31.1111 | 22.4444 |
+| `4` | 7 | 1 | 9 | 23.3183 | 14.9310 | 23.3333 | 15.3086 |
+| `5` | 7 | 2 | 5 | 20.7778 | 13.2254 | 24.4444 | 15.5556 |
+| `7` | 5 | 4 | 7 | 22.2222 | 12.0635 | 22.2222 | 12.0635 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `8fef174c-0c61-4536-81ea-39701fc5f699`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
+#### Species `0` Champion
+- **Genome ID:** `ade3bcce-debf-4858-be80-6d9676c3db00`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `76dce50d-aa00-4427-b748-8af8a9276e80`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `8ab11536-6c8e-446d-aad9-614f584f97b2`
-- **Fitness:** 20.0000
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `6b9d2e75-a99f-438a-a2d3-2a81a16bc75f`
+- **Fitness:** 13.2647
+- **Accuracy:** 15.5556
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> Define the scope of this task. Specify the types of information to be considered and the level of detail expected.
+> **Step 3: Node 3** *(Waits for: 2)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `0b4cb589-fa8d-4b02-b677-c2b42d8a68e8`
-- **Fitness:** 10.3889
-- **Accuracy:** 12.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `2159fb52-0258-40be-8e75-b57e55374ac7`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 2** *(Waits for: 1)* -> Identify the boundaries of the analysis and clearly articulate the parameters being considered.
-> **Step 3: Node 0** **[END]** *(Waits for: 2)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `0ab09fe6-a25f-4f6b-be80-ea8ba07ba16c`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `c6decbb1-d727-4e57-bfef-a6fbe9747fa6`
+- **Fitness:** 23.3183
+- **Accuracy:** 23.3333
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `0752a02d-d08f-4f42-b193-d32a12d672bb`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `fa52e684-217a-49e8-ac7a-8e8e7d03295b`
+- **Fitness:** 20.7778
+- **Accuracy:** 24.4444
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `17ac66be-8f6f-4248-8617-8ee2245abb76`
-- **Fitness:** 13.9119
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `9fd77a6d-3d10-436b-94a6-2e40b56ff99d`
-- **Fitness:** 14.4444
-- **Accuracy:** 14.4444
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `2dd3782a-a992-4878-a03e-20d03b2553ee`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Examine the question to determine its spatial relationship.
-> **Step 2: Node 0** **[END]** *(Waits for: 8)* -> Based on the identified spatial relationship, respond with the appropriate label.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -1593,19 +1520,19 @@ ERA run in 276.89s. with 22.22% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 14 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 270.69s. with 22.22% accuracy, 21.11 best fitness.
+ERA run in 235.25s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 14 completed in 275.65 seconds.
+⏱️ Generation 14 completed in 239.25 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 15...
 
-⏱️ Breeding completed in 4.76 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.70 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 15: 7
 
@@ -1614,116 +1541,115 @@ ERA run in 270.69s. with 22.22% accuracy, 21.11 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 15 Report
-**Active Species:** 7 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.67% | Best Fit: 21.1111   | 244.21s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.78% | Best Fit: 33.3333   | 236.18s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 14 | 13 | 4 | 16.6667 | 12.2222 | 16.6667 | 12.2222 |
-| `2` | 10 | 0 | 9 | 20.0000 | 15.0125 | 22.2222 | 15.9659 |
-| `3` | 10 | 6 | 8 | 17.9444 | 8.2292 | 21.1111 | 9.5833 |
-| `4` | 8 | 5 | 6 | 21.1111 | 19.6296 | 21.1111 | 19.6296 |
-| `5` | 8 | 1 | 5 | 20.0000 | 11.5576 | 20.0000 | 11.5556 |
-| `6` | 8 | 1 | 5 | 13.9119 | 12.0960 | 14.4444 | 12.6667 |
-| `7` | 8 | 0 | 13 | 14.4444 | 9.5563 | 14.4444 | 9.5827 |
+| `0` | 12 | 11 | 5 | 18.8889 | 8.8929 | 18.8889 | 8.8889 |
+| `1` | 14 | 11 | 14 | 33.3333 | 30.1587 | 33.3333 | 30.1587 |
+| `2` | 11 | 4 | 4 | 17.0000 | 12.7500 | 20.0000 | 15.0000 |
+| `3` | 9 | 7 | 9 | 31.1111 | 22.8327 | 31.1111 | 22.8395 |
+| `4` | 8 | 0 | 7 | 23.3183 | 16.8954 | 23.3333 | 18.0952 |
+| `5` | 8 | 0 | 6 | 20.7778 | 11.3358 | 24.4444 | 13.3333 |
+| `7` | 6 | 5 | 5 | 22.2222 | 6.6687 | 22.2222 | 6.6667 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `912544e3-ffdd-49bb-9057-e40a634c8ca6`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
+#### Species `0` Champion
+- **Genome ID:** `ff55fec9-e187-46c4-987d-0ca901863f53`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `6e71130b-0ff8-4dcc-8c2d-eb1ff8f5a25d`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `68c5bed5-b71e-4274-8170-0f3551bbf0fb`
-- **Fitness:** 20.0000
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `e9a95c83-6629-4946-af13-6e66272c182a`
+- **Fitness:** 17.0000
+- **Accuracy:** 20.0000
+- **Topology:** 4 Nodes, 4 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned in the provided context.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Clearly define the expected level of detail in the response – e.g., concise overview, comprehensive explanation.
+> **Step 4: Node 0** **[END]** *(Waits for: 8, 1)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `26a39d1a-6cde-4308-90cc-4e4eec690321`
-- **Fitness:** 17.9444
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `c10e8138-1746-42bb-b366-93a72ed7df45`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> What are the key variables and how do they contribute to the overall situation?
-> **Step 3: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `667a016e-f70a-4747-90cd-6d751b713e74`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `354d235b-9396-4e24-b6d3-f13cb7952a36`
+- **Fitness:** 23.3183
+- **Accuracy:** 23.3333
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `b2dfb92c-f6ef-44e1-a06b-ea6c91735bf7`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `66f79351-6f78-481f-a2b5-a546a821f442`
+- **Fitness:** 20.7778
+- **Accuracy:** 24.4444
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `354b7988-3fa2-40a3-817d-c42caa838dbf`
-- **Fitness:** 13.9119
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `c5d58f54-60cc-416f-be45-b41cb7884abc`
-- **Fitness:** 14.4444
-- **Accuracy:** 14.4444
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `783c7a30-a19c-4781-9820-660de70dc466`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Examine the question to determine its spatial relationship.
-> **Step 2: Node 0** **[END]** *(Waits for: 8)* -> Based on the identified spatial relationship, respond with the appropriate label.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -1731,19 +1657,19 @@ ERA run in 270.69s. with 22.22% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 15 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 244.21s. with 22.22% accuracy, 21.11 best fitness.
+ERA run in 236.18s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 15 completed in 248.97 seconds.
+⏱️ Generation 15 completed in 240.89 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 16...
 
-⏱️ Breeding completed in 6.22 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.64 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 16: 7
 
@@ -1752,115 +1678,115 @@ ERA run in 244.21s. with 22.22% accuracy, 21.11 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 16 Report
-**Active Species:** 7 | **Global Best Fitness:** 21.1111
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.53% | Best Fit: 21.1111   | 219.09s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.86% | Best Fit: 33.3333   | 233.79s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 15 | 14 | 4 | 12.2222 | 11.9444 | 12.2222 | 11.9444 |
-| `2` | 11 | 1 | 12 | 18.8889 | 10.0395 | 22.2222 | 11.2037 |
-| `3` | 11 | 0 | 5 | 18.8889 | 11.6687 | 21.1111 | 12.6667 |
-| `4` | 9 | 6 | 17 | 21.1111 | 12.2855 | 21.1111 | 12.3529 |
-| `5` | 9 | 2 | 6 | 20.0000 | 13.8056 | 20.0000 | 14.4444 |
-| `6` | 9 | 2 | 5 | 13.9119 | 11.1622 | 14.4444 | 12.0000 |
-| `8` | 5 | 2 | 1 | 8.8889 | 8.8889 | 8.8889 | 8.8889 |
+| `0` | 13 | 12 | 2 | 18.8889 | 18.8889 | 18.8889 | 18.8889 |
+| `1` | 15 | 12 | 16 | 33.3333 | 28.4028 | 33.3333 | 28.4028 |
+| `2` | 12 | 5 | 5 | 14.1667 | 7.8414 | 16.6667 | 8.8889 |
+| `3` | 10 | 8 | 7 | 31.1111 | 24.2857 | 31.1111 | 24.2857 |
+| `4` | 9 | 1 | 10 | 26.6350 | 15.9118 | 26.6667 | 16.2222 |
+| `5` | 9 | 1 | 5 | 20.7778 | 13.4111 | 24.4444 | 15.7778 |
+| `7` | 7 | 6 | 5 | 22.2222 | 10.6687 | 22.2222 | 10.6667 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `07b4f938-4c0a-439b-a38b-eca6075bf252`
-- **Fitness:** 12.2222
-- **Accuracy:** 12.2222
+#### Species `0` Champion
+- **Genome ID:** `7bcf8a4c-f2e4-425f-a2fe-408a63ecbb24`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Determine the spatial relation label that answers the spatial question.
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `2d87d8f9-a82c-4668-8ca8-30ef5d31d663`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `4b5724d3-e7b7-469f-b2f7-db022addce59`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `7e69ead5-eac3-4c2e-914c-7bc4edac5f96`
+- **Fitness:** 14.1667
+- **Accuracy:** 16.6667
+- **Topology:** 4 Nodes, 4 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Provide a concise overview of the expected level of detail for the response.
+> **Step 4: Node 0** **[END]** *(Waits for: 8, 1)* -> Determine the spatial relation between the entities described in the text and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `b50853a2-9999-46c8-948e-76c05f6eded1`
-- **Fitness:** 18.8889
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `a252efc9-ff32-4c06-a8e1-bb8fc92b6259`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> What are the key variables and how do they contribute to the overall situation?
-> **Step 3: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `e174b9b4-7476-47aa-906b-d6847e4f43fa`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `1e363022-d0ec-4cc9-a6db-1ecf98d96516`
+- **Fitness:** 26.6350
+- **Accuracy:** 26.6667
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `aedeb2d0-6054-453d-bfb7-0e86b4380ab0`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `d549c093-9c39-4894-bf6d-f259ce36d85e`
+- **Fitness:** 20.7778
+- **Accuracy:** 24.4444
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `56afef1c-dfad-460a-9ec6-f2f721862787`
-- **Fitness:** 13.9119
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `eb433593-d423-4890-994b-8f0d014945a1`
-- **Fitness:** 8.8889
-- **Accuracy:** 8.8889
+#### Species `7` Champion
+- **Genome ID:** `92def437-a4f4-4bb2-a662-2b293e059732`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Determine the spatial relationship between the objects and provide the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
@@ -1868,138 +1794,149 @@ ERA run in 244.21s. with 22.22% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 16 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 219.09s. with 22.22% accuracy, 21.11 best fitness.
+ERA run in 233.79s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 16 completed in 225.31 seconds.
+⏱️ Generation 16 completed in 239.43 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 17...
 
-⏱️ Breeding completed in 6.79 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.37 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 17: 6
+📊 Active Species count for generation 17: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 17 Report
-**Active Species:** 7 | **Global Best Fitness:** 21.1111
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.51% | Best Fit: 21.1111   | 226.63s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.06% | Best Fit: 33.3333   | 216.67s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 15 | 0 | 2 | 11.1111 | 8.8889 | 11.1111 | 8.8889 |
-| `2` | 12 | 2 | 3 | 8.5000 | 7.5741 | 10.0000 | 8.5185 |
-| `3` | 12 | 1 | 6 | 18.8889 | 11.0404 | 21.1111 | 12.0370 |
-| `4` | 10 | 7 | 11 | 21.1111 | 16.6676 | 22.2222 | 17.8788 |
-| `5` | 10 | 3 | 20 | 20.0000 | 10.9209 | 20.0000 | 11.2778 |
-| `6` | 10 | 3 | 6 | 15.0739 | 12.0161 | 15.5556 | 12.5926 |
-| `8` | 6 | 3 | 2 | 11.1111 | 11.1111 | 11.1111 | 11.1111 |
+| `0` | 14 | 13 | 8 | 17.7778 | 9.8649 | 17.7778 | 9.8611 |
+| `1` | 16 | 13 | 11 | 33.3333 | 28.2828 | 33.3333 | 28.2828 |
+| `2` | 13 | 6 | 5 | 16.0556 | 13.7889 | 18.8889 | 16.2222 |
+| `3` | 11 | 9 | 11 | 31.1111 | 19.5960 | 31.1111 | 19.5960 |
+| `4` | 10 | 0 | 6 | 26.6350 | 17.4110 | 26.6667 | 17.4332 |
+| `5` | 10 | 2 | 3 | 20.7778 | 12.5926 | 24.4444 | 14.8148 |
+| `7` | 8 | 7 | 3 | 22.2222 | 9.6330 | 22.2222 | 9.6296 |
+| `8` | 0 | 0 | 3 | 18.8889 | 17.4074 | 18.8889 | 17.4074 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `b6c90f5b-12c8-4f12-a27b-2685795183ee`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
+#### Species `0` Champion
+- **Genome ID:** `0e3f128f-2f38-4c59-911e-cbe00fa7d165`
+- **Fitness:** 17.7778
+- **Accuracy:** 17.7778
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> What single word indicates the spatial relationship?
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `6194a4bc-f626-4517-a25f-c4629736a1a1`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `10c2cbec-ba9a-4360-b653-d426d9f35e5e`
-- **Fitness:** 8.5000
-- **Accuracy:** 10.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+- **Genome ID:** `8812011c-5cae-408e-a5ed-c71f9ee1e1b9`
+- **Fitness:** 16.0556
+- **Accuracy:** 18.8889
+- **Topology:** 4 Nodes, 4 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 8** *(Waits for: 0)* -> Determine the precise spatial relationship between the label and the final answer, justifying your choice.
-> **Step 3: Node 3** *(Waits for: 8)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 4: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify the key variables required for the next step.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the expected level of detail in the response.
+> **Step 4: Node 4** **[END]** *(Waits for: 8, 1)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `0574b2d1-98a7-43fc-b491-0afd10915bf4`
-- **Fitness:** 18.8889
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `f0ebed7a-eb4b-4c7b-85d1-6ef1ca61393a`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> What are the key variables and how do they contribute to the overall situation?
-> **Step 3: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `9418108f-9ea5-4728-96ce-9fe40ae0c857`
-- **Fitness:** 21.1111
-- **Accuracy:** 22.2222
+- **Genome ID:** `a528a777-7e50-4147-a504-cb8dcd0325d5`
+- **Fitness:** 26.6350
+- **Accuracy:** 26.6667
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `0a7ca9c2-b1b7-4790-adb6-88b23ec8788b`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `f2cef15a-db49-42aa-94ed-212dcfe86560`
+- **Fitness:** 20.7778
+- **Accuracy:** 24.4444
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 8** *(Waits for: 1)* -> Describe the information needed to identify and present the organization's name, including the context in which it appears.
+> **Step 3: Node 3** *(Waits for: 8)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `fca48c9f-c1fd-442b-af13-4a16969b9036`
-- **Fitness:** 15.0739
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `cea6f9ea-db17-47d9-a30d-0bcee1c9a2ab`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `f4fdadbb-45eb-428a-82a3-3961482e65eb`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `8d0344f5-e49a-4ff7-910c-fe2b1cd117da`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> As a spatial analyst, determine the spatial relationship and provide the final answer with exactly one word.
+> **Step 1: Node 11** **[START]** -> Determine the spatial relationship between the entities described.
+> **Step 2: Node 7** **[END]** *(Waits for: 11)* -> Output only the relationship type (e.g., adjacent, far, near, etc.)
 
 <br>
 
@@ -2007,150 +1944,150 @@ ERA run in 219.09s. with 22.22% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 17 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 226.63s. with 22.22% accuracy, 21.11 best fitness.
+ERA run in 216.67s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 17 completed in 233.42 seconds.
+⏱️ Generation 17 completed in 221.04 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 18...
 
-⏱️ Breeding completed in 4.39 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.84 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 18: 7
+📊 Active Species count for generation 18: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 18 Report
-**Active Species:** 8 | **Global Best Fitness:** 21.1111
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.40% | Best Fit: 21.1111   | 224.03s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.56% | Best Fit: 33.3333   | 238.93s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 16 | 1 | 5 | 18.8889 | 13.3333 | 18.8889 | 13.3333 |
-| `2` | 13 | 3 | 7 | 11.3333 | 9.5635 | 13.3333 | 11.1111 |
-| `3` | 13 | 2 | 10 | 18.8889 | 11.4308 | 22.2222 | 13.4444 |
-| `4` | 11 | 0 | 8 | 21.1111 | 14.5833 | 21.1111 | 14.5833 |
-| `5` | 11 | 4 | 7 | 20.0000 | 16.2460 | 20.0000 | 16.5079 |
-| `6` | 11 | 0 | 5 | 15.0739 | 12.9172 | 15.5556 | 13.3333 |
-| `7` | 9 | 1 | 3 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `8` | 7 | 4 | 5 | 11.1111 | 9.3333 | 11.1111 | 9.3333 |
+| `0` | 15 | 14 | 3 | 18.8889 | 18.1481 | 18.8889 | 18.1481 |
+| `1` | 17 | 14 | 13 | 33.3333 | 27.6938 | 33.3333 | 27.6923 |
+| `2` | 14 | 7 | 7 | 17.0000 | 11.7381 | 20.0000 | 13.8095 |
+| `3` | 12 | 10 | 11 | 31.1111 | 20.5051 | 31.1111 | 20.5051 |
+| `4` | 11 | 1 | 5 | 26.6350 | 18.9002 | 26.6667 | 19.3333 |
+| `5` | 11 | 3 | 2 | 9.4444 | 4.7272 | 11.1111 | 5.5556 |
+| `7` | 9 | 8 | 6 | 18.8889 | 10.1863 | 18.8889 | 10.1852 |
+| `8` | 1 | 1 | 3 | 17.7778 | 16.2963 | 17.7778 | 16.2963 |
 
 ---
 
 ### 🏆 Species Champions
+#### Species `0` Champion
+- **Genome ID:** `3e7c2a2c-d567-45a8-a2fc-c3e0032b6743`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> What one-word denotes the final result?
+
+<br>
+
 #### Species `1` Champion
-- **Genome ID:** `ab9ab720-6d23-4e1e-9ec5-94f28c3846b5`
+- **Genome ID:** `f04dae8c-f0cc-4da6-bb38-96d05ebefb53`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
+
+<br>
+
+#### Species `2` Champion
+- **Genome ID:** `58c20a05-362b-4381-9ae5-6a138f04935c`
+- **Fitness:** 17.0000
+- **Accuracy:** 20.0000
+- **Topology:** 4 Nodes, 4 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 1** **[START]** -> Identify the key variables required for the next step.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the expected level of detail in the response.
+> **Step 4: Node 4** **[END]** *(Waits for: 8, 1)* -> Determine the spatial relation and answer with exactly one word.
+
+<br>
+
+#### Species `3` Champion
+- **Genome ID:** `27e9baaf-7603-4771-a86e-02411bf0a910`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
+
+<br>
+
+#### Species `4` Champion
+- **Genome ID:** `7da0758d-7dea-444d-9a7c-5f3205299b5f`
+- **Fitness:** 26.6350
+- **Accuracy:** 26.6667
+- **Topology:** 3 Nodes, 2 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
+
+<br>
+
+#### Species `5` Champion
+- **Genome ID:** `135a3c39-7da2-4e9e-b7c5-afc86fd52e4a`
+- **Fitness:** 9.4444
+- **Accuracy:** 11.1111
+- **Topology:** 4 Nodes, 4 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> As a data analyst specializing in organization identification, detail the information required to accurately identify and present the organization's name, alongside the context in which it’s found.
+> **Step 3: Node 3** *(Waits for: 1, 13)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `a0d757af-c6e9-4f48-8088-056e04e0e2c5`
 - **Fitness:** 18.8889
 - **Accuracy:** 18.8889
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
-
-<br>
-
-#### Species `2` Champion
-- **Genome ID:** `263de80a-30bd-4c1a-9336-f5192ea718f2`
-- **Fitness:** 11.3333
-- **Accuracy:** 13.3333
-- **Topology:** 4 Nodes, 4 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Examine the provided context to determine the spatial relationship between the label and the final answer.
-> **Step 3: Node 8** *(Waits for: 3)* -> Determine the primary spatial relationship between entities in the context.
-> **Step 4: Node 7** **[END]** *(Waits for: 8, 0)* -> State the final answer as a single word.
-
-<br>
-
-#### Species `3` Champion
-- **Genome ID:** `98a99548-0975-4a36-b529-31923ac9d6ae`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `4` Champion
-- **Genome ID:** `d4f58f33-761d-42b0-bd8a-e94c6e5436d7`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `c5a51aa1-90e3-42f9-b498-28f278e12ad6`
-- **Fitness:** 20.0000
-- **Accuracy:** 20.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `f018937c-903a-424d-b54f-16d940a86ace`
-- **Fitness:** 15.0739
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
-
-<br>
-
-#### Species `7` Champion
-- **Genome ID:** `48b29363-9fee-47ef-a9d0-94f6b556b3ed`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 1 Nodes, 0 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Describe the spatial arrangement. Focus on the relative positions of elements within the scene.
+> **Step 1: Node 11** **[START]** -> Determine the spatial relationship between the entities described.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Determine the relationship type. Analyze the provided information to identify the relationship between entities. Respond with exactly one word.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `394ace1d-aef4-4ee2-b35d-8718f7d5c3b6`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `694764d7-99e2-4a54-866c-f55a7c951f64`
+- **Fitness:** 17.7778
+- **Accuracy:** 17.7778
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> As a spatial analyst, determine the spatial relationship and provide the final answer with exactly one word.
+> **Step 1: Node 11** **[START]** -> Determine the spatial relationship between the entities described.
+> **Step 2: Node 7** **[END]** *(Waits for: 11)* -> Output only the relationship type (e.g., adjacent, far, near, etc.)
 
 <br>
 
@@ -2158,19 +2095,19 @@ ERA run in 226.63s. with 22.22% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 18 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 224.03s. with 22.22% accuracy, 21.11 best fitness.
+ERA run in 238.93s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 18 completed in 228.42 seconds.
+⏱️ Generation 18 completed in 244.77 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 19...
 
-⏱️ Breeding completed in 6.32 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.95 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 19: 7
 
@@ -2179,130 +2116,130 @@ ERA run in 224.03s. with 22.22% accuracy, 21.11 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 19 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.63% | Best Fit: 22.2222   | 275.87s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.66% | Best Fit: 33.3333   | 242.20s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 17 | 0 | 5 | 18.8889 | 11.5556 | 18.8889 | 11.5556 |
-| `2` | 14 | 4 | 4 | 11.3333 | 9.4444 | 13.3333 | 11.1111 |
-| `3` | 14 | 0 | 10 | 18.8889 | 11.8076 | 22.2222 | 13.8889 |
-| `4` | 12 | 1 | 7 | 21.1111 | 9.8586 | 21.1111 | 10.0000 |
-| `5` | 12 | 5 | 11 | 22.2222 | 15.1566 | 22.2222 | 15.6566 |
-| `6` | 12 | 1 | 8 | 15.0739 | 11.3411 | 15.5556 | 11.6667 |
-| `7` | 9 | 2 | 1 | 5.5556 | 5.5556 | 5.5556 | 5.5556 |
-| `8` | 8 | 5 | 4 | 11.1111 | 10.8333 | 11.1111 | 10.8333 |
+| `0` | 16 | 15 | 10 | 21.1111 | 15.4454 | 21.1111 | 15.4444 |
+| `1` | 17 | 0 | 3 | 33.3333 | 33.3333 | 33.3333 | 33.3333 |
+| `2` | 15 | 8 | 5 | 17.9444 | 13.4966 | 21.1111 | 15.7778 |
+| `3` | 13 | 11 | 7 | 31.1111 | 23.8095 | 31.1111 | 23.8095 |
+| `4` | 12 | 2 | 10 | 27.7778 | 20.4213 | 27.7778 | 20.4444 |
+| `5` | 12 | 4 | 2 | 7.5556 | 4.2720 | 8.8889 | 5.0258 |
+| `7` | 10 | 9 | 4 | 15.5081 | 8.6017 | 15.5556 | 8.6111 |
+| `8` | 2 | 2 | 9 | 20.0000 | 15.1863 | 20.0000 | 15.1852 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `39c3207d-ef71-4937-a0f7-df7a0439640a`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `41fd7784-b70f-4f4c-87b6-ae9ec1c4120d`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 9** **[START]** -> What one-word signifies the outcome?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `872761a1-9f4a-43ba-9fdd-b116a001250a`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `60abcdfc-c65c-4e54-925e-c170ab9412a5`
-- **Fitness:** 11.3333
-- **Accuracy:** 13.3333
+- **Genome ID:** `30c7e1f5-c645-4f6c-b409-7d015281647c`
+- **Fitness:** 17.9444
+- **Accuracy:** 21.1111
 - **Topology:** 4 Nodes, 4 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Examine the provided context to determine the spatial relationship between the label and the final answer.
-> **Step 3: Node 8** *(Waits for: 3)* -> Determine the primary spatial relationship between entities in the context.
-> **Step 4: Node 7** **[END]** *(Waits for: 8, 0)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Provide a concise summary of the response, focusing on the level of detail expected.
+> **Step 4: Node 4** **[END]** *(Waits for: 8, 1)* -> Determine the spatial relation and answer with exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `8dec5c08-c603-4216-becf-3bc2712f7c4f`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `9a3ef773-06f9-45f0-8c4e-09d07ae0d682`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `2e0a1d5d-5709-472d-8049-e276ff74fe70`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `0c445353-08e7-437a-903e-3e6f22a4c448`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `109af388-8db3-4504-b456-69a3868b0762`
-- **Fitness:** 22.2222
-- **Accuracy:** 22.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `89d80474-e104-41c5-a297-3fd630086a62`
+- **Fitness:** 7.5556
+- **Accuracy:** 8.8889
+- **Topology:** 4 Nodes, 4 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `51b21447-88b9-4f39-8d95-046e3f8c0a89`
-- **Fitness:** 15.0739
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> As a data analyst specializing in organization identification, detail the information required to accurately identify and present the organization's name, alongside the context in which it’s found.
+> **Step 3: Node 3** *(Waits for: 1, 13)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `eb0fde1b-47b7-435d-8340-4757d6f1eb21`
-- **Fitness:** 5.5556
-- **Accuracy:** 5.5556
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `6a6294ca-cae2-4d22-a9f1-d87eb9cf7df0`
+- **Fitness:** 15.5081
+- **Accuracy:** 15.5556
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Determine the spatial relationship between the objects or elements described.
-> **Step 2: Node 13** **[END]** *(Waits for: 8)* -> Output only the category name.
+> **Step 1: Node 11** **[START]** -> Determine the spatial relationship between the entities described. Analyze the proximity and relative positioning of the entities to understand their connection.
+> **Step 2: Node 6** *(Waits for: 11)* -> Describe the spatial relationship between the entities presented in the text.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> As a relational analyst, determine the relationship type and respond with exactly one word.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `2eda020c-fe60-4cef-9794-acd2473044c9`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `a832158f-8a03-42a9-8c5c-0798dce24114`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> As a spatial analyst, determine the spatial relationship and provide the final answer with exactly one word.
+> **Step 1: Node 11** **[START]** -> Determine the spatial relationship between the entities described.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Identify the relationship type. Analyze the provided information to determine the appropriate relationship. Respond with only the relationship type.
 
 <br>
 
@@ -2310,19 +2247,19 @@ ERA run in 224.03s. with 22.22% accuracy, 21.11 best fitness.
 ====================================================================
 📊 Generation 19 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 275.87s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 242.20s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 19 completed in 282.19 seconds.
+⏱️ Generation 19 completed in 248.16 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 20...
 
-⏱️ Breeding completed in 5.50 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.86 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 20: 8
 
@@ -2331,130 +2268,129 @@ ERA run in 275.87s. with 22.22% accuracy, 22.22 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 20 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.50% | Best Fit: 22.2222   | 227.47s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.33% | Best Fit: 33.3333   | 223.49s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 18 | 1 | 6 | 18.8889 | 10.9259 | 18.8889 | 10.9259 |
-| `2` | 15 | 5 | 6 | 11.8331 | 10.3148 | 13.3333 | 11.8519 |
-| `3` | 15 | 1 | 12 | 18.8889 | 12.1275 | 22.2222 | 13.6111 |
-| `4` | 13 | 2 | 2 | 21.1111 | 10.5606 | 21.1111 | 10.5556 |
-| `5` | 13 | 6 | 10 | 22.2222 | 16.8000 | 22.2222 | 17.0000 |
-| `6` | 13 | 2 | 5 | 17.2128 | 13.0368 | 17.7778 | 13.3333 |
-| `7` | 10 | 3 | 3 | 6.6667 | 4.0774 | 6.6667 | 4.0741 |
-| `8` | 9 | 6 | 6 | 11.1111 | 10.0000 | 11.1111 | 10.0000 |
+| `0` | 17 | 16 | 5 | 21.1111 | 8.0040 | 21.1111 | 8.0000 |
+| `1` | 18 | 1 | 13 | 33.3333 | 21.4530 | 33.3333 | 21.4530 |
+| `2` | 16 | 9 | 4 | 17.9444 | 13.4583 | 21.1111 | 15.8333 |
+| `3` | 14 | 12 | 8 | 31.1111 | 18.7500 | 31.1111 | 18.7500 |
+| `4` | 13 | 0 | 13 | 27.7778 | 19.0304 | 27.7778 | 19.1453 |
+| `5` | 13 | 5 | 1 | 11.3333 | 11.3333 | 13.3333 | 13.3333 |
+| `7` | 11 | 10 | 3 | 11.1111 | 7.4074 | 11.1111 | 7.4074 |
+| `8` | 3 | 0 | 3 | 20.0000 | 7.4107 | 20.0000 | 7.4074 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `3033000d-96c7-44e6-a11d-1930d05c33ee`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `8fbb0687-49ef-4890-b394-81ce628cdce8`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 9** **[START]** -> What one-word signifies the outcome?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `6d1cb8e0-c99c-464b-bdee-6705fcbd5e3a`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `8bc9e8fc-d50e-43c6-bfcc-1e0705bcb66b`
-- **Fitness:** 11.8331
-- **Accuracy:** 13.3333
+- **Genome ID:** `c2885a0b-6836-445c-a1d2-1582647214f3`
+- **Fitness:** 17.9444
+- **Accuracy:** 21.1111
 - **Topology:** 4 Nodes, 4 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 8** *(Waits for: 3)* -> What is the primary spatial relationship between the entities?
-> **Step 4: Node 7** **[END]** *(Waits for: 8, 0)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Provide a concise summary of the response, focusing on the level of detail expected.
+> **Step 4: Node 4** **[END]** *(Waits for: 8, 1)* -> Determine the spatial relation and answer with exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `52772e06-a95a-4e35-963a-818ff6a45329`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `af699e4d-cdb9-4379-9a02-69ee589ab2ff`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `a0cb5eeb-5816-40f1-bed6-20a8dba42d59`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `c85d48e2-2c84-426a-97dc-183c84d73c0d`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `7cf73e82-c79a-46b2-a520-51507f044d87`
-- **Fitness:** 22.2222
-- **Accuracy:** 22.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `dc3e3077-d4ae-47d5-8d75-e4990972eedf`
+- **Fitness:** 11.3333
+- **Accuracy:** 13.3333
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `d1cf5cba-f437-43d5-b07d-4217dcb8a754`
-- **Fitness:** 17.2128
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> As a data analyst specializing in organization identification, detail the information required to accurately identify and present the organization's name, alongside the context in which it’s found.
+> **Step 3: Node 3** *(Waits for: 13)* -> Clearly define the limits of the analysis to be performed.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `2f05aae4-0873-427e-814a-fc31ef1f9ad8`
-- **Fitness:** 6.6667
-- **Accuracy:** 6.6667
+- **Genome ID:** `2c9d4fc0-710c-4ee5-8ed7-18c464836e92`
+- **Fitness:** 11.1111
+- **Accuracy:** 11.1111
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Determine the spatial relationship between the objects or elements described.
-> **Step 2: Node 13** **[END]** *(Waits for: 8)* -> Output only the category name.
+> **Step 1: Node 6** **[START]** -> Specify the spatial relationship between the entities.
+> **Step 2: Node 11** **[END]** *(Waits for: 6)* -> Determine the relationship type based on the spatial relation identified.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `42b609db-5d74-4d73-b8ce-a2c6ef931086`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `6b343dcb-5a97-4632-83e8-e3378b0943e8`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> As a spatial analyst, determine the spatial relationship and provide the final answer with exactly one word.
+> **Step 1: Node 11** **[START]** -> Determine the spatial relationship between the entities described.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Identify the relationship type. Analyze the provided information to determine the appropriate relationship. Respond with only the relationship type.
 
 <br>
 
@@ -2462,19 +2398,19 @@ ERA run in 275.87s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 20 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 227.47s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 223.49s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 20 completed in 232.98 seconds.
+⏱️ Generation 20 completed in 228.35 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 21...
 
-⏱️ Breeding completed in 6.64 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 6.00 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 21: 8
 
@@ -2483,128 +2419,129 @@ ERA run in 227.47s. with 22.22% accuracy, 22.22 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 21 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 12.43% | Best Fit: 22.2222   | 235.64s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.78% | Best Fit: 33.3333   | 254.70s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 19 | 2 | 7 | 18.8889 | 9.9856 | 18.8889 | 10.7937 |
-| `2` | 16 | 6 | 11 | 17.2128 | 11.6738 | 17.7778 | 12.6263 |
-| `3` | 16 | 2 | 9 | 18.8889 | 15.8395 | 22.2222 | 18.3951 |
-| `4` | 14 | 3 | 2 | 15.5556 | 15.5556 | 15.5556 | 15.5556 |
-| `5` | 14 | 7 | 14 | 22.2222 | 16.6429 | 22.2222 | 16.9048 |
-| `6` | 14 | 0 | 2 | 12.2222 | 11.6358 | 12.2222 | 11.6667 |
-| `7` | 11 | 4 | 3 | 5.5556 | 2.2719 | 5.5556 | 2.3420 |
-| `8` | 10 | 7 | 2 | 11.1111 | 11.1111 | 11.1111 | 11.1111 |
+| `0` | 18 | 17 | 3 | 21.1111 | 18.5185 | 21.1111 | 18.5185 |
+| `1` | 19 | 2 | 11 | 33.3333 | 29.8990 | 33.3333 | 29.8990 |
+| `2` | 17 | 10 | 6 | 22.6667 | 16.2130 | 26.6667 | 19.0741 |
+| `3` | 15 | 13 | 11 | 31.1111 | 17.7787 | 31.1111 | 17.7778 |
+| `4` | 14 | 1 | 9 | 27.7778 | 20.1082 | 27.7778 | 20.3704 |
+| `5` | 14 | 6 | 5 | 14.1667 | 10.8114 | 16.6667 | 12.4444 |
+| `7` | 12 | 11 | 2 | 6.6667 | 6.1111 | 6.6667 | 6.1111 |
+| `8` | 4 | 1 | 3 | 18.8889 | 17.0370 | 18.8889 | 17.0370 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `64de70cd-cf01-41f8-a1f7-b3a9e2bd1d37`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `9c70966f-4bc1-4646-9f3b-b6452a257674`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 9** **[START]** -> What one-word signifies the outcome?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `3d366fbf-7e9b-4cfd-ac0e-382c290979dd`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `b99b892a-c7aa-4db5-b284-6b5092cf5162`
-- **Fitness:** 17.2128
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `f6020b48-4743-41cd-a5bf-cd33031e923e`
+- **Fitness:** 22.6667
+- **Accuracy:** 26.6667
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `1db6453c-6a35-403f-88c3-3aef38e37224`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `5a4e3b8b-0b0e-4c91-b160-abd4b8092afa`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `425abef7-caba-46b7-8ccf-cc7449bec111`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `9c0f788e-c4cb-4fa4-93d6-27a30b8e6b3e`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `17424544-ffc6-4c8d-b410-d252adc41c73`
-- **Fitness:** 22.2222
-- **Accuracy:** 22.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `f7233c81-bdc5-4f93-8794-dac270157401`
+- **Fitness:** 14.1667
+- **Accuracy:** 16.6667
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `b7982fa6-755d-456d-8034-4a3e3de48a6f`
-- **Fitness:** 12.2222
-- **Accuracy:** 12.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 7** **[END]** *(Waits for: 0)* -> State the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> Provide a detailed analysis of the organization’s name, including the specific data points needed for accurate identification and presentation within its context. This analysis should cover the information required to reliably pinpoint the organization and explain the source and significance of that information.
+> **Step 3: Node 3** *(Waits for: 13)* -> Clearly define the limits of the analysis to be performed. Specify the scope, data sources, and any constraints on the analysis.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `37359bf5-326a-4d87-9778-cc17bfbc7035`
-- **Fitness:** 5.5556
-- **Accuracy:** 5.5556
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `028c9996-7d49-4797-8cd7-5dcedffa41be`
+- **Fitness:** 6.6667
+- **Accuracy:** 6.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> As a spatial reasoning expert, determine the spatial relationship between the objects or elements described.
-> **Step 2: Node 13** **[END]** *(Waits for: 8)* -> Output only the category name.
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two points or objects.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `698f71db-ca7c-4cd7-92b9-bcb7c764471b`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `000fbd55-402c-4c40-b086-52594f9de55d`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> As a spatial analyst, determine the spatial relationship and provide the final answer with exactly one word.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the spatial relationship between the entities and assign a relevant relationship type.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> As a data analyst, identify the relationship type and respond with exactly one word.
 
 <br>
 
@@ -2612,19 +2549,19 @@ ERA run in 227.47s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 21 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 235.64s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 254.70s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 21 completed in 242.28 seconds.
+⏱️ Generation 21 completed in 260.71 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 22...
 
-⏱️ Breeding completed in 8.33 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.93 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 22: 8
 
@@ -2633,129 +2570,128 @@ ERA run in 235.64s. with 22.22% accuracy, 22.22 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 22 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.84% | Best Fit: 22.2222   | 289.79s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.67% | Best Fit: 33.3333   | 231.48s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 20 | 3 | 5 | 18.8889 | 5.7838 | 18.8889 | 5.7778 |
-| `2` | 17 | 7 | 9 | 17.2128 | 10.7233 | 17.7778 | 11.4815 |
-| `3` | 17 | 3 | 16 | 18.8889 | 12.9352 | 22.2222 | 14.7981 |
-| `4` | 15 | 4 | 4 | 16.6667 | 12.6528 | 16.6667 | 13.6111 |
-| `5` | 15 | 8 | 11 | 22.2222 | 15.4028 | 22.2222 | 15.8586 |
-| `6` | 15 | 1 | 2 | 10.0000 | 7.7778 | 10.0000 | 7.7778 |
-| `7` | 12 | 5 | 2 | 5.5556 | 2.7828 | 5.5556 | 2.7778 |
-| `8` | 11 | 8 | 1 | 10.0000 | 10.0000 | 10.0000 | 10.0000 |
+| `0` | 19 | 18 | 6 | 26.6667 | 15.0000 | 26.6667 | 15.0000 |
+| `1` | 20 | 3 | 12 | 33.3333 | 27.9630 | 33.3333 | 27.9630 |
+| `2` | 18 | 0 | 5 | 27.3956 | 19.2680 | 32.2222 | 22.6667 |
+| `3` | 16 | 14 | 5 | 31.1111 | 25.1111 | 31.1111 | 25.1111 |
+| `4` | 15 | 2 | 7 | 27.7778 | 23.6328 | 27.7778 | 23.6508 |
+| `5` | 15 | 7 | 3 | 14.1667 | 9.4700 | 16.6667 | 11.1111 |
+| `7` | 13 | 12 | 3 | 10.0000 | 6.2963 | 10.0000 | 6.2963 |
+| `8` | 5 | 2 | 9 | 22.2222 | 9.0405 | 22.2222 | 9.1358 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `bb34e447-9432-4bff-8485-4a0f52fce491`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `7ab7005e-7c66-43b7-b077-27cde88de07d`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `849d6945-33c5-4011-b005-f52566e3eef5`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `86b8f3e9-6cd6-4d62-b809-381e99f94f88`
-- **Fitness:** 17.2128
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `ab076396-3320-49d4-8ec3-b4898bb6a17a`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `2f9fd45b-b784-4ae5-94c4-b76a3176458b`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `6ebb3b16-b527-4403-acc1-49d64cb89219`
+- **Fitness:** 31.1111
+- **Accuracy:** 31.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> State the spatial relation. Analyze the provided information to determine the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `285a4efb-07fe-48fa-8a6b-84857e4c8a6e`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `1543b0f7-6f09-4a77-a5c2-50ba546a4b97`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `ab19a44d-22c2-43fc-a201-ffa64f10c0c3`
-- **Fitness:** 22.2222
-- **Accuracy:** 22.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `6f62615e-8bc6-4273-a945-91325b9fb0c6`
+- **Fitness:** 14.1667
+- **Accuracy:** 16.6667
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `05876a07-59bd-4720-8524-4029e74e4c79`
-- **Fitness:** 10.0000
-- **Accuracy:** 10.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Determine the spatial relationship label associated with the object or entity being described and output it as a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> What single word represents the final answer?
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> Provide a detailed analysis of the organization’s name, including the specific data points needed for accurate identification and presentation within its context. This analysis should cover the information required to reliably pinpoint the organization and explain the source and significance of that information.
+> **Step 3: Node 3** *(Waits for: 13)* -> Clearly define the limits of the analysis to be performed. Specify the scope, data sources, and any constraints on the analysis.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `8b4ed922-7f51-406a-8220-0fae04e23617`
-- **Fitness:** 5.5556
-- **Accuracy:** 5.5556
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> As a spatial reasoning expert, determine the spatial relationship between the objects or elements described.
-> **Step 2: Node 13** **[END]** *(Waits for: 8)* -> Output only the category name.
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `e893afab-5ab7-4be9-9302-7553fc29790f`
+- **Genome ID:** `fd24abd6-8539-4773-a62f-faa81c359b06`
 - **Fitness:** 10.0000
 - **Accuracy:** 10.0000
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Analyze the data and determine the spatial relationship, providing the final answer using exactly one word.
+> **Step 1: Node 6** **[START]** -> Identify the spatial relation.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `41664db1-e0bc-466a-a1b2-3325c99d8445`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
 
 <br>
 
@@ -2763,151 +2699,149 @@ ERA run in 235.64s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 22 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 289.79s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 231.48s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 22 completed in 298.13 seconds.
+⏱️ Generation 22 completed in 237.42 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 23...
 
-⏱️ Breeding completed in 4.70 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 9.83 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 23: 8
+📊 Active Species count for generation 23: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 23 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 10.83% | Best Fit: 22.2222   | 235.96s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.10% | Best Fit: 33.3333   | 253.16s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 21 | 4 | 4 | 18.8889 | 6.6161 | 18.8889 | 6.9444 |
-| `2` | 18 | 8 | 9 | 17.2128 | 10.6402 | 17.7778 | 11.1111 |
-| `3` | 18 | 4 | 14 | 18.8889 | 11.2720 | 22.2222 | 12.9365 |
-| `4` | 16 | 5 | 4 | 16.0556 | 12.9861 | 18.8889 | 15.2778 |
-| `5` | 16 | 9 | 11 | 22.2222 | 18.3838 | 22.2222 | 18.3838 |
-| `6` | 16 | 2 | 3 | 17.6428 | 12.8482 | 17.7778 | 12.9630 |
-| `7` | 13 | 6 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `8` | 12 | 9 | 4 | 10.0000 | 9.1667 | 10.0000 | 9.1667 |
+| `0` | 20 | 19 | 6 | 26.6667 | 14.8148 | 26.6667 | 14.8148 |
+| `1` | 21 | 4 | 14 | 33.3333 | 25.0794 | 33.3333 | 25.0794 |
+| `2` | 19 | 0 | 9 | 27.3956 | 19.7291 | 32.2222 | 23.2099 |
+| `3` | 16 | 0 | 1 | 15.5556 | 15.5556 | 15.5556 | 15.5556 |
+| `4` | 16 | 3 | 10 | 27.7778 | 19.3877 | 27.7778 | 19.6667 |
+| `5` | 16 | 8 | 3 | 13.2222 | 11.6773 | 15.5556 | 13.7037 |
+| `7` | 14 | 13 | 3 | 8.8889 | 4.8181 | 8.8889 | 4.8148 |
+| `8` | 6 | 0 | 4 | 22.2222 | 15.0000 | 22.2222 | 15.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `9bd43eed-8fd2-4eb0-895d-b56ff8642cff`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `28ad2676-f5d1-4b12-b5c8-0341bdac73ed`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `00d91a31-5a8f-49f8-9a3c-72581018db0f`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `eabfd47a-7996-426d-9139-86a3fb571197`
-- **Fitness:** 17.2128
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `55fede49-d1e1-4bd8-8724-80e3a2cc41fe`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `450b94b4-4206-4b18-b81b-058377697a4d`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `a496228a-d2cf-4d51-a49c-efc17a8dd179`
+- **Fitness:** 15.5556
+- **Accuracy:** 15.5556
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> Determine the spatial relationship between the objects and provide the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `a2ffec57-480e-4d2d-ac1b-aab601ec5d08`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
+- **Genome ID:** `d1141c62-4de2-44b5-b565-13e8396b2e31`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 14** *(Waits for: 1)* -> Identify the core elements of the situation and articulate their relative positions within the context.
-> **Step 3: Node 0** **[END]** *(Waits for: 14)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `7a563d18-3e85-4900-9104-78b25a1f4fb2`
+- **Genome ID:** `7d44c0c3-635f-4ecd-a1c6-e80cf61af33d`
+- **Fitness:** 13.2222
+- **Accuracy:** 15.5556
+- **Topology:** 4 Nodes, 3 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> As a data analyst specializing in organization identification, detail the information required to accurately identify and present the organization’s name, alongside the context in which it’s found. Specify the types of data needed (e.g., text, metadata, location) and the criteria for accurate identification, considering potential ambiguities and variations in naming conventions.
+> **Step 3: Node 3** *(Waits for: 13)* -> Clearly define the limits of the analysis to be performed. Specify the scope, data sources, and any constraints on the analysis.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `ad43d6d2-6fde-42f9-8576-b1710d350d4c`
+- **Fitness:** 8.8889
+- **Accuracy:** 8.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two or more objects.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `3a5f74e1-140c-4dca-843e-30dc050c59cb`
 - **Fitness:** 22.2222
 - **Accuracy:** 22.2222
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `2a0b39c3-7eef-4749-83f4-0275504770a1`
-- **Fitness:** 17.6428
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> State the final answer. Provide a single word representing the answer.
-
-<br>
-
-#### Species `7` Champion
-- **Genome ID:** `47e0b241-e0c5-4afe-812e-1be803db3ada`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> As a spatial reasoning expert, analyze the spatial relationships between the described objects or elements. Provide a detailed description of how they relate to each other in space.
-> **Step 2: Node 15** **[END]** *(Waits for: 8)* -> What category name is this?
-
-<br>
-
-#### Species `8` Champion
-- **Genome ID:** `e1943bea-4aaa-4f4a-8a7a-106478b0074f`
-- **Fitness:** 10.0000
-- **Accuracy:** 10.0000
-- **Topology:** 1 Nodes, 0 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> As a spatial analyst, analyze the data and determine the spatial relationship, providing the final answer using exactly one word.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
 
 <br>
 
@@ -2915,152 +2849,151 @@ ERA run in 289.79s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 23 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 235.96s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 253.16s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 23 completed in 240.67 seconds.
+⏱️ Generation 23 completed in 262.99 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 24...
 
-⏱️ Breeding completed in 5.64 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 7.51 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 24: 7
+📊 Active Species count for generation 24: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 24 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 11.90% | Best Fit: 22.2222   | 238.95s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.40% | Best Fit: 33.3333   | 243.73s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 22 | 5 | 5 | 16.0556 | 11.3333 | 18.8889 | 13.3333 |
-| `2` | 19 | 9 | 4 | 17.2128 | 14.7298 | 17.7778 | 15.0000 |
-| `3` | 19 | 5 | 6 | 18.8889 | 17.1574 | 22.2222 | 20.1852 |
-| `4` | 17 | 6 | 7 | 16.6667 | 10.7475 | 17.7778 | 12.2222 |
-| `5` | 17 | 10 | 14 | 22.2222 | 13.1767 | 22.2222 | 13.1746 |
-| `6` | 17 | 3 | 8 | 15.4247 | 11.8385 | 15.5556 | 12.3611 |
-| `7` | 13 | 7 | 1 | 7.7778 | 7.7778 | 7.7778 | 7.7778 |
-| `8` | 13 | 10 | 5 | 11.1111 | 9.7778 | 11.1111 | 9.7778 |
+| `0` | 21 | 20 | 4 | 26.6667 | 24.7222 | 26.6667 | 24.7222 |
+| `1` | 22 | 5 | 11 | 33.3333 | 29.8990 | 33.3333 | 29.8990 |
+| `2` | 20 | 1 | 10 | 27.3956 | 17.8517 | 32.2222 | 20.6667 |
+| `3` | 17 | 1 | 9 | 21.0053 | 13.9210 | 21.1111 | 13.9506 |
+| `4` | 17 | 4 | 5 | 27.7778 | 20.7402 | 27.7778 | 21.3333 |
+| `5` | 17 | 9 | 3 | 11.5647 | 6.0619 | 12.2222 | 6.6667 |
+| `7` | 15 | 14 | 2 | 20.0000 | 10.0050 | 20.0000 | 10.0000 |
+| `8` | 7 | 1 | 6 | 20.0000 | 13.8889 | 20.0000 | 13.8889 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `3c6f6502-048e-4cae-87ca-993c44a6435b`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `c8437a32-7e66-4568-9615-d13f67f7446e`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 11** *(Waits for: 9)* -> Examine the text to identify and describe the spatial relationships between entities and their roles within the given context.
-> **Step 3: Node 3** **[END]** *(Waits for: 11)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship between entities. Output only the label.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `62f8264b-ce18-4b4e-9012-25d951e6d490`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `6f2ad458-ba26-4816-a96e-11072b40af52`
-- **Fitness:** 17.2128
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `ded4a815-d514-4d80-a068-af75cde44816`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `26bd02ad-d3ff-4305-9867-17da74fb35f3`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
+- **Genome ID:** `2add9ae7-fc89-450f-9de6-abe09d0a4635`
+- **Fitness:** 21.0053
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 11** **[START]** -> As a spatial analyst, identify the spatial relationships between the entities presented, considering proximity, distance, and directional relationships.
+> **Step 2: Node 6** *(Waits for: 11)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `c349d048-a011-48c7-9767-d72bff2bc46a`
-- **Fitness:** 16.6667
-- **Accuracy:** 17.7778
+- **Genome ID:** `5fd871c9-8ea7-4bb8-9353-a554703314b4`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 14** *(Waits for: 1)* -> Identify the core elements of the situation and articulate their relative positions within the context.
-> **Step 3: Node 0** **[END]** *(Waits for: 14)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `a171d4c6-c486-4347-a231-3f7c82a4e090`
-- **Fitness:** 22.2222
-- **Accuracy:** 22.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation analyst, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `d31681ff-d57d-4a10-a375-559d04ccd902`
-- **Fitness:** 15.4247
-- **Accuracy:** 15.5556
+- **Genome ID:** `1405e688-f6e0-4068-926c-e0d110b60f8d`
+- **Fitness:** 11.5647
+- **Accuracy:** 12.2222
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> State the final answer. Provide a single word representing the answer.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> As a data analyst specializing in organization identification, detail the information required to accurately identify and present the organization's name, alongside the context in which it’s found.
+> **Step 3: Node 4** **[END]** *(Waits for: 13)* -> Analyze the provided information. Identify the spatial relationship. Respond using exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `585be2a0-b5c8-48a6-87b8-e5d8d5d4d9dd`
-- **Fitness:** 7.7778
-- **Accuracy:** 7.7778
+- **Genome ID:** `3a935a8e-5ce7-4623-b52a-949dc3df7689`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Examine the provided data to understand its spatial context.
-> **Step 2: Node 7** **[END]** *(Waits for: 8)* -> Express the final answer. Synthesize the analysis into a concise, single-word statement.
+> **Step 1: Node 6** **[START]** -> Describe the spatial relationship between the entities and label it accordingly.
+> **Step 2: Node 14** **[END]** *(Waits for: 6)* -> As a data analyst, identify the relationship type and respond with exactly one word.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `7fa16a75-a19e-4988-9f9c-54b5ea6413be`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 1 Nodes, 0 Enabled Connections
+- **Genome ID:** `424828c6-9f7f-4dd5-b56f-17b26b6b355d`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Analyze the spatial data and identify the spatial relationship, providing the final answer using exactly one word.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Analyze the data. Identify the relationship type. Respond using exactly one word.
 
 <br>
 
@@ -3068,151 +3001,149 @@ ERA run in 235.96s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 24 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 238.95s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 243.73s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 24 completed in 244.60 seconds.
+⏱️ Generation 24 completed in 251.24 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 25...
 
-⏱️ Breeding completed in 6.92 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.98 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 25: 8
+📊 Active Species count for generation 25: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 25 Report
-**Active Species:** 8 | **Global Best Fitness:** 22.2222
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 22.22% / Avg Acc: 9.84% | Best Fit: 22.2222   | 283.72s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.94% | Best Fit: 33.3333   | 231.78s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 23 | 6 | 9 | 16.0556 | 10.5999 | 18.8889 | 12.4691 |
-| `2` | 20 | 10 | 9 | 15.0139 | 11.3994 | 15.5556 | 11.9753 |
-| `3` | 20 | 6 | 15 | 18.8889 | 9.8764 | 22.2222 | 11.2902 |
-| `4` | 18 | 7 | 1 | 16.6667 | 16.6667 | 16.6667 | 16.6667 |
-| `5` | 18 | 11 | 5 | 22.2222 | 16.0000 | 22.2222 | 16.0000 |
-| `6` | 18 | 4 | 6 | 15.4539 | 8.8315 | 15.5556 | 8.8889 |
-| `7` | 14 | 8 | 1 | 8.8889 | 8.8889 | 8.8889 | 8.8889 |
-| `8` | 14 | 11 | 4 | 11.1111 | 10.2778 | 11.1111 | 10.2778 |
+| `1` | 23 | 6 | 12 | 33.3333 | 26.6667 | 33.3333 | 26.6667 |
+| `2` | 21 | 2 | 6 | 27.3956 | 23.3017 | 32.2222 | 27.4074 |
+| `3` | 18 | 2 | 3 | 14.4444 | 12.5926 | 14.4444 | 12.5926 |
+| `4` | 18 | 5 | 10 | 27.7778 | 18.0647 | 27.7778 | 18.1111 |
+| `5` | 18 | 10 | 2 | 4.7222 | 2.3661 | 5.5556 | 2.7778 |
+| `7` | 15 | 0 | 2 | 7.7778 | 7.2222 | 7.7778 | 7.2222 |
+| `8` | 8 | 2 | 7 | 20.0000 | 10.1587 | 20.0000 | 10.1587 |
+| `9` | 0 | 0 | 8 | 26.6667 | 12.0858 | 26.6667 | 12.0833 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `3b97b394-8ee0-4a04-9db4-216615d1cd74`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `4ce2c826-278a-4d4c-9139-7b62c8d58ac3`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 11** *(Waits for: 9)* -> Examine the text to identify and describe the spatial relationships between entities and their roles within the given context.
-> **Step 3: Node 3** **[END]** *(Waits for: 11)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship between entities. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `ee027a12-60a2-4c2f-b6d4-8a0dfd37f793`
-- **Fitness:** 15.0139
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `3537a46a-e0ff-4370-9446-ac5459f8b417`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `80dad7db-4f30-43c6-8203-f7d42ede42ba`
-- **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `a96504c9-ee80-47bc-a44b-1b69f2298dfa`
+- **Fitness:** 14.4444
+- **Accuracy:** 14.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> As a predictive analyst, identify the single most likely outcome and respond with exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `b8782264-f192-4305-9f10-8fa86b96db39`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `793edb4e-d70b-4239-8a22-738be8a3be40`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `5` Champion
-- **Genome ID:** `6c87c67d-7839-4a18-bc31-46ca7a9fde19`
-- **Fitness:** 22.2222
-- **Accuracy:** 22.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `79991543-0794-42b9-8376-28b3c3cc30f4`
+- **Fitness:** 4.7222
+- **Accuracy:** 5.5556
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> As a spatial relation specialist, determine the spatial relation label and output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `3c2d326b-0235-498c-a28c-a89e942a877d`
-- **Fitness:** 15.4539
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> State the final answer. Provide a single word representing the answer.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 13** *(Waits for: 1)* -> As a data analyst specializing in organization identification, detail the information required to accurately identify and present the organization’s name, alongside the context in which it’s found. Specify the types of data needed (e.g., text, metadata, location) and the criteria for accurate identification, considering potential ambiguities and variations in naming conventions.
+> **Step 3: Node 3** *(Waits for: 13)* -> Outline the boundaries of the analysis – including data sources, specific parameters, and any limitations impacting the results.
+> **Step 4: Node 4** **[END]** *(Waits for: 3)* -> As a spatial reasoning specialist, identify the spatial relation and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `cfdf094a-4f4f-4f09-bc3c-324133cd41ab`
-- **Fitness:** 8.8889
-- **Accuracy:** 8.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `533553ea-bcb8-497a-b85c-044dd20f2e00`
+- **Fitness:** 7.7778
+- **Accuracy:** 7.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Examine the provided data to understand its spatial context.
-> **Step 2: Node 7** **[END]** *(Waits for: 8)* -> Express the final answer. Synthesize the analysis into a concise, single-word statement.
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two points or objects.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `141ffe5c-80c7-49f5-94aa-973e1349accd`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
+- **Genome ID:** `eba94c84-8b3f-4a22-8e76-f68b25dd09e9`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Analyze the data. Identify the relationship type. Respond using exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `9cd14c94-cd20-4dcc-b081-aa849f774732`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Analyze the spatial data and identify the spatial relationship, providing the final answer using exactly one word.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
 
 <br>
 
@@ -3220,151 +3151,146 @@ ERA run in 238.95s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 25 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 283.72s. with 22.22% accuracy, 22.22 best fitness.
+ERA run in 231.78s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 25 completed in 290.65 seconds.
+⏱️ Generation 25 completed in 236.76 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 26...
 
-⏱️ Breeding completed in 6.70 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.99 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 26: 8
+📊 Active Species count for generation 26: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 26 Report
-**Active Species:** 8 | **Global Best Fitness:** 24.4444
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 24.44% / Avg Acc: 9.79% | Best Fit: 24.4444   | 242.45s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.50% | Best Fit: 33.3333   | 228.50s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 24 | 7 | 6 | 16.0556 | 6.7803 | 18.8889 | 7.9630 |
-| `2` | 21 | 11 | 7 | 15.0139 | 9.2127 | 15.5556 | 10.0000 |
-| `3` | 21 | 7 | 11 | 18.8889 | 14.7787 | 22.2222 | 16.2626 |
-| `4` | 19 | 8 | 7 | 16.6667 | 8.1140 | 16.6667 | 8.3117 |
-| `5` | 19 | 12 | 8 | 24.4444 | 19.0278 | 24.4444 | 19.0278 |
-| `6` | 19 | 5 | 5 | 15.4539 | 4.7812 | 15.5556 | 4.8889 |
-| `7` | 15 | 9 | 2 | 12.2222 | 11.1111 | 12.2222 | 11.1111 |
-| `8` | 15 | 12 | 4 | 12.2222 | 10.8333 | 12.2222 | 10.8333 |
+| `0` | 22 | 21 | 2 | 18.8889 | 17.2222 | 18.8889 | 17.2222 |
+| `1` | 24 | 7 | 12 | 33.3333 | 24.8156 | 33.3333 | 24.8148 |
+| `2` | 22 | 3 | 10 | 27.3956 | 17.5720 | 32.2222 | 20.6667 |
+| `3` | 19 | 3 | 6 | 18.8889 | 14.4249 | 18.8889 | 14.4444 |
+| `4` | 19 | 6 | 6 | 27.7778 | 16.6601 | 27.7778 | 16.6667 |
+| `7` | 16 | 1 | 4 | 8.8889 | 6.6692 | 8.8889 | 6.6667 |
+| `8` | 9 | 3 | 5 | 20.0000 | 12.4444 | 20.0000 | 12.4444 |
+| `9` | 1 | 0 | 5 | 26.6667 | 20.8889 | 26.6667 | 20.8889 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `07c8c172-8283-4857-9478-c05ccd78da15`
-- **Fitness:** 16.0556
+#### Species `0` Champion
+- **Genome ID:** `cab58b7f-076a-4335-af1a-6920ba250ad7`
+- **Fitness:** 18.8889
 - **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 11** *(Waits for: 9)* -> Examine the text to identify and describe the spatial relationships between entities and their roles within the given context.
-> **Step 3: Node 3** **[END]** *(Waits for: 11)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship between entities. Output only the label.
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome and respond with exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `fb3e53bb-8739-4786-80e6-ffd91a0d8612`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `867f309a-b1f7-4d74-9711-607fd720258b`
-- **Fitness:** 15.0139
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `868619e4-26d8-4a35-853b-58d2e3f9da69`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `2e0e574e-0d6b-489e-81ba-c391d7bd768f`
+- **Genome ID:** `f806d387-729f-42fb-8a6f-748b4c4775c4`
 - **Fitness:** 18.8889
-- **Accuracy:** 22.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Accuracy:** 18.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with the single label.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `355f52cb-6fa4-48d4-9801-f5d2be387abc`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `1051efd1-feed-42a5-9f7d-16eca6904567`
-- **Fitness:** 24.4444
-- **Accuracy:** 24.4444
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `0d755cc7-701a-4a02-a49b-4532609dbeb9`
-- **Fitness:** 15.4539
-- **Accuracy:** 15.5556
+- **Genome ID:** `2e3cd86d-a891-46ae-ad05-2a454361b257`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> Final answer: One word.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `8448308a-7616-4c45-b824-ceb19cf26ff3`
-- **Fitness:** 12.2222
-- **Accuracy:** 12.2222
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `8f931580-7cb1-4753-a513-87a4352b4fa2`
+- **Fitness:** 8.8889
+- **Accuracy:** 8.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Examine the provided data to understand its spatial context.
-> **Step 2: Node 7** **[END]** *(Waits for: 8)* -> Express the final answer. Synthesize the analysis into a concise, single-word statement.
+> **Step 1: Node 6** **[START]** -> Identify the spatial relation.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `37946186-cd06-4406-8c48-5ab52d931a1b`
-- **Fitness:** 12.2222
-- **Accuracy:** 12.2222
+- **Genome ID:** `8463c583-8c16-449c-9904-6b221c221677`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Analyze the data. Identify the relationship type. Respond using exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `8621da21-78c8-4d94-a260-d0d5c8c0f7f7`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Examine the data. Analyze the spatial relationships within the data. Provide the final answer using exactly one word.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
 
 <br>
 
@@ -3372,19 +3298,19 @@ ERA run in 283.72s. with 22.22% accuracy, 22.22 best fitness.
 ====================================================================
 📊 Generation 26 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 242.45s. with 24.44% accuracy, 24.44 best fitness.
+ERA run in 228.50s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 26 completed in 249.16 seconds.
+⏱️ Generation 26 completed in 234.50 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 27...
 
-⏱️ Breeding completed in 5.79 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.27 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 27: 8
 
@@ -3393,130 +3319,137 @@ ERA run in 242.45s. with 24.44% accuracy, 24.44 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 27 Report
-**Active Species:** 8 | **Global Best Fitness:** 24.4444
+**Active Species:** 9 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 24.44% / Avg Acc: 10.32% | Best Fit: 24.4444   | 265.43s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.78% | Best Fit: 33.3333   | 213.92s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 25 | 8 | 8 | 16.0556 | 8.9899 | 18.8889 | 10.5749 |
-| `2` | 22 | 12 | 4 | 15.0139 | 9.9177 | 15.5556 | 10.8333 |
-| `3` | 22 | 8 | 9 | 19.8333 | 12.3120 | 23.3333 | 14.1975 |
-| `4` | 20 | 9 | 2 | 16.6667 | 13.5278 | 16.6667 | 14.4444 |
-| `5` | 20 | 0 | 12 | 24.4444 | 17.4074 | 24.4444 | 17.4074 |
-| `6` | 20 | 6 | 6 | 15.4539 | 6.0993 | 15.5556 | 6.1747 |
-| `7` | 16 | 10 | 4 | 11.1111 | 8.8889 | 11.1111 | 8.8889 |
-| `8` | 16 | 13 | 5 | 11.1111 | 10.2222 | 11.1111 | 10.2222 |
+| `0` | 23 | 22 | 5 | 27.7778 | 18.0000 | 27.7778 | 18.0000 |
+| `1` | 25 | 8 | 12 | 33.3333 | 30.2778 | 33.3333 | 30.2778 |
+| `2` | 23 | 4 | 6 | 27.3956 | 17.0092 | 32.2222 | 20.0000 |
+| `3` | 20 | 4 | 4 | 18.8889 | 14.1667 | 18.8889 | 14.1667 |
+| `4` | 20 | 7 | 7 | 27.7778 | 21.2362 | 27.7778 | 21.2698 |
+| `7` | 17 | 2 | 3 | 6.6667 | 2.2289 | 6.6667 | 2.2222 |
+| `8` | 10 | 4 | 4 | 22.2222 | 16.3889 | 22.2222 | 16.3889 |
+| `9` | 2 | 1 | 6 | 26.6667 | 11.6667 | 26.6667 | 11.6667 |
+| `10` | 0 | 0 | 3 | 26.6667 | 16.2963 | 26.6667 | 16.2963 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `72f85ec3-561d-43a1-aa23-b750d15dfffe`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `331bb2a5-6bcf-418c-8310-97c8b56696b8`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 11** *(Waits for: 9)* -> Examine the text to identify and describe the spatial relationships between entities and their roles within the given context.
-> **Step 3: Node 3** **[END]** *(Waits for: 11)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship between entities. Output only the label.
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `7e214cb7-9f36-4c5b-9f08-ccf5e4257727`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `7fe14332-0969-475e-8b43-d74cc867fdbe`
-- **Fitness:** 15.0139
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `a00cc9ef-c740-4d5a-8d19-42309738b1cc`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 3** *(Waits for: 0)* -> Determine the spatial relationship between the given label and the final answer. Analyze the provided context to establish the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer as a single word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `a3f5ef7a-db11-4127-bb46-728f0d3a292b`
-- **Fitness:** 19.8333
-- **Accuracy:** 23.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `bb67d0bd-2dbf-4b95-a4ca-56f9e8b6f415`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with the single label.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `bc829de0-7611-4384-af16-4b8808b1f362`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `d814da82-af02-40e2-8cd4-6f2a7c6baf6c`
-- **Fitness:** 24.4444
-- **Accuracy:** 24.4444
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `9065d965-fcac-4b7a-bcf0-82f88f97f17e`
-- **Fitness:** 15.4539
-- **Accuracy:** 15.5556
+- **Genome ID:** `b13170d4-c082-43b7-a355-10f24227ece2`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> Final answer: One word.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `44b03a34-2731-4b10-9e31-a82243c6812f`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `ec9e8788-c37e-4324-b80e-787dfc62540e`
+- **Fitness:** 6.6667
+- **Accuracy:** 6.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 8** **[START]** -> Examine the provided data to understand its spatial context.
-> **Step 2: Node 7** **[END]** *(Waits for: 8)* -> Express the final answer. Synthesize the analysis into a concise, single-word statement.
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two or more entities.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `df7dbb59-761e-4e52-b570-81eb9d8ce1f8`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
+- **Genome ID:** `6f528540-a141-467e-b080-0912d54ede72`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `b5bfa1f1-ef51-4685-a00a-ea74bf78c3e8`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Analyze the data and identify the spatial relationship. Provide the final answer using exactly one word.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `964a6804-723e-4650-a45f-3813e0fbf06a`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the information provided, identify the single most likely outcome and respond with exactly one word.
 
 <br>
 
@@ -3524,19 +3457,19 @@ ERA run in 242.45s. with 24.44% accuracy, 24.44 best fitness.
 ====================================================================
 📊 Generation 27 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 265.43s. with 24.44% accuracy, 24.44 best fitness.
+ERA run in 213.92s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 27 completed in 271.23 seconds.
+⏱️ Generation 27 completed in 218.19 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 28...
 
-⏱️ Breeding completed in 5.61 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.85 seconds. Generated 50 offspring.
 
 📊 Active Species count for generation 28: 8
 
@@ -3545,116 +3478,126 @@ ERA run in 265.43s. with 24.44% accuracy, 24.44 best fitness.
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 28 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 12.14% | Best Fit: 26.6667   | 239.48s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.94% | Best Fit: 33.3333   | 220.20s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 26 | 9 | 7 | 16.0556 | 10.1205 | 18.8889 | 11.9048 |
-| `2` | 23 | 13 | 7 | 15.4539 | 9.3502 | 15.5556 | 9.6825 |
-| `3` | 23 | 0 | 9 | 20.7778 | 17.2716 | 24.4444 | 19.3827 |
-| `4` | 21 | 10 | 7 | 16.6667 | 10.3203 | 16.6667 | 10.3175 |
-| `5` | 21 | 1 | 11 | 26.6667 | 20.4040 | 26.6667 | 20.4040 |
-| `6` | 21 | 7 | 5 | 14.4444 | 5.1151 | 14.4444 | 5.1111 |
-| `8` | 17 | 14 | 4 | 11.1111 | 10.0000 | 11.1111 | 10.0000 |
+| `1` | 26 | 9 | 12 | 33.3333 | 27.2222 | 33.3333 | 27.2222 |
+| `2` | 24 | 5 | 5 | 27.3956 | 18.5264 | 32.2222 | 21.7778 |
+| `3` | 21 | 5 | 6 | 23.3333 | 17.0348 | 23.3333 | 17.0370 |
+| `4` | 21 | 8 | 6 | 27.7778 | 17.3360 | 27.7778 | 17.7778 |
+| `7` | 17 | 3 | 1 | 8.8889 | 8.8889 | 8.8889 | 8.8889 |
+| `8` | 11 | 5 | 6 | 22.2222 | 13.3333 | 22.2222 | 13.3333 |
+| `9` | 3 | 2 | 3 | 26.6667 | 14.8148 | 26.6667 | 14.8148 |
+| `10` | 1 | 0 | 11 | 28.8889 | 17.9807 | 28.8889 | 17.9798 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `485b8b49-850b-4b80-b2b2-93dfde4244c0`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `be689034-5d73-4d43-bd63-fe1b9e0ee0d6`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 11** *(Waits for: 9)* -> Examine the text to identify and describe the spatial relationships between entities and their roles within the given context.
-> **Step 3: Node 3** **[END]** *(Waits for: 11)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship between entities. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `e362302d-dd45-45fe-98ac-0fec5a186166`
-- **Fitness:** 15.4539
-- **Accuracy:** 15.5556
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `1f1a3ea6-040c-4c9b-83fb-1edbc5a74a1c`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 0** **[START]** -> Identify the spatial relation label (e.g., ‘left’, ‘right’, ‘above’, ‘below’) and provide it with a single word.
-> **Step 2: Node 11** *(Waits for: 0)* -> Determine the location of the identified entity within the text.
-> **Step 3: Node 7** **[END]** *(Waits for: 11)* -> Final answer: One word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `ca10a2de-eff1-49d2-9bae-cc31e9e9359c`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `dd9e589f-1e2a-433a-b74c-f0970685a92e`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationships between the entities depicted.
+> **Step 2: Node 4** **[END]** *(Waits for: 11)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `a6aef396-dd12-458c-ba20-4c18857259db`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `ad7d835a-4a61-42f5-8e4d-4a1aedb1a050`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `e3e32487-9d8d-4d51-8451-1f4a0a56b4a9`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `523c994b-2ab3-496b-8c1f-b671ac3fd6fd`
+- **Fitness:** 8.8889
+- **Accuracy:** 8.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `0b8a74e0-0c5c-45a2-bba6-ae9eea90488b`
-- **Fitness:** 14.4444
-- **Accuracy:** 14.4444
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 11** **[START]** -> Identify the spatial relationship described in the text, specifying the relationship (e.g., above, below, left of, right of, next to).
-> **Step 2: Node 7** **[END]** *(Waits for: 11)* -> Provide the final answer as a single word.
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two points or objects.
 
 <br>
 
 #### Species `8` Champion
-- **Genome ID:** `32db81d3-8ae4-4c28-ba7f-97777ddb339c`
-- **Fitness:** 11.1111
-- **Accuracy:** 11.1111
+- **Genome ID:** `fcd981ba-9c64-441d-ac0b-033692692cea`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `90803f56-f638-43d5-81f5-381827a4d6fc`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
 - **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 7** **[START]** -> Analyze the data and identify the spatial relationship. Provide the final answer using exactly one word.
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `b376d6ca-ac19-477f-862b-73e79df6c51c`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -3662,112 +3605,148 @@ ERA run in 265.43s. with 24.44% accuracy, 24.44 best fitness.
 ====================================================================
 📊 Generation 28 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 239.48s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 220.20s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 28 completed in 245.10 seconds.
+⏱️ Generation 28 completed in 226.06 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 29...
 
-⏱️ Breeding completed in 5.65 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.56 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 29: 6
+📊 Active Species count for generation 29: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 29 Report
-**Active Species:** 5 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.94% | Best Fit: 26.6667   | 304.38s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.04% | Best Fit: 33.3333   | 211.62s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 27 | 10 | 18 | 17.3722 | 8.7889 | 20.0000 | 9.8148 |
-| `2` | 24 | 14 | 9 | 17.1239 | 12.6657 | 18.8889 | 13.0864 |
-| `3` | 24 | 0 | 6 | 20.7778 | 14.3241 | 24.4444 | 16.8519 |
-| `4` | 22 | 11 | 5 | 16.6667 | 10.4444 | 16.6667 | 10.4444 |
-| `5` | 22 | 0 | 12 | 26.6667 | 20.5556 | 26.6667 | 20.5556 |
+| `1` | 27 | 10 | 11 | 33.3333 | 30.1010 | 33.3333 | 30.1010 |
+| `2` | 25 | 6 | 6 | 27.3956 | 19.2455 | 32.2222 | 22.5926 |
+| `3` | 22 | 6 | 6 | 23.3333 | 20.1852 | 23.3333 | 20.1852 |
+| `4` | 22 | 9 | 6 | 27.7778 | 14.2440 | 27.7778 | 15.0000 |
+| `7` | 18 | 4 | 5 | 14.4444 | 9.1111 | 14.4444 | 9.1111 |
+| `8` | 12 | 6 | 5 | 22.2222 | 14.8909 | 22.2222 | 14.8889 |
+| `9` | 4 | 3 | 4 | 25.5556 | 15.2778 | 25.5556 | 15.2778 |
+| `10` | 2 | 0 | 7 | 28.8889 | 19.3665 | 28.8889 | 19.3651 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `539ac61a-6075-4b79-891e-0982e74dfa02`
-- **Fitness:** 17.3722
-- **Accuracy:** 20.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `76b03e07-c113-4047-8c6c-3798600d5661`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> Analyze the context and identify the primary variables, their relationships, and the overall scope of the information presented.
-> **Step 3: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation label. Select the most appropriate label from the provided options. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `c0e69bc7-63f3-4c49-a0f8-46b66af2f42a`
-- **Fitness:** 17.1239
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `da9dc57a-7c52-4fed-b730-e823dec78525`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 11** **[START]** -> What spatial relation does the text indicate?
-> **Step 2: Node 3** *(Waits for: 11)* -> Establish the spatial relationship between the label and the final answer, and analyze the provided context to determine the correct spatial relationship.
-> **Step 3: Node 7** **[END]** *(Waits for: 3)* -> Provide the final answer. Select a single word representing the category.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `84b5cb72-2f36-4a15-ac41-7433ba7f3bdc`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `faa5d8e5-bd9f-4da1-b26c-0c531f97f1ad`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationships between the entities depicted.
+> **Step 2: Node 4** **[END]** *(Waits for: 11)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `5c36b22e-4043-4d2d-ac55-d71ab2de37f0`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `6e8f2334-bd42-464f-9904-c7bbb29ac387`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `e59d01e4-e1d4-4f18-8811-16df1c143965`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `7` Champion
+- **Genome ID:** `c1205b43-afb0-4307-80d8-e1a21e14ade3`
+- **Fitness:** 14.4444
+- **Accuracy:** 14.4444
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Analyze the visual representation and identify the spatial relationships between the entities depicted – e.g., proximity, distance, overlap, containment, etc.
+> **Step 2: Node 6** **[END]** *(Waits for: 11)* -> What one-word spatial relationship best describes the data?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `f700e80c-2eeb-4bde-8957-f7179984eef7`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `21484dd3-7e1d-44b6-be41-53a955e20116`
+- **Fitness:** 25.5556
+- **Accuracy:** 25.5556
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Identify the single most likely outcome. Prioritize the most probable outcome based on the provided information. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `6f9ae57e-8c05-45b1-9042-1dbb66327881`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -3775,112 +3754,147 @@ ERA run in 239.48s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 29 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 304.38s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 211.62s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 29 completed in 310.03 seconds.
+⏱️ Generation 29 completed in 216.18 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 30...
 
-⏱️ Breeding completed in 6.90 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.52 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 30: 4
+📊 Active Species count for generation 30: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 30 Report
-**Active Species:** 5 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 10.30% | Best Fit: 26.6667   | 265.95s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.58% | Best Fit: 33.3333   | 197.52s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 28 | 0 | 7 | 17.0000 | 5.8073 | 20.0000 | 6.8254 |
-| `2` | 24 | 0 | 5 | 11.3333 | 3.2800 | 13.3333 | 3.8541 |
-| `3` | 25 | 1 | 10 | 20.7778 | 13.6843 | 24.4444 | 16.0000 |
-| `4` | 23 | 12 | 6 | 16.6667 | 10.6450 | 16.6667 | 10.6450 |
-| `5` | 23 | 1 | 22 | 26.6667 | 15.1726 | 26.6667 | 15.9596 |
+| `1` | 28 | 11 | 12 | 33.3333 | 30.2778 | 33.3333 | 30.2778 |
+| `2` | 26 | 7 | 6 | 27.3956 | 18.1395 | 32.2222 | 21.2963 |
+| `3` | 23 | 7 | 11 | 23.3333 | 14.3443 | 23.3333 | 14.3434 |
+| `4` | 23 | 10 | 5 | 27.7778 | 18.8349 | 27.7778 | 18.8889 |
+| `7` | 19 | 5 | 1 | 6.6667 | 6.6667 | 6.6667 | 6.6667 |
+| `8` | 13 | 7 | 5 | 23.3333 | 17.7798 | 23.3333 | 17.7778 |
+| `9` | 5 | 4 | 3 | 25.5556 | 17.4074 | 25.5556 | 17.4074 |
+| `10` | 3 | 1 | 7 | 28.8889 | 15.7171 | 28.8889 | 15.7143 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `1f264b8c-c91d-4796-b814-2f95706fa9d9`
-- **Fitness:** 17.0000
-- **Accuracy:** 20.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `7be473b6-106f-46c4-9c36-bf755f519af0`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> Analyze the context and identify the primary variables, their relationships, and the overall scope of the information presented.
-> **Step 3: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation label. Select the most appropriate label from the provided options. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `460b461b-b919-4644-b98a-fc2f363ba9c6`
-- **Fitness:** 11.3333
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `bf729b93-0dea-4a93-afb1-13a73cd63fbf`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all the key variables involved in this context and briefly describe their purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> Detail how each variable contributes to the overall solution, explaining its function within the task.
-> **Step 3: Node 0** **[END]** *(Waits for: 12)* -> Determine the spatial relationship between the entities and output the label using exactly one word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `d7796f66-857b-422b-9d98-515bc5671251`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `6bc87d16-2a5c-41cf-ad06-98f55bce6e17`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationships between the entities depicted.
+> **Step 2: Node 4** **[END]** *(Waits for: 11)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `9aad3b02-b9a0-4cee-89ee-ad043142700d`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `08560a4c-4bcb-4b9c-ac57-1a6c64ca5415`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `a5fd1daf-e2ae-45a2-860e-4eda5baac04a`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `7` Champion
+- **Genome ID:** `99ddf8ba-276d-463e-b0bb-54f4e1dd3a31`
+- **Fitness:** 6.6667
+- **Accuracy:** 6.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two or more entities.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `fe698b7b-4b2e-4814-b58e-f4927816548a`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `68f10b6c-3588-4385-b506-0595538e0e32`
+- **Fitness:** 25.5556
+- **Accuracy:** 25.5556
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `027f8757-1bf7-463e-afed-d211308b1f9c`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -3888,111 +3902,146 @@ ERA run in 304.38s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 30 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 265.95s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 197.52s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 30 completed in 272.86 seconds.
+⏱️ Generation 30 completed in 202.04 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 31...
 
-⏱️ Breeding completed in 5.31 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.37 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 31: 5
+📊 Active Species count for generation 31: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 31 Report
-**Active Species:** 5 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.15% | Best Fit: 26.6667   | 261.82s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 19.12% | Best Fit: 33.3333   | 205.09s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 29 | 1 | 4 | 16.0556 | 4.0214 | 18.8889 | 4.7222 |
-| `2` | 25 | 1 | 8 | 18.8889 | 8.0303 | 18.8889 | 9.0278 |
-| `3` | 26 | 2 | 15 | 20.7778 | 13.0273 | 24.4444 | 14.8148 |
-| `4` | 24 | 13 | 5 | 16.6667 | 10.2318 | 16.6667 | 10.9652 |
-| `5` | 24 | 2 | 18 | 26.6667 | 18.5617 | 26.6667 | 18.9506 |
+| `1` | 29 | 12 | 16 | 33.3333 | 28.2639 | 33.3333 | 28.2639 |
+| `2` | 27 | 8 | 6 | 27.3956 | 19.8344 | 32.2222 | 23.3333 |
+| `3` | 24 | 8 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
+| `4` | 24 | 11 | 6 | 27.7778 | 20.5483 | 27.7778 | 20.5556 |
+| `7` | 20 | 6 | 4 | 8.8889 | 4.4444 | 8.8889 | 4.4444 |
+| `8` | 14 | 0 | 6 | 23.3333 | 20.7407 | 23.3333 | 20.7407 |
+| `9` | 6 | 5 | 6 | 26.6667 | 20.9259 | 26.6667 | 20.9259 |
+| `10` | 4 | 2 | 5 | 28.8889 | 17.5576 | 28.8889 | 17.5556 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `5346158e-12ac-4827-8fee-c82270f7dd73`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `0ebe1b1f-a4aa-44c4-a34c-c507f3ab373b`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 2** *(Waits for: 1)* -> Identify the boundaries of the task and the specific elements within them.
-> **Step 3: Node 3** **[END]** *(Waits for: 2)* -> Determine the spatial relation label. Analyze the provided information to identify the appropriate label. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `365e916d-3a15-4b1f-930e-6c5944c619e6`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `df6d7cc5-e3d7-495e-b2d4-4815bcb9e113`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role within the intended execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `7170ea76-a04a-41ba-8296-ba526de80ddc`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `c6975739-3f63-4d13-ae98-d342fde8a2ed`
+- **Fitness:** 0.0100
+- **Accuracy:** 0.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `5b92c1e1-87bc-403e-a46b-c7832d8c5d66`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `53f3990c-0764-4492-bece-92c898388b47`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 0** **[START]** -> Identify the spatial relationship between the entities presented. Consider proximity, distance, and any directional relationships.
+> **Step 2: Node 6** *(Waits for: 0)* -> Describe the spatial arrangement or position of the entities within the given context.
+> **Step 3: Node 4** **[END]** *(Waits for: 6)* -> As a spatial analyst, identify the spatial relationship and respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `ebf35e8f-62c9-4dbb-ba46-58e9e25078a4`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `7` Champion
+- **Genome ID:** `c1f047b5-2a21-4e9c-a024-896c922b9ce8`
+- **Fitness:** 8.8889
+- **Accuracy:** 8.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> How does the spatial arrangement relate? What single word?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `06978e85-8351-4762-ba36-4ec07f882c5c`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `71fed8cc-967c-4987-a995-c721a692c1b3`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `5efd67b1-2a1b-4165-94ed-6b38ae3dd61f`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4000,112 +4049,144 @@ ERA run in 265.95s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 31 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 261.82s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 205.09s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 31 completed in 267.14 seconds.
+⏱️ Generation 31 completed in 209.47 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 32...
 
-⏱️ Breeding completed in 5.24 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.11 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 32: 5
+📊 Active Species count for generation 32: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 32 Report
-**Active Species:** 5 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.97% | Best Fit: 26.6667   | 258.91s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 18.03% | Best Fit: 33.3333   | 210.86s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 30 | 2 | 6 | 15.1111 | 3.7844 | 17.7778 | 4.4444 |
-| `2` | 26 | 2 | 5 | 15.1111 | 8.6909 | 17.7778 | 10.2222 |
-| `3` | 27 | 3 | 11 | 20.7778 | 14.7020 | 24.4444 | 16.8687 |
-| `4` | 25 | 14 | 9 | 18.8889 | 10.8356 | 18.8889 | 11.4815 |
-| `5` | 25 | 3 | 19 | 26.6667 | 19.4152 | 26.6667 | 19.4152 |
+| `1` | 30 | 13 | 14 | 33.3333 | 27.0612 | 33.3333 | 27.0635 |
+| `2` | 28 | 9 | 7 | 27.3956 | 19.1597 | 32.2222 | 22.5397 |
+| `3` | 24 | 9 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
+| `4` | 25 | 12 | 6 | 24.4444 | 14.6281 | 24.4444 | 14.6296 |
+| `7` | 21 | 7 | 1 | 2.2222 | 2.2222 | 2.2222 | 2.2222 |
+| `8` | 15 | 1 | 7 | 23.3333 | 18.0952 | 23.3333 | 18.0952 |
+| `9` | 7 | 6 | 8 | 27.7778 | 18.3333 | 27.7778 | 18.3333 |
+| `10` | 5 | 3 | 6 | 30.0000 | 23.7054 | 30.0000 | 23.7037 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `01203c38-3e02-41b8-80ee-4c697f8b6db3`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `7bac5cdc-407d-4a12-a6b3-6ee4106fa9c8`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 9** *(Waits for: 1)* -> Analyze the context provided and identify the primary variables, their relationships, and the overall scope of the information presented.
-> **Step 3: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relationship described in the options and select the most appropriate label. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `43b323f4-e36a-4fcb-92a1-5326f281a9dc`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `d1b221e0-7abf-4ee3-bf1f-390a08acf78e`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables mentioned in the text, detailing their role and purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> Associate each variable with its specific function or purpose within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `5dbfb8a7-a52c-4573-9b9a-7cc8d4306ba0`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `7389c2d2-90c5-4ade-9dfb-7e0d3da71750`
+- **Fitness:** 0.0100
+- **Accuracy:** 0.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relation. Analyze the provided data and identify the spatial relation.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `8d00c05c-f113-41ab-ae38-6ea60d24338b`
-- **Fitness:** 18.8889
-- **Accuracy:** 18.8889
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `68efd835-9cb4-43aa-a1ca-efd7800d7504`
+- **Fitness:** 24.4444
+- **Accuracy:** 24.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role within the intended execution.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Determine the spatial relation label from the possible answers and output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relationship between the entities and answer with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `cbc1742c-23a2-4411-98df-710e1b9ac505`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `7` Champion
+- **Genome ID:** `aece4d3a-f7e3-429a-a46a-00aaf6941ce7`
+- **Fitness:** 2.2222
+- **Accuracy:** 2.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Specify the spatial relation.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `0deeb613-6849-49fc-a8fe-3a9a1bea2f2a`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `2cdab934-4945-4823-9414-e053941539eb`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `45adf709-8b2c-4fad-a1f8-5668edcf50bd`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4113,99 +4194,145 @@ ERA run in 261.82s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 32 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 258.91s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 210.86s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 32 completed in 264.15 seconds.
+⏱️ Generation 32 completed in 215.98 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 33...
 
-⏱️ Breeding completed in 5.56 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 8.28 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 33: 4
+📊 Active Species count for generation 33: 6
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 33 Report
-**Active Species:** 4 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 10.25% | Best Fit: 26.6667   | 292.93s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.28% | Best Fit: 33.3333   | 208.91s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 31 | 3 | 9 | 11.3333 | 1.3866 | 13.3333 | 1.6221 |
-| `2` | 27 | 3 | 6 | 15.1111 | 5.2920 | 17.7778 | 5.9259 |
-| `3` | 28 | 4 | 11 | 20.7778 | 12.5413 | 24.4444 | 14.3434 |
-| `5` | 26 | 4 | 24 | 26.6667 | 18.4171 | 26.6667 | 18.6111 |
+| `1` | 31 | 14 | 10 | 33.3333 | 29.4444 | 33.3333 | 29.4444 |
+| `2` | 29 | 10 | 7 | 27.3956 | 14.7087 | 32.2222 | 17.3016 |
+| `3` | 24 | 10 | 4 | 17.7778 | 7.7244 | 17.7778 | 7.7778 |
+| `4` | 26 | 13 | 3 | 24.4444 | 21.1111 | 24.4444 | 21.1111 |
+| `7` | 21 | 8 | 3 | 16.6667 | 8.5185 | 16.6667 | 8.5185 |
+| `8` | 16 | 2 | 7 | 23.3333 | 17.7694 | 23.3333 | 17.7778 |
+| `9` | 8 | 0 | 11 | 27.7778 | 17.1717 | 27.7778 | 17.1717 |
+| `10` | 6 | 0 | 5 | 30.0000 | 21.3353 | 30.0000 | 21.3333 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `1b2c6ac2-ac41-48b0-b260-6df008bb9edc`
-- **Fitness:** 11.3333
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `24940c8e-f538-4098-92aa-d75048ca572b`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose and role in the final execution.
-> **Step 2: Node 4** *(Waits for: 9)* -> What are the key variables in this context, and how do they relate to each other?
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation label. Select the most appropriate label from the provided options. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `376630cc-e6d5-4b03-a7f1-94a149f19cb8`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `3802e118-6bb6-4ae5-baca-bfb77dd321e8`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables mentioned in the text, detailing their role and purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> Associate each variable with its specific function or purpose within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `8be41236-d656-4cf6-b387-9bed3675fe06`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `eac0d79a-d0e0-4921-8729-9557ea59f75c`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+- **Genome ID:** `a9200943-97f3-4d3c-8955-7d65e8808b8c`
+- **Fitness:** 17.7778
+- **Accuracy:** 17.7778
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationships between the entities depicted. Focus on how they are positioned relative to each other.
+> **Step 2: Node 4** **[END]** *(Waits for: 11)* -> Analyze the spatial data and determine the spatial relationship, providing the final answer using exactly one word.
+
+<br>
+
+#### Species `4` Champion
+- **Genome ID:** `e03d5366-d2a3-4d39-8eac-fc164fa7ed68`
+- **Fitness:** 24.4444
+- **Accuracy:** 24.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> Identify the spatial relationship between the entities and answer with exactly one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `6af51365-96a4-4938-8d45-d7db4fb02427`
+- **Fitness:** 16.6667
+- **Accuracy:** 16.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> What spatial relation?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `538a8c89-6023-4203-8d10-7d8727367457`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `0d1c72e1-07ed-4a67-84eb-8defee33099c`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `49337d4f-43cd-4942-ab95-2ce246eeddf6`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4213,99 +4340,145 @@ ERA run in 258.91s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 33 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 292.93s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 208.91s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 33 completed in 298.50 seconds.
+⏱️ Generation 33 completed in 217.20 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 34...
 
-⏱️ Breeding completed in 4.67 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 9.48 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 34: 4
+📊 Active Species count for generation 34: 7
 
-🌡️ Current Compatibility Threshold: 0.18
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 34 Report
-**Active Species:** 4 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 13.00% | Best Fit: 26.6667   | 296.07s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.24% | Best Fit: 33.3333   | 216.25s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 32 | 4 | 6 | 15.1111 | 7.5808 | 17.7778 | 8.9147 |
-| `2` | 28 | 4 | 4 | 10.3889 | 2.6047 | 12.2222 | 3.0556 |
-| `3` | 29 | 5 | 22 | 20.7778 | 13.4803 | 24.4444 | 15.8586 |
-| `5` | 27 | 5 | 18 | 26.6667 | 19.9388 | 26.6667 | 19.9383 |
+| `1` | 31 | 0 | 3 | 33.3333 | 33.3333 | 33.3333 | 33.3333 |
+| `2` | 30 | 11 | 6 | 27.3956 | 17.6307 | 32.2222 | 20.7407 |
+| `3` | 25 | 11 | 4 | 17.7778 | 12.1264 | 17.7778 | 12.2222 |
+| `4` | 27 | 14 | 9 | 26.6667 | 20.4938 | 26.6667 | 20.4938 |
+| `7` | 22 | 9 | 2 | 11.1111 | 8.8889 | 11.1111 | 8.8889 |
+| `8` | 17 | 3 | 8 | 23.3333 | 15.0000 | 23.3333 | 15.0000 |
+| `9` | 9 | 1 | 7 | 27.7778 | 19.2063 | 27.7778 | 19.2063 |
+| `10` | 7 | 1 | 11 | 30.0000 | 13.5381 | 30.0000 | 13.5354 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `e4e2404a-3dc2-44c5-9bd5-cd314174d11c`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `da2437c1-f507-4d5e-bc6b-f4fa2b54c90c`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables mentioned in the text, detailing their role and purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> Associate each variable with its specific function or purpose within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `b8f1fbc5-6217-42e8-aea6-4dbf59ad92ac`
-- **Fitness:** 10.3889
-- **Accuracy:** 12.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `fbfdb33f-8766-4372-b2ba-ff1968e4f63c`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all the key variables involved in this context and briefly describe their purpose.
-> **Step 2: Node 4** *(Waits for: 9)* -> Determine the relationships between the identified variables and their roles within the context. Analyze how they interact and influence each other.
-> **Step 3: Node 0** **[END]** *(Waits for: 4)* -> Determine the spatial relationship between the entities and output the label using exactly one word.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `5693fa12-4845-41b5-a82b-bc87a22ce7aa`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `de355beb-b308-46c9-8055-e0187b5af840`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+- **Genome ID:** `ea683e0d-cea7-4438-b982-e15412e2f58f`
+- **Fitness:** 17.7778
+- **Accuracy:** 17.7778
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationships between the entities depicted. Focus on how they are positioned relative to each other.
+> **Step 2: Node 4** **[END]** *(Waits for: 11)* -> Analyze the spatial data and determine the spatial relationship, providing the final answer using exactly one word.
+
+<br>
+
+#### Species `4` Champion
+- **Genome ID:** `019f2de3-bda5-4252-8b48-8124d4bac020`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> As a spatial analysis specialist, identify the spatial relationship and state the relationship using exactly one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `c55d4717-b54b-4716-a9b6-a202327d3f93`
+- **Fitness:** 11.1111
+- **Accuracy:** 11.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the spatial relation.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `1d10dafe-0c72-42c3-af89-fae523d568aa`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 2 Nodes, 1 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `ea7b2ac1-b214-4be8-8f6c-f5c009233399`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `97d255fe-07ee-40ed-bb36-b76d64375de2`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4313,99 +4486,147 @@ ERA run in 292.93s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 34 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 296.07s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 216.25s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 34 completed in 300.75 seconds.
+⏱️ Generation 34 completed in 225.73 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 35...
 
-⏱️ Breeding completed in 4.69 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 5.17 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 35: 4
+📊 Active Species count for generation 35: 7
 
-🌡️ Current Compatibility Threshold: 0.22
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 35 Report
-**Active Species:** 4 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 9.95% | Best Fit: 26.6667   | 294.39s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.70% | Best Fit: 33.3333   | 218.03s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 33 | 5 | 16 | 21.1111 | 11.0038 | 24.4444 | 12.4402 |
-| `2` | 29 | 5 | 7 | 17.0000 | 6.0648 | 20.0000 | 6.9841 |
-| `3` | 30 | 6 | 13 | 17.9444 | 8.1391 | 21.1111 | 9.5726 |
-| `5` | 28 | 6 | 14 | 26.6667 | 20.0794 | 26.6667 | 20.0794 |
+| `1` | 32 | 1 | 13 | 33.3333 | 28.6325 | 33.3333 | 28.6325 |
+| `2` | 31 | 12 | 7 | 27.3956 | 21.4629 | 32.2222 | 25.2381 |
+| `3` | 26 | 12 | 8 | 16.1414 | 7.9310 | 18.8889 | 8.4722 |
+| `4` | 27 | 0 | 1 | 13.3333 | 13.3333 | 13.3333 | 13.3333 |
+| `7` | 23 | 10 | 2 | 5.5556 | 3.3333 | 5.5556 | 3.3333 |
+| `8` | 18 | 4 | 6 | 23.3333 | 16.1111 | 23.3333 | 16.1111 |
+| `9` | 10 | 2 | 7 | 27.7778 | 18.4127 | 27.7778 | 18.4127 |
+| `10` | 8 | 2 | 6 | 30.0000 | 20.5572 | 30.0000 | 20.5556 |
 
 ---
 
 ### 🏆 Species Champions
 #### Species `1` Champion
-- **Genome ID:** `de3b278a-465e-468a-a00c-add910c2d98f`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `05f5a475-ecbb-46b9-aec4-eafad031a010`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `48078310-048d-40a8-b449-ffae3969a42b`
-- **Fitness:** 17.0000
-- **Accuracy:** 20.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `bbffcf91-2f1d-4ac7-a959-4cb275b35a5c`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and how they contribute to the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `a6a2476e-4bb7-47c3-b20c-112d594b07fe`
-- **Fitness:** 17.9444
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `d1612b71-7dde-4a13-9ee4-022ec25a41e6`
+- **Fitness:** 16.1414
+- **Accuracy:** 18.8889
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Examine the provided context and list all variables present, noting their role and purpose within the overall task.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, clearly state its purpose within the context.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Analyze the visual representation and describe the spatial relationships between the entities – their positions, proximity, and any directional relationships (e.g., left, right, above, below) – within the image.
+> **Step 2: Node 12** *(Waits for: 11)* -> Where are the entities located relative to each other?
+> **Step 3: Node 4** *(Waits for: 12)* -> Examine the spatial data to identify the spatial relationship between the entities.
+> **Step 4: Node 16** **[END]** *(Waits for: 4)* -> Based on the spatial analysis, provide the final answer using exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `f552a93a-9d2f-4f43-8279-2694e43b6e46`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `4` Champion
+- **Genome ID:** `8dafda52-cacb-43d7-9c55-99e557a96e9c`
+- **Fitness:** 13.3333
+- **Accuracy:** 13.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> Analyze the spatial relationships between two or more entities and provide the final answer using exactly one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `fbbeadd5-d2ec-4b28-8d58-57664c8e127f`
+- **Fitness:** 5.5556
+- **Accuracy:** 5.5556
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two or more points or objects.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `6fa8b064-b3a8-496c-b285-55dcedde386f`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `924725ba-3e7b-473d-8d75-ec28a8fe6f7c`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `240d20bb-9eee-49ad-aa4c-ee29b6831be7`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4413,100 +4634,144 @@ ERA run in 296.07s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 35 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 294.39s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 218.03s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 35 completed in 299.09 seconds.
+⏱️ Generation 35 completed in 223.21 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 36...
 
-⏱️ Breeding completed in 5.86 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.34 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 36: 4
+📊 Active Species count for generation 36: 8
 
-🌡️ Current Compatibility Threshold: 0.26
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 36 Report
-**Active Species:** 4 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 12.68% | Best Fit: 26.6667   | 262.41s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.86% | Best Fit: 33.3333   | 202.55s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 34 | 0 | 10 | 21.1111 | 13.9344 | 24.4444 | 16.0000 |
-| `2` | 30 | 6 | 2 | 6.6111 | 5.6667 | 7.7778 | 6.6667 |
-| `3` | 31 | 7 | 17 | 17.9444 | 9.4033 | 21.1111 | 10.9150 |
-| `5` | 29 | 7 | 21 | 26.6667 | 18.9423 | 26.6667 | 18.9418 |
+| `0` | 24 | 23 | 2 | 16.6667 | 8.3383 | 16.6667 | 8.3333 |
+| `1` | 33 | 2 | 11 | 33.3333 | 25.5556 | 33.3333 | 25.5556 |
+| `2` | 32 | 13 | 10 | 27.3956 | 17.8801 | 32.2222 | 20.5556 |
+| `4` | 28 | 1 | 5 | 27.7778 | 16.8889 | 27.7778 | 16.8889 |
+| `7` | 24 | 11 | 3 | 1.1111 | 0.7441 | 1.1111 | 0.7407 |
+| `8` | 19 | 5 | 6 | 23.3333 | 16.5780 | 23.3333 | 16.8519 |
+| `9` | 11 | 3 | 6 | 27.7778 | 18.1481 | 27.7778 | 18.1481 |
+| `10` | 9 | 3 | 7 | 30.0000 | 13.3376 | 30.0000 | 13.3333 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `41afbe9b-1efd-4c5b-9b60-aa072b031e3b`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `a92ff45b-9c60-4824-b928-d4c4695324dc`
+- **Fitness:** 16.6667
+- **Accuracy:** 16.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 12** **[START]** -> What single word describes the spatial arrangement?
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `28a69696-774c-4ca2-9210-1e650e17cfb1`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `390e72d4-1f3a-4c5a-991e-e1f2b608e3f3`
-- **Fitness:** 6.6111
-- **Accuracy:** 7.7778
+- **Genome ID:** `aeafd3b3-5d61-4160-b661-c52559a774ad`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
 - **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all the key variables involved in this context and briefly describe their purpose.
-> **Step 2: Node 4** *(Waits for: 9)* -> Determine the roles each variable plays within the given scenario.
-> **Step 3: Node 3** *(Waits for: 4)* -> Analyze the provided data to determine the spatial relationship accurately. Output only the label.
-> **Step 4: Node 0** **[END]** *(Waits for: 3)* -> Classify the identified spatial relationship into one of the following categories: Spatial, Temporal, or No Relation.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
-#### Species `3` Champion
-- **Genome ID:** `5badf986-8509-4b51-bb53-37f6197ee763`
-- **Fitness:** 17.9444
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `4` Champion
+- **Genome ID:** `b7dd5af2-8719-4df7-ad13-6fbcd7ec0d13`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Examine the provided context and list all variables present, noting their role and purpose within the overall task.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, clearly state its purpose within the context.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 4** **[START]** -> Analyze the spatial relationships. Identify and articulate the key spatial connections between entities. Respond using exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `b6804f8d-f0a5-4c08-ae85-f84d7f3aa52f`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `7` Champion
+- **Genome ID:** `470b8ba2-9f4d-42de-aaf2-96d7353220f2`
+- **Fitness:** 1.1111
+- **Accuracy:** 1.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between the entities described.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `568bc112-8e37-4049-81b9-0c317497d75a`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `bfa7ac06-d95e-41c9-a90f-c08632313c4d`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `8a5b5803-267a-417e-9099-7df3ab439eff`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4514,99 +4779,159 @@ ERA run in 294.39s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 36 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 262.41s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 202.55s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 36 completed in 268.28 seconds.
+⏱️ Generation 36 completed in 206.89 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 37...
 
-⏱️ Breeding completed in 4.58 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.04 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 37: 4
+📊 Active Species count for generation 37: 7
 
-🌡️ Current Compatibility Threshold: 0.29
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 37 Report
-**Active Species:** 4 | **Global Best Fitness:** 26.6667
+**Active Species:** 9 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 9.77% | Best Fit: 26.6667   | 307.61s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.70% | Best Fit: 33.3333   | 185.31s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 35 | 1 | 13 | 21.1111 | 12.3811 | 24.4444 | 13.6752 |
-| `2` | 31 | 7 | 7 | 15.4300 | 4.3703 | 16.6667 | 4.9206 |
-| `3` | 32 | 8 | 8 | 17.0000 | 6.1439 | 20.0000 | 7.2222 |
-| `5` | 30 | 8 | 22 | 26.6667 | 17.5383 | 26.6667 | 17.8788 |
+| `0` | 25 | 24 | 11 | 27.7778 | 16.5666 | 27.7778 | 16.5657 |
+| `1` | 34 | 3 | 10 | 33.3333 | 29.4444 | 33.3333 | 29.4444 |
+| `2` | 33 | 14 | 5 | 27.3956 | 18.7147 | 32.2222 | 22.0000 |
+| `3` | 27 | 13 | 2 | 17.0192 | 16.6332 | 20.0000 | 19.4444 |
+| `4` | 29 | 2 | 7 | 27.7778 | 23.4921 | 27.7778 | 23.4921 |
+| `7` | 24 | 12 | 4 | 7.7778 | 4.1667 | 7.7778 | 4.1667 |
+| `8` | 20 | 6 | 7 | 23.3333 | 11.5902 | 23.3333 | 11.5873 |
+| `9` | 12 | 4 | 1 | 27.7778 | 27.7778 | 27.7778 | 27.7778 |
+| `10` | 10 | 4 | 3 | 30.0000 | 10.0067 | 30.0000 | 10.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `a4ce45ee-d3b1-41c5-9ed9-7ce7652bbec5`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `799591ec-c417-4762-94c8-61b71038d28e`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `fd780a2e-8bda-452d-ba1d-8818ec861d2d`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `2` Champion
-- **Genome ID:** `a8463d9d-5180-4e4d-86d5-4af553520a53`
-- **Fitness:** 15.4300
-- **Accuracy:** 16.6667
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `9af6d22c-f8e8-463e-8997-d91884ea9e9a`
+- **Fitness:** 27.3956
+- **Accuracy:** 32.2222
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables presented in the text, outlining their role within the text and the reason for their inclusion.
-> **Step 2: Node 3** *(Waits for: 9)* -> Analyze the data to determine the spatial relationship accurately. Output only the label.
-> **Step 3: Node 0** **[END]** *(Waits for: 3)* -> Assign a label to the identified spatial relationship.
+> **Step 1: Node 1** **[START]** -> Identify and list all variables explicitly mentioned or implied within the provided context that will be required for the subsequent task.
+> **Step 2: Node 2** *(Waits for: 1)* -> Detail the boundaries of this task. Specify the types of information to be considered (e.g., product features, target audience, industry) and the expected level of detail in the response.
+> **Step 3: Node 8** *(Waits for: 2)* -> Summarize the response in a brief, factual manner, highlighting the essential information.
+> **Step 4: Node 4** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the text to identify the spatial relationship between the entities. Respond using exactly one word.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `b6f511c5-f88e-450a-88e3-377c4e6c3248`
-- **Fitness:** 17.0000
+- **Genome ID:** `8748bb14-9e27-4e19-9f62-6125f4634107`
+- **Fitness:** 17.0192
 - **Accuracy:** 20.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and how they contribute to the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Analyze the visual representation and describe the spatial relationships between the entities – their positions, proximity, and any directional relationships (e.g., left, right, above, below) – within the image.
+> **Step 2: Node 12** *(Waits for: 11)* -> Where are the entities located relative to each other?
+> **Step 3: Node 6** *(Waits for: 12)* -> Examine the spatial data to identify the spatial relationships between the entities. Focus on identifying proximity, containment, and connections.
+> **Step 4: Node 16** **[END]** *(Waits for: 6)* -> Based on the spatial analysis, provide the final answer using exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `4e898865-1884-4e3f-8bb7-a6874b53c0cb`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+#### Species `4` Champion
+- **Genome ID:** `ea613259-49a3-4047-9209-a17e504db6ce`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with only one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `d18dd010-5e13-4735-a5e4-62edf08f890d`
+- **Fitness:** 7.7778
+- **Accuracy:** 7.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the spatial relationship between two or more entities.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `5f554f49-a227-41c3-b40d-8cc0c0837df9`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial relationship between the entities described below and provide the label.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> As a data analyst, identify the relationship type and respond with exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `46d7f7cd-0fa3-4dc9-82d1-ae29853c82e8`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `e440523c-a7af-4e2f-8f5e-8f5d0a69f4b8`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome. Respond with exactly one word.
 
 <br>
 
@@ -4614,127 +4939,145 @@ ERA run in 262.41s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 37 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 307.61s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 185.31s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 37 completed in 312.19 seconds.
+⏱️ Generation 37 completed in 189.35 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 38...
 
-⏱️ Breeding completed in 5.01 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.03 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 38: 4
+📊 Active Species count for generation 38: 8
 
-🌡️ Current Compatibility Threshold: 0.33
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 38 Report
-**Active Species:** 6 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.85% | Best Fit: 26.6667   | 251.87s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 20.30% | Best Fit: 33.3333   | 198.34s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 36 | 2 | 10 | 21.1111 | 12.8242 | 24.4444 | 13.8889 |
-| `2` | 32 | 8 | 11 | 17.0000 | 10.5975 | 20.0000 | 12.3232 |
-| `3` | 33 | 9 | 5 | 15.1111 | 5.2949 | 17.7778 | 6.2222 |
-| `4` | 25 | 0 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 31 | 9 | 22 | 26.6667 | 19.3439 | 26.6667 | 19.3434 |
-| `6` | 22 | 8 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
+| `0` | 26 | 25 | 10 | 27.7778 | 22.1111 | 27.7778 | 22.1111 |
+| `1` | 35 | 4 | 12 | 33.3333 | 27.8704 | 33.3333 | 27.8704 |
+| `3` | 28 | 14 | 5 | 20.7778 | 15.5156 | 24.4444 | 18.2222 |
+| `4` | 30 | 3 | 10 | 28.8889 | 21.3333 | 28.8889 | 21.3333 |
+| `7` | 25 | 13 | 2 | 20.0000 | 13.8889 | 20.0000 | 13.8889 |
+| `8` | 21 | 7 | 3 | 24.4444 | 17.0370 | 24.4444 | 17.0370 |
+| `9` | 13 | 5 | 5 | 27.7778 | 24.4444 | 27.7778 | 24.4444 |
+| `10` | 11 | 5 | 3 | 24.4444 | 14.8181 | 24.4444 | 14.8148 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `4f7877f5-e5fa-48ca-969d-75cfec45f1e4`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `bc92e3cc-c980-4f4a-8e8f-340abc60da1a`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `c4497a14-10c9-4ccc-b2c0-6685b93ba399`
-- **Fitness:** 17.0000
-- **Accuracy:** 20.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `8902ad4a-abe1-4974-a90a-e23c908e5e31`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and how they contribute to the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `2c97ad92-a173-47fa-95cd-478c2ddd1bf6`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `058851d9-3730-4bdc-acf3-99c19ed18a66`
+- **Fitness:** 20.7778
+- **Accuracy:** 24.4444
+- **Topology:** 4 Nodes, 3 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Catalog all variables presented in the text. Detail the role of each variable and its specific purpose for its utilization.
-> **Step 2: Node 2** *(Waits for: 9)* -> Clarify the scope of the context to understand its limitations and focus.
-> **Step 3: Node 3** **[END]** *(Waits for: 2)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationships between the entities in the image, including their positions, proximity, and directional relationships (e.g., left, right, above, below).
+> **Step 2: Node 12** *(Waits for: 11)* -> Identify the geographical locations associated with each entity mentioned in the text.
+> **Step 3: Node 6** *(Waits for: 12)* -> Specify the spatial relationship between the entities within the text.
+> **Step 4: Node 16** **[END]** *(Waits for: 6)* -> Based on the spatial analysis, provide the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `ce232059-6b37-4f7a-adc1-289d0f75ad7f`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `7c176aea-7121-4559-a593-eae2068813f4`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Which label best represents the spatial relationship?
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with only one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `268a78c0-6506-42e4-ae95-562a3e2f34a2`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `78c25e56-71d0-4ea3-9897-31c474b06607`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 6** **[START]** -> What one-word term signifies the spatial connections?
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `7e743c47-bc68-469c-9874-4c5100e58031`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 4 Enabled Connections
+#### Species `8` Champion
+- **Genome ID:** `5a854caf-b0e0-4c94-b6bb-5863cab46269`
+- **Fitness:** 24.4444
+- **Accuracy:** 24.4444
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all the key variables involved in this context and briefly describe their purpose.
-> **Step 2: Node 4** *(Waits for: 9)* -> Determine the roles each variable plays within the given scenario.
-> **Step 3: Node 8** *(Waits for: 4)* -> Describe the spatial relationship depicted in the data.
-> **Step 4: Node 7** **[END]** *(Waits for: 9, 8)* -> Analyze the spatial relationships described and classify them as Spatial, Temporal, or No Relation, providing the final answer using exactly one word.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `b432ac9e-0dd7-4f6c-a57c-47a730cdf68e`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `61d015d0-c6a0-4f25-84dd-6f096f2df169`
+- **Fitness:** 24.4444
+- **Accuracy:** 24.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Predict the single most likely outcome. Based on the data, select the single most probable outcome. Respond using exactly one word.
 
 <br>
 
@@ -4742,114 +5085,144 @@ ERA run in 307.61s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 38 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 251.87s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 198.34s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 38 completed in 256.90 seconds.
+⏱️ Generation 38 completed in 202.37 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 39...
 
-⏱️ Breeding completed in 6.92 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.52 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 39: 4
+📊 Active Species count for generation 39: 7
 
-🌡️ Current Compatibility Threshold: 0.29
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 39 Report
-**Active Species:** 5 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 9.24% | Best Fit: 26.6667   | 317.74s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 17.19% | Best Fit: 33.3333   | 161.91s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 37 | 3 | 12 | 21.1111 | 10.6090 | 24.4444 | 11.7593 |
-| `2` | 33 | 9 | 2 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `3` | 34 | 10 | 10 | 16.0556 | 7.6540 | 18.8889 | 9.0000 |
-| `5` | 32 | 10 | 25 | 26.6667 | 15.6671 | 26.6667 | 16.4000 |
-| `7` | 17 | 11 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
+| `0` | 27 | 26 | 10 | 27.7778 | 21.8889 | 27.7778 | 21.8889 |
+| `1` | 36 | 5 | 10 | 33.3333 | 28.0000 | 33.3333 | 28.0000 |
+| `3` | 28 | 0 | 6 | 21.1111 | 10.4711 | 21.1111 | 11.1111 |
+| `4` | 31 | 0 | 8 | 30.0000 | 23.8889 | 30.0000 | 23.8889 |
+| `7` | 26 | 14 | 4 | 18.8889 | 10.0000 | 18.8889 | 10.0000 |
+| `8` | 22 | 0 | 3 | 20.0000 | 12.2222 | 20.0000 | 12.2222 |
+| `9` | 14 | 6 | 7 | 27.7778 | 20.0000 | 27.7778 | 20.0000 |
+| `10` | 12 | 6 | 2 | 11.1111 | 11.1111 | 11.1111 | 11.1111 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `4aa347f0-bbb3-48e0-89c0-bd186a6d50b2`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `f1fb006f-b0ab-42a6-87c6-bceff4ab563c`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `ca2d26ab-404b-4476-8d58-21881c11338f`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `fd963d6c-0c6d-489b-bcc2-67f0b1c45181`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> As a data cataloger, list and describe all variables presented in the text, outlining their role and intended use.
-> **Step 2: Node 2** *(Waits for: 9)* -> Clarify the scope of the context to understand its limitations and focus.
-> **Step 3: Node 18** *(Waits for: 2)* -> Considering the information’s breadth and potential gaps, what is the most effective way to present it?
-> **Step 4: Node 0** **[END]** *(Waits for: 18)* -> What spatial relation best describes the data?
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `ea20e6a5-7a1e-46fd-aac1-88a500518bca`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
+- **Genome ID:** `5a508197-375c-42f9-b7dd-b081a7696caf`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Conduct a thorough data analysis to identify all variables present within the context.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each identified variable, clearly state its purpose within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation and provide only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `6f658b10-49f5-47bf-8b53-9c87ebc2b641`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `4` Champion
+- **Genome ID:** `a84a4549-7b89-4a03-ab3b-3150d524cf1c`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with only the label.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `98d7315f-bad1-4838-a5fc-1aed48e46e31`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
+- **Genome ID:** `49ff9eb8-869f-4eab-9efa-2c87d24443cf`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> What one-word term signifies the spatial connections?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `3ab7f69a-f5e3-4045-820a-3c9b4a8d3b81`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables identified in the context, explaining their role and function within the overall task.
-> **Step 2: Node 12** *(Waits for: 9)* -> Outline the roles and functions of each identified variable within the context of the larger task.
-> **Step 3: Node 8** **[END]** *(Waits for: 12)* -> What spatial relation does the data indicate?
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 12** *(Waits for: 11)* -> Analyze the text and identify the spatial relationships between entities – their proximity and relative positioning within the text. Focus on how close they are to each other.
+> **Step 3: Node 14** **[END]** *(Waits for: 12)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `cbca4126-a8d2-458e-bdc3-ad7063c42c36`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `c7d9c3a4-1b1c-4077-8c33-67d2cb32cb16`
+- **Fitness:** 11.1111
+- **Accuracy:** 11.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Predict the single most likely outcome. Analyze the data to identify the most probable outcome. Respond using exactly one word.
 
 <br>
 
@@ -4857,100 +5230,118 @@ ERA run in 251.87s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 39 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 317.74s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 161.91s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 39 completed in 324.67 seconds.
+⏱️ Generation 39 completed in 166.44 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 40...
 
-⏱️ Breeding completed in 3.29 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.60 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 40: 3
+📊 Active Species count for generation 40: 7
 
-🌡️ Current Compatibility Threshold: 0.29
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 40 Report
-**Active Species:** 4 | **Global Best Fitness:** 26.6667
+**Active Species:** 6 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.86% | Best Fit: 26.6667   | 301.13s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.64% | Best Fit: 33.3333   | 159.28s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 38 | 4 | 11 | 21.1111 | 10.3894 | 24.4444 | 10.9372 |
-| `2` | 33 | 10 | 2 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `3` | 35 | 11 | 8 | 20.7778 | 11.6076 | 24.4444 | 13.6560 |
-| `5` | 33 | 11 | 29 | 26.6667 | 17.3112 | 26.6667 | 17.8161 |
+| `0` | 28 | 27 | 7 | 27.7778 | 19.8413 | 27.7778 | 19.8413 |
+| `1` | 37 | 6 | 14 | 33.3333 | 25.8730 | 33.3333 | 25.8730 |
+| `3` | 29 | 1 | 7 | 21.1111 | 13.9751 | 21.1111 | 14.2857 |
+| `4` | 32 | 0 | 9 | 30.0000 | 17.9012 | 30.0000 | 17.9012 |
+| `9` | 15 | 7 | 9 | 27.7778 | 18.6420 | 27.7778 | 18.6420 |
+| `10` | 13 | 7 | 4 | 12.2222 | 9.1667 | 12.2222 | 9.1667 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `68c576ee-7540-4f01-a55c-555d1bba8cc2`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `1cff6075-ffe7-4981-827a-f083aa5dd278`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `2f6ab843-d8ba-405b-9091-534e3a28246f`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `57fba698-6edf-4b87-ac60-6b2fa8bbb20a`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Provide a list of all identified variables and briefly explain their purpose or function within the context of the text.
-> **Step 2: Node 4** *(Waits for: 9)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 2** *(Waits for: 4)* -> Assess the variables presented within the context and establish their precise boundaries.
-> **Step 4: Node 0** **[END]** *(Waits for: 2)* -> Which label best represents the spatial relationship?
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `33083065-3da7-4d0a-8aa4-9a69d56f1eaa`
-- **Fitness:** 20.7778
-- **Accuracy:** 24.4444
+- **Genome ID:** `27dd9b0b-109d-459b-9268-9d59c5bf9735`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and how they contribute to the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `e81dcb51-bbec-405b-9f15-09dc09139d2f`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `4` Champion
+- **Genome ID:** `97a2ff9c-76b4-4a76-90f3-9dfe945a0a1f`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with only the label.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `3c564654-70db-47ad-9b44-3201142d49dd`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `87bfeb19-caad-4c37-8ecf-3db6358fb5e5`
+- **Fitness:** 12.2222
+- **Accuracy:** 12.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Predict the single most likely outcome. Analyze the data to identify the most probable outcome. Respond using exactly one word.
 
 <br>
 
@@ -4958,140 +5349,143 @@ ERA run in 317.74s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 40 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 301.13s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 159.28s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 40 completed in 304.43 seconds.
+⏱️ Generation 40 completed in 163.88 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 41...
 
-⏱️ Breeding completed in 4.17 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.78 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 41: 3
+📊 Active Species count for generation 41: 6
 
-🌡️ Current Compatibility Threshold: 0.33
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 41 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 8.93% | Best Fit: 26.6667   | 270.55s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.18% | Best Fit: 33.3333   | 156.38s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 39 | 5 | 12 | 21.1111 | 11.2501 | 24.4444 | 12.1633 |
-| `2` | 33 | 11 | 3 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `3` | 36 | 12 | 7 | 17.0000 | 6.7503 | 20.0000 | 7.9365 |
-| `4` | 25 | 1 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 34 | 12 | 25 | 26.6667 | 16.2679 | 26.6667 | 17.2000 |
-| `7` | 17 | 12 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `9` | 0 | 0 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
+| `0` | 29 | 28 | 10 | 27.7778 | 20.0000 | 27.7778 | 20.0000 |
+| `1` | 38 | 7 | 15 | 33.3333 | 27.3333 | 33.3333 | 27.3333 |
+| `3` | 30 | 2 | 6 | 21.1111 | 11.4924 | 21.1111 | 11.8519 |
+| `4` | 33 | 1 | 3 | 30.0000 | 26.6667 | 30.0000 | 26.6667 |
+| `7` | 26 | 0 | 4 | 13.3333 | 6.6692 | 13.3333 | 6.6667 |
+| `8` | 23 | 1 | 2 | 20.0000 | 16.1111 | 20.0000 | 16.1111 |
+| `9` | 16 | 8 | 5 | 27.7778 | 19.3333 | 27.7778 | 19.3333 |
+| `10` | 14 | 8 | 5 | 11.1111 | 4.0060 | 11.1111 | 4.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `fc07b9dd-c379-4b9b-b5cb-bf790efbfe4e`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `6529be0d-a905-4b07-9f2f-abf952e5958f`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `d8af8c93-5d36-42c2-8c59-12fe0cac3388`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `aa4cd179-1b01-4e44-b5da-723f2b5259e7`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, along with a concise explanation of their purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 9)* -> Which label best describes the spatial relationship?
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `73d0ffe7-ac96-4809-921f-dc327663b8b9`
-- **Fitness:** 17.0000
-- **Accuracy:** 20.0000
+- **Genome ID:** `9a2da52c-0d02-4b51-a86a-0bc0b0ecd074`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Conduct a thorough data analysis to identify all variables present within the context.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each identified variable, clearly state its purpose within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation and provide only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `5feb37ec-1a33-4bb8-af05-b6df9aed111e`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `dd6bb01c-89d6-4f58-9b89-64eb8498501f`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 0** **[END]** *(Waits for: 4)* -> Which label best represents the spatial relationship?
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `3cf6e759-61b2-4e39-b19e-2eb0f3f96e25`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with only the label.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `81716f70-dfe3-417f-85fe-002d360d4f71`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
+- **Genome ID:** `afd3d3a4-71de-4596-91a4-164b793c33ca`
+- **Fitness:** 13.3333
+- **Accuracy:** 13.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> What single-word term signifies the dominant spatial relationship?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `09bb98d2-36dc-4e1b-b4fc-74976420a392`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 8** **[END]** *(Waits for: 9)* -> What spatial relation does the data indicate?
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `9` Champion
-- **Genome ID:** `b075d252-80d6-4233-9ec1-eaab7d7b676b`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+- **Genome ID:** `368f50f3-e461-462f-873c-19530d08a854`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables used in this context, and what role do they play in completing the task?
-> **Step 2: Node 8** *(Waits for: 17)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 11** *(Waits for: 8)* -> Describe the location of the data within the broader context of the document.
-> **Step 4: Node 3** **[END]** *(Waits for: 11)* -> Determine the spatial relationship based on the data provided and output only the label.
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `e47eb09f-85e7-4864-9dc7-2d31827bda7a`
+- **Fitness:** 11.1111
+- **Accuracy:** 11.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Predict the single most likely outcome. Analyze the data to identify the most probable outcome. Respond using exactly one word.
 
 <br>
 
@@ -5099,153 +5493,143 @@ ERA run in 301.13s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 41 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 270.55s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 156.38s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 41 completed in 274.72 seconds.
+⏱️ Generation 41 completed in 160.17 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 42...
 
-⏱️ Breeding completed in 4.20 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.21 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 42: 3
+📊 Active Species count for generation 42: 8
 
-🌡️ Current Compatibility Threshold: 0.26
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 42 Report
-**Active Species:** 8 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 9.55% | Best Fit: 26.6667   | 298.24s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 18.18% | Best Fit: 33.3333   | 151.26s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 40 | 6 | 12 | 21.1111 | 11.2319 | 24.4444 | 12.2480 |
-| `2` | 33 | 12 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `3` | 37 | 13 | 8 | 17.0000 | 8.0303 | 20.0000 | 9.4444 |
-| `4` | 25 | 2 | 2 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 35 | 13 | 22 | 26.6667 | 16.8368 | 26.6667 | 17.3737 |
-| `6` | 22 | 9 | 2 | 16.0556 | 8.0328 | 18.8889 | 9.4444 |
-| `7` | 17 | 13 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `9` | 0 | 1 | 2 | 14.4444 | 12.8889 | 14.4444 | 13.8889 |
+| `0` | 30 | 29 | 11 | 27.7778 | 24.7475 | 27.7778 | 24.7475 |
+| `1` | 39 | 8 | 17 | 33.3333 | 26.3405 | 33.3333 | 26.3399 |
+| `3` | 31 | 3 | 5 | 21.1111 | 15.7786 | 21.1111 | 16.0000 |
+| `4` | 34 | 2 | 2 | 28.8889 | 21.6667 | 28.8889 | 21.6667 |
+| `7` | 27 | 1 | 5 | 13.3333 | 4.6687 | 13.3333 | 4.6667 |
+| `8` | 24 | 2 | 5 | 20.0000 | 11.3353 | 20.0000 | 11.3333 |
+| `9` | 17 | 9 | 4 | 27.7778 | 22.5000 | 27.7778 | 22.5000 |
+| `10` | 15 | 9 | 1 | 11.1111 | 11.1111 | 11.1111 | 11.1111 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `a7400f98-263c-4ba0-a10f-8b606f0eeb85`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `01757a39-57dc-45e3-8b33-9df410ea6326`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `ef00508b-ca9d-40d2-a854-853a99c4566d`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `cf057d74-089b-4416-bdfe-e584824f7ff2`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> As a contextual analysis expert, identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 10** *(Waits for: 9)* -> Clarify the scope of the context to determine its limits and how it relates to the task at hand.
-> **Step 3: Node 8** *(Waits for: 10)* -> Examine the provided data to identify the spatial relationship accurately.
-> **Step 4: Node 0** **[END]** *(Waits for: 8)* -> Classify the identified spatial relationship into one of the following categories: spatial, temporal, or none.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `ad8e8fb5-8f4a-4cb5-b0fc-a2412b3f8e14`
-- **Fitness:** 17.0000
-- **Accuracy:** 20.0000
+- **Genome ID:** `7fd7452f-891f-45fb-becb-44f1428d0e61`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Conduct a thorough data analysis to identify all variables present within the context.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each identified variable, clearly state its purpose within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation and provide only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `0131e75d-24b7-4c7d-8da6-01f62b3a489f`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `42a845b4-8d73-4a3e-ae0e-c4bbed069dc0`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 0** **[END]** *(Waits for: 1)* -> Which label best describes the spatial relationship?
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `f912f9ad-6533-4d2d-85af-70f3458d26a2`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `7baa5c52-e0f8-4b07-b133-c08cce113baf`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and how they contribute to the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the provided data to determine the spatial relationship accurately. Respond with only the label.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `a5d3611e-8892-4e00-905b-6bd3dea32224`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
+- **Genome ID:** `d619b7aa-1eed-4e70-9618-6e8da292eb09`
+- **Fitness:** 13.3333
+- **Accuracy:** 13.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> What spatial relation does the data indicate?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `77e20f37-1ccf-456b-82e3-067f4e2a4f7f`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 8** **[END]** *(Waits for: 9)* -> Identify the spatial relationship.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `9` Champion
-- **Genome ID:** `9e53ce80-15d3-4b0d-8201-8ec36173a55f`
-- **Fitness:** 14.4444
-- **Accuracy:** 14.4444
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `8a54f8d1-ad3a-46bc-ad4a-84b0612bd663`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `3dfe27e7-479d-406a-b1f0-362e1752d239`
+- **Fitness:** 11.1111
+- **Accuracy:** 11.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Predict the single most likely outcome. Analyze the data to identify the most probable outcome. Respond using exactly one word.
 
 <br>
 
@@ -5253,140 +5637,156 @@ ERA run in 270.55s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 42 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 298.24s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 151.26s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 42 completed in 302.45 seconds.
+⏱️ Generation 42 completed in 155.47 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 43...
 
-⏱️ Breeding completed in 5.25 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.82 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 43: 5
+📊 Active Species count for generation 43: 8
 
-🌡️ Current Compatibility Threshold: 0.16
+🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 43 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 9 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 10.14% | Best Fit: 26.6667   | 273.97s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.32% | Best Fit: 33.3333   | 113.96s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 41 | 7 | 6 | 21.1111 | 12.2980 | 24.4444 | 13.5185 |
-| `2` | 33 | 13 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `3` | 38 | 14 | 26 | 26.6667 | 15.4631 | 26.6667 | 16.0256 |
-| `4` | 25 | 3 | 2 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 36 | 14 | 6 | 17.0000 | 7.4451 | 20.0000 | 8.7037 |
-| `6` | 23 | 0 | 2 | 11.3333 | 5.6717 | 13.3333 | 6.6667 |
-| `9` | 1 | 0 | 7 | 23.3333 | 12.6181 | 23.3333 | 13.4921 |
+| `0` | 31 | 30 | 12 | 27.7778 | 18.9815 | 27.7778 | 18.9815 |
+| `1` | 40 | 9 | 14 | 33.3333 | 29.2857 | 33.3333 | 29.2857 |
+| `3` | 32 | 4 | 3 | 22.2222 | 13.3333 | 22.2222 | 13.3333 |
+| `4` | 35 | 3 | 4 | 24.4444 | 15.2778 | 24.4444 | 15.2778 |
+| `7` | 28 | 2 | 3 | 13.3333 | 6.6667 | 13.3333 | 6.6667 |
+| `8` | 25 | 3 | 6 | 21.1111 | 11.6700 | 21.1111 | 11.6667 |
+| `9` | 18 | 10 | 5 | 27.7778 | 18.8889 | 27.7778 | 18.8889 |
+| `10` | 16 | 10 | 2 | 16.6667 | 11.6667 | 16.6667 | 11.6667 |
+| `11` | 0 | 0 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `e6a12338-0514-412f-830d-c6dbe250b57c`
-- **Fitness:** 21.1111
-- **Accuracy:** 24.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `3c8da2fb-91cd-42d5-97c7-9155dc2b8415`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 4** *(Waits for: 1)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `5089c305-00fb-44ce-bc63-071db35a1c5c`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `b7584523-bb45-4a58-b5ec-47406e10aba5`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables present in the context, detailing their purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, explain its role within the overall task.
-> **Step 3: Node 2** *(Waits for: 12)* -> Determine the scope of the information presented and delineate the boundaries of the context, focusing on the most relevant details.
-> **Step 4: Node 0** **[END]** *(Waits for: 2)* -> What spatial label best represents the relationship?
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `2aa87dc9-8748-4a87-b143-913bb63c9287`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
+- **Genome ID:** `3ed5e316-d72f-44f0-a292-3da670dd8212`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 12** **[START]** -> Describe the spatial arrangement of the entities and label it.
+> **Step 2: Node 14** **[END]** *(Waits for: 12)* -> Analyze the data and identify the relationship type. Provide the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `937d9b34-7aea-4885-bda4-7b8f35e195cb`
+- **Genome ID:** `16adf0f1-84a3-4a0d-81c9-7cb32807d124`
+- **Fitness:** 24.4444
+- **Accuracy:** 24.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 4** **[START]** -> Describe the dominant spatial relationship. Focus on the primary positioning of elements within the scene. Respond using exactly one word.
+
+<br>
+
+#### Species `7` Champion
+- **Genome ID:** `50ef3b5c-fdeb-403b-9e3e-a519f205ad9b`
+- **Fitness:** 13.3333
+- **Accuracy:** 13.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> What spatial relation does the data indicate?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `f8cc3a06-b941-4755-b247-6daf9baaee9d`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
+- **Topology:** 3 Nodes, 2 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
+
+<br>
+
+#### Species `9` Champion
+- **Genome ID:** `1c90c30d-1860-40e7-9934-4d796a8ee352`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `5b4bb863-7342-420a-afe4-5edddd5d85f4`
+- **Fitness:** 16.6667
+- **Accuracy:** 16.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the provided data, predict the single most likely outcome. Analyze the data to identify the most probable outcome and respond using exactly one word.
+
+<br>
+
+#### Species `11` Champion
+- **Genome ID:** `a025637e-5b98-49d0-98bf-aa3c6f43d321`
 - **Fitness:** 0.0100
 - **Accuracy:** 0.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> Identify and describe the key variables present within the context, and explain their individual roles and how they interact.
-> **Step 2: Node 0** **[END]** *(Waits for: 17)* -> What spatial label best represents the relationship?
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `9aa3ecf8-1351-4301-9e39-f0253e1796be`
-- **Fitness:** 17.0000
-- **Accuracy:** 20.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and how they contribute to the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Assess the data’s spatial relationship to determine its precise location within the broader context.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `f7208236-b642-4503-b8f2-63e86b5ca988`
-- **Fitness:** 11.3333
-- **Accuracy:** 13.3333
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall execution.
-> **Step 2: Node 4** *(Waits for: 9)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information. Focus on the most relevant variables and how they connect.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `9` Champion
-- **Genome ID:** `cc9b4655-2e19-470d-8d37-7e69f4ad17f6`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 21** **[START]** -> Based on the provided data, predict the most likely outcome.
+> **Step 2: Node 22** **[END]** *(Waits for: 21)* -> Analyze the data to identify the most probable outcome.
 
 <br>
 
@@ -5394,124 +5794,156 @@ ERA run in 298.24s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 43 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 273.97s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 113.96s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 43 completed in 279.24 seconds.
+⏱️ Generation 43 completed in 118.79 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 44...
 
-⏱️ Breeding completed in 5.31 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.18 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 44: 4
+📊 Active Species count for generation 44: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 44 Report
-**Active Species:** 6 | **Global Best Fitness:** 26.6667
+**Active Species:** 9 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 10.47% | Best Fit: 26.6667   | 263.35s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.24% | Best Fit: 33.3333   | 191.66s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 42 | 8 | 10 | 21.1111 | 8.4818 | 21.1111 | 9.1111 |
-| `3` | 39 | 0 | 20 | 26.6667 | 16.1172 | 26.6667 | 16.5556 |
-| `5` | 36 | 0 | 2 | 15.1111 | 7.5606 | 17.7778 | 8.8889 |
-| `6` | 24 | 1 | 6 | 15.1111 | 7.2441 | 17.7778 | 8.5185 |
-| `7` | 17 | 14 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `9` | 2 | 0 | 11 | 23.3333 | 16.7020 | 23.3333 | 16.8687 |
+| `0` | 32 | 31 | 10 | 27.7778 | 20.5556 | 27.7778 | 20.5556 |
+| `1` | 41 | 10 | 13 | 33.3333 | 26.4957 | 33.3333 | 26.4957 |
+| `3` | 33 | 5 | 7 | 21.1111 | 11.6933 | 21.1111 | 11.7996 |
+| `4` | 36 | 4 | 8 | 27.7778 | 17.6389 | 27.7778 | 17.6389 |
+| `7` | 29 | 3 | 2 | 12.2222 | 6.6667 | 12.2222 | 6.6667 |
+| `8` | 26 | 4 | 2 | 15.5556 | 13.8889 | 15.5556 | 13.8889 |
+| `9` | 19 | 11 | 4 | 27.7778 | 22.2222 | 27.7778 | 22.2222 |
+| `10` | 17 | 11 | 2 | 14.4444 | 10.5556 | 14.4444 | 10.5556 |
+| `11` | 0 | 1 | 2 | 10.0000 | 6.1111 | 10.0000 | 6.1111 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `a18a43b4-73be-4310-9706-329b11f5c421`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `b61eaa9b-9839-4662-b5bd-93566cbd40b4`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `36192ca1-d84f-4adf-98a1-a96dad8de2ac`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `d3790056-8e3e-4255-bbb0-d6877f12f5c9`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `5` Champion
-- **Genome ID:** `6ec2258a-9254-4e8a-9146-36b25874ca78`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
+- **Genome ID:** `dbb68953-7049-4069-a048-f59d50136ec6`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `a8ca8a3e-3907-4bc6-a2d0-55a10ee1d239`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `4` Champion
+- **Genome ID:** `c7194b18-284f-42d0-95ce-f99fdf76e981`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> Identify the key variables involved in this context and explain their roles within the system.
-> **Step 2: Node 4** *(Waits for: 17)* -> Analyze the text to identify the key variables and their roles within the given scenario.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
 #### Species `7` Champion
-- **Genome ID:** `9d27fd62-c673-4a1d-b551-ffb04f6515b6`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
+- **Genome ID:** `f5b0875e-d4b6-4f9e-b551-6a2b1c2222a5`
+- **Fitness:** 12.2222
+- **Accuracy:** 12.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> What spatial relation does this describe?
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `acbda388-a9bc-48b8-91c0-aca6a53ed5b5`
+- **Fitness:** 15.5556
+- **Accuracy:** 15.5556
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 8** **[END]** *(Waits for: 9)* -> What spatial relationship best describes the data?
+> **Step 1: Node 11** **[START]** -> Determine the type of connection between the entities based on their context and the overall narrative.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `9` Champion
-- **Genome ID:** `2c839138-1392-4099-9143-505dba63f62e`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
+- **Genome ID:** `cad2f85e-6b3d-45f6-8e25-ddcb4f71ef13`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `0a043633-198c-45e2-8d64-155cf6c41f92`
+- **Fitness:** 14.4444
+- **Accuracy:** 14.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the provided data, predict the single most likely outcome. Analyze the data to identify the most probable outcome and respond using exactly one word.
+
+<br>
+
+#### Species `11` Champion
+- **Genome ID:** `8a4b8804-2e3e-4783-9e3a-d58a45b420eb`
+- **Fitness:** 10.0000
+- **Accuracy:** 10.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 22** **[START]** -> Examine the provided data to identify the most probable outcome.
+> **Step 2: Node 21** **[END]** *(Waits for: 22)* -> Based on the data analysis, predict the single most likely outcome.
 
 <br>
 
@@ -5519,125 +5951,157 @@ ERA run in 273.97s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 44 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 263.35s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 191.66s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 44 completed in 268.68 seconds.
+⏱️ Generation 44 completed in 195.85 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 45...
 
-⏱️ Breeding completed in 5.81 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 6.29 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 45: 5
+📊 Active Species count for generation 45: 9
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 45 Report
-**Active Species:** 6 | **Global Best Fitness:** 26.6667
+**Active Species:** 9 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 10.38% | Best Fit: 26.6667   | 308.53s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.99% | Best Fit: 33.3333   | 148.54s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 43 | 9 | 14 | 21.1111 | 7.5562 | 21.1111 | 8.2650 |
-| `3` | 40 | 1 | 11 | 26.6667 | 24.2424 | 26.6667 | 24.2424 |
-| `4` | 25 | 4 | 2 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 37 | 1 | 4 | 14.1667 | 6.1414 | 16.6667 | 7.2222 |
-| `6` | 25 | 2 | 5 | 15.1111 | 10.9556 | 17.7778 | 12.8889 |
-| `9` | 3 | 1 | 14 | 23.3333 | 14.3142 | 23.3333 | 14.6825 |
+| `0` | 33 | 32 | 11 | 27.7778 | 23.7374 | 27.7778 | 23.7374 |
+| `1` | 42 | 11 | 11 | 33.3333 | 24.5455 | 33.3333 | 24.5455 |
+| `3` | 34 | 6 | 2 | 1.1111 | 0.5606 | 1.1111 | 0.5556 |
+| `4` | 37 | 5 | 5 | 27.7778 | 20.6667 | 27.7778 | 20.6667 |
+| `7` | 30 | 4 | 6 | 22.2222 | 7.4091 | 22.2222 | 7.4074 |
+| `8` | 27 | 5 | 6 | 21.1111 | 12.7794 | 21.1111 | 12.7778 |
+| `9` | 20 | 12 | 4 | 27.7778 | 24.7222 | 27.7778 | 24.7222 |
+| `10` | 18 | 12 | 2 | 15.5556 | 7.7828 | 15.5556 | 7.7778 |
+| `11` | 1 | 0 | 3 | 10.0000 | 4.8148 | 10.0000 | 4.8148 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `2ea6566f-5e49-4439-8dc2-3e80609617c8`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `eb610736-fa1e-4e4a-a3f5-b6f41bf9de06`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `1` Champion
+- **Genome ID:** `33e61ba3-5ddd-4d71-9fdb-7be5834e017a`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `a6678497-ab53-4381-be57-d6f04ebfa10e`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `15f089c4-5645-4ffd-8ec7-d3a7d69c0ed8`
+- **Fitness:** 1.1111
+- **Accuracy:** 1.1111
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 12** **[START]** -> Outline the spatial arrangement of the entities within the text and label the arrangement. Provide a hierarchical structure, indicating the relationship between entities.
+> **Step 2: Node 6** *(Waits for: 12)* -> Determine the type of connection between the entities based on the text's narrative flow.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> As a data analyst, analyze the data and identify the relationship type and provide the final answer with exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `35cfd26c-d9ed-48db-be2d-3867dfacffea`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `14b8c892-7849-43db-b165-a8d4e2f93a6c`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables used in this context, and what role do they play in the overall task?
-> **Step 2: Node 8** *(Waits for: 17)* -> Examine the provided data to identify the spatial relationship accurately.
-> **Step 3: Node 0** **[END]** *(Waits for: 8)* -> Classify the identified spatial relationship into one of the following categories: Spatial, Temporal, or No Relation.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `ca55fa8d-7b1b-4550-b415-1e9daf926352`
-- **Fitness:** 14.1667
-- **Accuracy:** 16.6667
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `912c0c28-1d0a-49d6-baab-a9d30233fe0f`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `c5bc2016-8f32-4af9-98ba-0e439fda626a`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
+#### Species `8` Champion
+- **Genome ID:** `e37f8636-72fb-434b-b13f-e3149842609c`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> Identify the key variables involved in this context and explain their roles within the system.
-> **Step 2: Node 4** *(Waits for: 17)* -> Analyze the text to identify the key variables and their roles within the given scenario.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `9` Champion
-- **Genome ID:** `f10dfa3f-b7fa-4e9b-94da-1fb50f1c1d29`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
+- **Genome ID:** `905ba1c4-457b-494f-b628-75a306505b08`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `9d10a3d9-7333-4331-9d4f-731068fd7a0c`
+- **Fitness:** 15.5556
+- **Accuracy:** 15.5556
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the provided data, predict the single most likely outcome. Analyze the data to identify the most probable outcome and respond using exactly one word.
+
+<br>
+
+#### Species `11` Champion
+- **Genome ID:** `057605ab-e2cc-4eef-9840-623823766369`
+- **Fitness:** 10.0000
+- **Accuracy:** 10.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 22** **[START]** -> Examine the provided data to identify the most probable outcome.
+> **Step 2: Node 21** **[END]** *(Waits for: 22)* -> Based on the analyzed data, predict the single most likely outcome.
 
 <br>
 
@@ -5645,140 +6109,143 @@ ERA run in 263.35s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 45 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 308.53s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 148.54s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 45 completed in 314.34 seconds.
+⏱️ Generation 45 completed in 154.83 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 46...
 
-⏱️ Breeding completed in 5.18 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 4.17 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 46: 5
+📊 Active Species count for generation 46: 8
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 46 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 8 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.72% | Best Fit: 26.6667   | 287.64s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.86% | Best Fit: 33.3333   | 152.04s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 44 | 10 | 2 | 21.1111 | 18.8889 | 21.1111 | 18.8889 |
-| `2` | 33 | 14 | 1 | 1.0759 | 1.0759 | 1.2658 | 1.2658 |
-| `3` | 41 | 2 | 22 | 26.6667 | 17.0560 | 26.6667 | 17.5074 |
-| `4` | 25 | 5 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 38 | 2 | 2 | 14.1667 | 7.0883 | 16.6667 | 8.3333 |
-| `6` | 26 | 3 | 9 | 15.1111 | 8.6072 | 17.7778 | 10.1235 |
-| `9` | 4 | 2 | 13 | 23.3333 | 13.1383 | 23.3333 | 13.4188 |
+| `0` | 34 | 33 | 18 | 28.8889 | 18.7037 | 28.8889 | 18.7037 |
+| `1` | 43 | 12 | 9 | 33.3333 | 30.7407 | 33.3333 | 30.7407 |
+| `4` | 38 | 6 | 7 | 27.7778 | 23.1746 | 27.7778 | 23.1746 |
+| `7` | 31 | 5 | 4 | 22.2222 | 11.6667 | 22.2222 | 11.6667 |
+| `8` | 28 | 6 | 7 | 22.2222 | 10.5332 | 22.2222 | 10.7937 |
+| `9` | 21 | 13 | 2 | 26.6667 | 26.6667 | 26.6667 | 26.6667 |
+| `10` | 19 | 13 | 1 | 14.4444 | 14.4444 | 14.4444 | 14.4444 |
+| `11` | 2 | 1 | 2 | 2.2222 | 1.1161 | 2.2222 | 1.1111 |
 
 ---
 
 ### 🏆 Species Champions
+#### Species `0` Champion
+- **Genome ID:** `4c3fd62e-c3a8-4f43-a06a-736ea01fb1f5`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
 #### Species `1` Champion
-- **Genome ID:** `57cbc3ae-734a-48ac-8e66-e53118b539ee`
-- **Fitness:** 21.1111
-- **Accuracy:** 21.1111
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `992b3530-1ec1-41ce-9a63-c3c381bbd83b`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `2` Champion
-- **Genome ID:** `33386dad-7030-45ae-9e94-7af687ddf080`
-- **Fitness:** 1.0759
-- **Accuracy:** 1.2658
-- **Topology:** 4 Nodes, 3 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Extract all variables present in the context and list their purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, describe its role and function within the overall task.
-> **Step 3: Node 11** *(Waits for: 12)* -> Analyze the presented text to identify and describe the spatial relationship between the variables being discussed.
-> **Step 4: Node 3** **[END]** *(Waits for: 11)* -> As a spatial analyst, determine the spatial relationship and output only the label.
-
-<br>
-
-#### Species `3` Champion
-- **Genome ID:** `1db1b9ee-7f9c-4ea5-8d80-f7f8a9a6f3e0`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `d96d713e-f50a-4381-8c6d-00d677a27f45`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `93b87b83-b106-4fcb-94cc-ac085b7540a6`
+- **Fitness:** 27.7778
+- **Accuracy:** 27.7778
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, clearly state its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Examine the provided data to determine the spatial relationship accurately.
-> **Step 3: Node 0** **[END]** *(Waits for: 8)* -> Classify the identified spatial relationship into one of the following categories: Spatial, Relative, Absolute, or None.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `66516ee4-a725-4403-b3a6-b534a0c3a7cd`
-- **Fitness:** 14.1667
-- **Accuracy:** 16.6667
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `52a1b6f5-8485-4f5f-90d9-11bb9cc1e065`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `aa89f34f-6668-4cca-b25b-64db1e9097f7`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
+#### Species `8` Champion
+- **Genome ID:** `ff3283ea-4994-4c8f-9070-352682dc6a58`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> Identify the key variables involved in this context and explain their roles within the system.
-> **Step 2: Node 4** *(Waits for: 17)* -> Analyze the text to identify the key variables and their roles within the given scenario.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `9` Champion
-- **Genome ID:** `0ebbf475-a384-4755-b90a-6d027bae3902`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
+- **Genome ID:** `ab06ad42-9707-4a6d-a5d4-d9234f2e7b12`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `d4de1fdb-4401-44cc-85cd-fbfd6b9029b3`
+- **Fitness:** 14.4444
+- **Accuracy:** 14.4444
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Using the data provided, predict the single most likely outcome and respond using exactly one word.
+
+<br>
+
+#### Species `11` Champion
+- **Genome ID:** `b58f39d5-3f93-4d63-aa62-b9ac3df08284`
+- **Fitness:** 2.2222
+- **Accuracy:** 2.2222
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 22** **[START]** -> Examine the provided data to identify key trends and patterns.
+> **Step 2: Node 21** **[END]** *(Waits for: 22)* -> Based on the analyzed data, predict the single most likely outcome.
 
 <br>
 
@@ -5786,140 +6253,130 @@ ERA run in 308.53s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 46 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 287.64s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 152.04s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 46 completed in 292.82 seconds.
+⏱️ Generation 46 completed in 156.22 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 47...
 
-⏱️ Breeding completed in 6.68 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.53 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 47: 5
+📊 Active Species count for generation 47: 7
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 47 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 7 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.00% | Best Fit: 26.6667   | 254.09s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.40% | Best Fit: 33.3333   | 112.56s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 45 | 11 | 15 | 15.5556 | 9.7242 | 15.5556 | 10.0000 |
-| `2` | 33 | 0 | 5 | 14.1667 | 8.6909 | 16.6667 | 10.2222 |
-| `3` | 42 | 3 | 13 | 26.6667 | 21.7094 | 26.6667 | 21.7094 |
-| `4` | 25 | 6 | 2 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 39 | 3 | 2 | 16.0556 | 8.0328 | 18.8889 | 9.4444 |
-| `6` | 27 | 4 | 11 | 23.3333 | 14.5094 | 23.3333 | 14.9495 |
-| `9` | 5 | 3 | 2 | 10.3889 | 10.3889 | 12.2222 | 12.2222 |
+| `0` | 35 | 34 | 13 | 28.8889 | 20.4274 | 28.8889 | 20.4274 |
+| `1` | 44 | 13 | 10 | 33.3333 | 22.6667 | 33.3333 | 22.6667 |
+| `4` | 39 | 7 | 10 | 28.8889 | 21.7778 | 28.8889 | 21.7778 |
+| `7` | 32 | 6 | 7 | 21.1111 | 8.8889 | 21.1111 | 8.8889 |
+| `8` | 29 | 7 | 3 | 22.2222 | 11.8552 | 22.2222 | 11.8519 |
+| `9` | 22 | 14 | 2 | 26.6667 | 26.6667 | 26.6667 | 26.6667 |
+| `10` | 20 | 14 | 5 | 22.2222 | 15.7778 | 22.2222 | 15.7778 |
 
 ---
 
 ### 🏆 Species Champions
+#### Species `0` Champion
+- **Genome ID:** `4ff374e6-186f-452f-a0e9-eaf816a6ad56`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
 #### Species `1` Champion
-- **Genome ID:** `2bddcefe-c329-4406-99df-97e3d1b6185c`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `3ee525e1-0938-4586-8492-63c1d13ab038`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `2` Champion
-- **Genome ID:** `6e6f3ddd-5d9b-4b4c-b52c-ce3f663a6f49`
-- **Fitness:** 14.1667
-- **Accuracy:** 16.6667
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Catalog all variables used within the context, specifying their role and function within the overall execution.
-> **Step 2: Node 4** *(Waits for: 9)* -> Determine the scope of the variables based on the provided context. Identify the key variables and their relationships within the given information. Focus on the most relevant variables and how they connect.
-> **Step 3: Node 3** **[END]** *(Waits for: 4)* -> Determine the spatial relationship described in the options and select the most appropriate label. Output only the label.
-
-<br>
-
-#### Species `3` Champion
-- **Genome ID:** `667a0e59-7652-4013-b414-70b5d93ad1bb`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `cf2939de-5a6d-418c-9a07-22b3b7f7ad1d`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+- **Genome ID:** `c86578be-aece-48a5-9b02-7b1792d48efc`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, explain its role and function within the context.
-> **Step 3: Node 8** *(Waits for: 12)* -> Examine the provided data to determine the spatial relationship accurately.
-> **Step 4: Node 0** **[END]** *(Waits for: 8)* -> Classify the identified spatial relationship into one of the following labels: ‘adjacent’, ‘connected’, ‘distant’, ‘close’.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `e3b68416-1764-41d7-b4dd-a69ccc421dd7`
-- **Fitness:** 16.0556
-- **Accuracy:** 18.8889
+#### Species `7` Champion
+- **Genome ID:** `52072884-4fca-4a9c-9149-d4ad5f56e5ad`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 6** **[START]** -> Identify the one-word spatial relationship present.
+
+<br>
+
+#### Species `8` Champion
+- **Genome ID:** `7f93623e-dd5d-455f-83b6-b55249e7e01f`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
-
-<br>
-
-#### Species `6` Champion
-- **Genome ID:** `ae1963f8-448f-47bc-98b1-a527ee023c5a`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `9` Champion
-- **Genome ID:** `bd6c8c67-efea-4999-a8f7-afd57525f603`
-- **Fitness:** 10.3889
-- **Accuracy:** 12.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `49ce4842-13c1-40eb-ae70-c62c0eb03e28`
+- **Fitness:** 26.6667
+- **Accuracy:** 26.6667
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables used in this context, and what role do they play in completing the task?
-> **Step 2: Node 2** *(Waits for: 17)* -> Define the boundaries and key elements that determine the relevance of the context.
-> **Step 3: Node 3** **[END]** *(Waits for: 2)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 9** **[START]** -> Provide the final answer. Respond using exactly one word.
+
+<br>
+
+#### Species `10` Champion
+- **Genome ID:** `a0d579cb-7807-4eb6-a9bc-b1f09c4a0838`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
+
+**Cognitive Nodes (Execution Order):**
+> **Step 1: Node 16** **[START]** -> Based on the data, predict the single most likely outcome and respond using exactly one word.
 
 <br>
 
@@ -5927,139 +6384,120 @@ ERA run in 287.64s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 47 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 254.09s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 112.56s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 47 completed in 260.78 seconds.
+⏱️ Generation 47 completed in 116.09 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 48...
 
-⏱️ Breeding completed in 5.44 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.25 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 48: 6
+📊 Active Species count for generation 48: 5
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 48 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 6 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 11.21% | Best Fit: 26.6667   | 278.70s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 16.69% | Best Fit: 33.3333   | 125.06s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 46 | 12 | 4 | 15.5556 | 14.7222 | 15.5556 | 14.7222 |
-| `2` | 34 | 1 | 10 | 17.9444 | 7.5517 | 21.1111 | 8.8182 |
-| `3` | 43 | 4 | 14 | 26.6667 | 19.6825 | 26.6667 | 19.6825 |
-| `4` | 25 | 7 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 40 | 4 | 5 | 12.2778 | 4.3504 | 14.4444 | 5.1111 |
-| `6` | 28 | 0 | 10 | 23.3333 | 15.7343 | 23.3333 | 16.6667 |
-| `9` | 6 | 4 | 6 | 11.3333 | 9.1296 | 13.3333 | 10.7407 |
+| `0` | 36 | 35 | 11 | 28.8889 | 20.3030 | 28.8889 | 20.3030 |
+| `1` | 45 | 14 | 13 | 33.3333 | 25.9829 | 33.3333 | 25.9829 |
+| `3` | 34 | 7 | 1 | 8.8889 | 8.8889 | 8.8889 | 8.8889 |
+| `4` | 40 | 8 | 14 | 30.0000 | 19.0476 | 30.0000 | 19.0476 |
+| `7` | 33 | 7 | 4 | 21.1111 | 8.6136 | 21.1111 | 8.6111 |
+| `8` | 30 | 8 | 7 | 22.2222 | 13.8016 | 22.2222 | 13.9683 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `55b85c20-e799-41a3-a149-f67d4fc930b4`
-- **Fitness:** 15.5556
-- **Accuracy:** 15.5556
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `db984d03-6cc2-4519-91bb-df73b02cd61a`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `e5e10558-ae60-442b-8e33-81595143d2e5`
-- **Fitness:** 17.9444
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `a75b8283-1ab8-4e3b-8f2a-e4e42a29b2dc`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Extract all variables from the context and list their purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, explain its role and function within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `0bb0a398-2c3b-49bf-a4b0-fe0d92a696eb`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `f6ff303d-c515-40a0-aed8-4609dc77925a`
+- **Fitness:** 8.8889
+- **Accuracy:** 8.8889
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 12** **[START]** -> Describe the spatial arrangement of the entities and label it accordingly.
+> **Step 2: Node 6** *(Waits for: 12)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Analyze the data. Identify the relationship type. Provide the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `b8ce4c87-0515-4320-8095-e3da24698390`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `c8b8b521-3257-4e9f-9af9-77475713fc02`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> List all variables used in the context, detailing their role and function within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Examine the provided data to determine the spatial relationship accurately.
-> **Step 3: Node 0** **[END]** *(Waits for: 8)* -> Classify the identified spatial relationship into one of the following categories: Spatial, Temporal, or No Relation.
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `2fd887dc-ed02-4c8e-9c85-0c89c88021b9`
-- **Fitness:** 12.2778
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `2870dae5-3a39-4a06-baf1-d447221ab6fe`
+- **Fitness:** 21.1111
+- **Accuracy:** 21.1111
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 6** **[START]** -> Identify the one-word spatial relationship present.
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `e79f8e19-f1d9-43d7-90df-143f79c4b9d3`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
-- **Topology:** 2 Nodes, 1 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
-
-<br>
-
-#### Species `9` Champion
-- **Genome ID:** `31df54bd-2997-453e-b65c-f1c25e367d68`
-- **Fitness:** 11.3333
-- **Accuracy:** 13.3333
+#### Species `8` Champion
+- **Genome ID:** `6e64d10f-4f47-4062-b4c6-25d6bcffc8ab`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
 - **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables used in this context, and what role do they play in completing the task?
-> **Step 2: Node 2** *(Waits for: 17)* -> Define the specific scope of the analysis and specify the key elements or data points that should be prioritized.
-> **Step 3: Node 3** **[END]** *(Waits for: 2)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
@@ -6067,139 +6505,119 @@ ERA run in 254.09s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 48 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 278.70s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 125.06s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 48 completed in 284.14 seconds.
+⏱️ Generation 48 completed in 128.32 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 49...
 
-⏱️ Breeding completed in 5.68 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.79 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 49: 6
+📊 Active Species count for generation 49: 5
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 49 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 6 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 10.91% | Best Fit: 26.6667   | 309.50s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 14.79% | Best Fit: 33.3333   | 193.79s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 47 | 13 | 9 | 16.6667 | 10.4270 | 16.6667 | 11.1111 |
-| `2` | 35 | 2 | 9 | 17.9444 | 11.6482 | 21.1111 | 13.7037 |
-| `3` | 44 | 5 | 12 | 26.6667 | 20.7416 | 26.6667 | 20.7407 |
-| `4` | 25 | 8 | 1 | 1.8889 | 1.8889 | 2.2222 | 2.2222 |
-| `5` | 41 | 5 | 2 | 12.2778 | 6.1439 | 14.4444 | 7.2222 |
-| `6` | 29 | 1 | 10 | 23.3333 | 12.8919 | 23.3333 | 12.8889 |
-| `9` | 7 | 5 | 7 | 14.1667 | 6.4805 | 16.6667 | 7.6190 |
+| `0` | 37 | 36 | 14 | 28.8889 | 21.7460 | 28.8889 | 21.7460 |
+| `1` | 45 | 0 | 3 | 33.3333 | 33.3333 | 33.3333 | 33.3333 |
+| `3` | 35 | 8 | 13 | 23.3333 | 9.8811 | 23.3333 | 10.0855 |
+| `4` | 41 | 9 | 13 | 30.0000 | 19.0598 | 30.0000 | 19.0598 |
+| `7` | 34 | 8 | 5 | 22.2222 | 9.3353 | 22.2222 | 9.3333 |
+| `8` | 31 | 9 | 2 | 20.0000 | 15.0000 | 20.0000 | 15.0000 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `b18e87c2-5334-40a9-b87d-fafb4ecf9fbb`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `cc4de4ea-79d6-4f36-9c65-931310105100`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `41be6c54-5c0d-4c23-98cf-f34ba44b6b5c`
-- **Fitness:** 17.9444
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `f4629fd9-bd7b-4d89-9dd2-4487ad534465`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Extract all variables from the context and list their purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, explain its role and function within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `de08847e-092c-4a58-a46f-7e96af0eb9b2`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `48d47b3a-f947-4b01-882a-d74c8f50b39e`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `28d931d3-5044-4dd8-b2ba-6cd62c563d43`
-- **Fitness:** 1.8889
-- **Accuracy:** 2.2222
-- **Topology:** 3 Nodes, 2 Enabled Connections
+- **Genome ID:** `6db01a04-3070-4337-a7a4-c26af18cbfbe`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 4** *(Waits for: 9)* -> Analyze each variable within the context and categorize them based on their role or function within the larger process.
-> **Step 3: Node 0** **[END]** *(Waits for: 4)* -> What single word describes the spatial relationship?
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `81c20a17-54a5-460a-acfe-36ee309cf0c0`
-- **Fitness:** 12.2778
-- **Accuracy:** 14.4444
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `4cda8318-6350-4902-801f-b88842c9055c`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `f9d66581-3188-4349-987d-0d759d639fd9`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
+#### Species `8` Champion
+- **Genome ID:** `4e73e857-cea5-425f-b11b-9550b2ca55d5`
+- **Fitness:** 20.0000
+- **Accuracy:** 20.0000
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
-
-<br>
-
-#### Species `9` Champion
-- **Genome ID:** `113768f5-3443-415e-8202-a538febccd75`
-- **Fitness:** 14.1667
-- **Accuracy:** 16.6667
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables used in this context, and what role do they play in completing the task?
-> **Step 2: Node 2** *(Waits for: 17)* -> Clarify the boundaries of the analysis and identify the relevant elements to focus on.
-> **Step 3: Node 3** **[END]** *(Waits for: 2)* -> Determine the spatial relationship based on the data provided and output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial arrangement of the entities and describe the relationship between them. Provide a clear and concise description of the connection.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
@@ -6207,140 +6625,119 @@ ERA run in 278.70s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 49 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 309.50s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 193.79s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 49 completed in 315.19 seconds.
+⏱️ Generation 49 completed in 197.59 seconds.
 
 ------------------------------
 
 🧬 Speciating and Breeding Generation 50...
 
-⏱️ Breeding completed in 5.36 seconds. Generated 50 offspring.
+⏱️ Breeding completed in 3.77 seconds. Generated 50 offspring.
 
-📊 Active Species count for generation 50: 7
+📊 Active Species count for generation 50: 6
 
 🌡️ Current Compatibility Threshold: 0.15
 
 🧪 Fetching new 90 problem pool and evaluating 50 offspring...
 
 # 🧬 Generation 50 Report
-**Active Species:** 7 | **Global Best Fitness:** 26.6667
+**Active Species:** 6 | **Global Best Fitness:** 33.3333
 
 ---
 
 ### 📊 Macro Performance
 | Engine | Accuracy | Fitness | Exec Time |
 | :----- | :------: | :-----: | :-------: |
-| **ERA (Population)**   | Best Acc: 26.67% / Avg Acc: 12.44% | Best Fit: 26.6667   | 260.22s |
-| **Zero-Shot Baseline** | Acc: 11.11%                       | Fit: 11.1111 | 0.74s |
-| **Few-Shot Baseline**  | Acc: 14.44%                       | Fit: 14.4444 | 1.10s |
+| **ERA (Population)**   | Best Acc: 33.33% / Avg Acc: 15.06% | Best Fit: 33.3333   | 190.32s |
+| **Zero-Shot Baseline** | Acc: 15.56%                       | Fit: 15.5556 | 0.56s |
+| **Few-Shot Baseline**  | Acc: 17.78%                       | Fit: 17.7778 | 0.89s |
 
 ---
 
 ### 🌍 Ecological Overview
 | Species ID | Age | Stagnation | Members | Best Fitness | Avg Fitness |
 | :--------: | :-: | :--------: | :-----: | :----------: | :---------: |
-| `1` | 48 | 14 | 7 | 16.6667 | 11.3348 | 16.6667 | 11.9048 |
-| `2` | 36 | 3 | 9 | 17.9444 | 10.4033 | 21.1111 | 12.0988 |
-| `3` | 45 | 6 | 14 | 26.6667 | 19.4459 | 26.6667 | 19.4444 |
-| `4` | 26 | 9 | 1 | 0.0100 | 0.0100 | 0.0000 | 0.0000 |
-| `5` | 42 | 6 | 6 | 15.1111 | 6.7719 | 17.7778 | 7.9630 |
-| `6` | 30 | 2 | 1 | 7.5556 | 7.5556 | 8.8889 | 8.8889 |
-| `9` | 8 | 6 | 12 | 23.3333 | 17.0370 | 23.3333 | 17.5926 |
+| `0` | 38 | 37 | 9 | 28.8889 | 20.6173 | 28.8889 | 20.6173 |
+| `1` | 46 | 1 | 11 | 33.3333 | 25.4545 | 33.3333 | 25.4545 |
+| `3` | 36 | 9 | 6 | 23.3333 | 14.2600 | 23.3333 | 14.6296 |
+| `4` | 42 | 10 | 10 | 30.0000 | 21.0000 | 30.0000 | 21.0000 |
+| `7` | 35 | 9 | 9 | 22.2222 | 7.5320 | 22.2222 | 7.5309 |
+| `8` | 32 | 10 | 5 | 18.8889 | 11.1131 | 18.8889 | 11.1111 |
 
 ---
 
 ### 🏆 Species Champions
-#### Species `1` Champion
-- **Genome ID:** `658496d7-84b9-4ddf-8aa9-38507e7bddda`
-- **Fitness:** 16.6667
-- **Accuracy:** 16.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+#### Species `0` Champion
+- **Genome ID:** `34b48ea9-bb44-492e-a77b-b9a389f54716`
+- **Fitness:** 28.8889
+- **Accuracy:** 28.8889
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 1** **[START]** -> Analyze the provided context and extract the specific variables needed for the final execution. Clearly list each variable and its purpose.
-> **Step 2: Node 3** **[END]** *(Waits for: 1)* -> Determine the spatial relation. Analyze the provided options and select the most appropriate label. Output only the label.
+> **Step 1: Node 19** **[START]** -> Provide the final answer. Respond using exactly one word.
 
 <br>
 
-#### Species `2` Champion
-- **Genome ID:** `894237d9-3ce3-460c-93a2-c9d9a7664151`
-- **Fitness:** 17.9444
-- **Accuracy:** 21.1111
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `1` Champion
+- **Genome ID:** `b4670db6-87cc-457a-ae7a-d1a343ab73da`
+- **Fitness:** 33.3333
+- **Accuracy:** 33.3333
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Extract all variables from the context and list their purpose.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each variable, explain its role and function within the overall task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 0** **[START]** -> As a spatial analyst, state only the one spatial relation label.
 
 <br>
 
 #### Species `3` Champion
-- **Genome ID:** `c72d5e3c-9645-4080-9973-4d9e4b299d91`
-- **Fitness:** 26.6667
-- **Accuracy:** 26.6667
-- **Topology:** 2 Nodes, 1 Enabled Connections
+- **Genome ID:** `30357de6-238a-40ac-bba3-216166f0a5b7`
+- **Fitness:** 23.3333
+- **Accuracy:** 23.3333
+- **Topology:** 3 Nodes, 2 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context, detailing their purpose within the overall task.
-> **Step 2: Node 3** **[END]** *(Waits for: 9)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 11** **[START]** -> Describe the spatial relationship between the entities and label it appropriately.
+> **Step 2: Node 6** *(Waits for: 11)* -> Determine the connection between the entities based on their spatial positioning within the text. Focus on proximity and relative positioning.
+> **Step 3: Node 14** **[END]** *(Waits for: 6)* -> Examine the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
 #### Species `4` Champion
-- **Genome ID:** `018a31e2-267a-452c-9e85-5972044afaba`
-- **Fitness:** 0.0100
-- **Accuracy:** 0.0000
-- **Topology:** 4 Nodes, 3 Enabled Connections
+- **Genome ID:** `af181a29-6fdd-44d6-981e-6a5686d35630`
+- **Fitness:** 30.0000
+- **Accuracy:** 30.0000
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Thoroughly examine the provided context and list all variables present, noting their role and function within the overall task.
-> **Step 2: Node 12** *(Waits for: 9)* -> For each identified variable, provide a concise description of its purpose and how it contributes to the completion of the task.
-> **Step 3: Node 4** *(Waits for: 12)* -> Analyze each variable within the context and categorize them based on their role or function within the larger process.
-> **Step 4: Node 0** **[END]** *(Waits for: 4)* -> What single word describes the spatial relationship?
+> **Step 1: Node 4** **[START]** -> Identify the spatial relation. Analyze the data to determine the relationship between entities or elements. Respond with exactly one word.
 
 <br>
 
-#### Species `5` Champion
-- **Genome ID:** `cd349204-9212-4934-af1e-915f0abf90b0`
-- **Fitness:** 15.1111
-- **Accuracy:** 17.7778
-- **Topology:** 3 Nodes, 2 Enabled Connections
+#### Species `7` Champion
+- **Genome ID:** `3951feee-c731-456f-a59c-a98c781d90ce`
+- **Fitness:** 22.2222
+- **Accuracy:** 22.2222
+- **Topology:** 1 Nodes, 0 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 9** **[START]** -> Identify and list all variables present in the context. For each variable, detail its purpose within the overall task.
-> **Step 2: Node 8** *(Waits for: 9)* -> Describe the spatial arrangement or positioning of the variables.
-> **Step 3: Node 3** **[END]** *(Waits for: 8)* -> Determine the spatial relation. Analyze the provided data to identify the spatial relationship accurately. Output only the label.
+> **Step 1: Node 6** **[START]** -> What one-word spatial relationship exists?
 
 <br>
 
-#### Species `6` Champion
-- **Genome ID:** `79e65dfa-e5f1-4cd3-a8ff-d7f9ea4380d3`
-- **Fitness:** 7.5556
-- **Accuracy:** 8.8889
-- **Topology:** 3 Nodes, 2 Enabled Connections
-
-**Cognitive Nodes (Execution Order):**
-> **Step 1: Node 19** **[START]** -> Perform a thorough contextual analysis of the provided text, identifying and classifying all variables present. For each variable, explain its specific purpose within the overall task of understanding and interpreting the text's meaning and implications.
-> **Step 2: Node 12** *(Waits for: 19)* -> Describe the purpose or function of each variable used in the task.
-> **Step 3: Node 3** **[END]** *(Waits for: 12)* -> As a spatial analyst, determine the spatial relation and output only the label.
-
-<br>
-
-#### Species `9` Champion
-- **Genome ID:** `be076b44-6844-4790-8563-5818dbf9fb40`
-- **Fitness:** 23.3333
-- **Accuracy:** 23.3333
+#### Species `8` Champion
+- **Genome ID:** `036f12d6-2696-470e-baf6-787e330d5f65`
+- **Fitness:** 18.8889
+- **Accuracy:** 18.8889
 - **Topology:** 2 Nodes, 1 Enabled Connections
 
 **Cognitive Nodes (Execution Order):**
-> **Step 1: Node 17** **[START]** -> What are the key variables involved in this context, and what role do they play?
-> **Step 2: Node 3** **[END]** *(Waits for: 17)* -> As a spatial analyst, determine the spatial relation and output only the label.
+> **Step 1: Node 11** **[START]** -> Identify the spatial arrangement of the entities and describe the relationship between them. Provide a clear and concise description of the connection.
+> **Step 2: Node 14** **[END]** *(Waits for: 11)* -> Analyze the data and identify the relationship type, providing the final answer using exactly one word.
 
 <br>
 
@@ -6348,19 +6745,19 @@ ERA run in 309.50s. with 26.67% accuracy, 26.67 best fitness.
 ====================================================================
 📊 Generation 50 Summary:
 
-Baseline Zero-Shot run in 0.74s with 11.11% accuracy & 11.11 fitness.
+Baseline Zero-Shot run in 0.56s with 15.56% accuracy & 15.56 fitness.
 
-Baseline Few-Shots run in 1.10s with 14.44% accuracy & 14.44 fitness.
+Baseline Few-Shots run in 0.89s with 17.78% accuracy & 17.78 fitness.
 
-ERA run in 260.22s. with 26.67% accuracy, 26.67 best fitness.
+ERA run in 190.32s. with 33.33% accuracy, 33.33 best fitness.
 
-⏱️ Generation 50 completed in 265.59 seconds.
+⏱️ Generation 50 completed in 194.09 seconds.
 
 ------------------------------
 
 --- Evolution Finished ---
 
-🏆 Final Best Accuracy: 26.6667
+🏆 Final Best Accuracy: 33.3333
 
 --- Initializing ERA Best ---
 
@@ -6375,44 +6772,44 @@ Starting Baseline evaluation with 45 concurrent workers...
 
 ==================================================
 
-Execution Time: 231.58 seconds
+Execution Time: 40.64 seconds
 
 Total Problems Evaluated: 5000
 
 
-Level 01 Hops: Accuracy 05.20% (26/500)
+Level 01 Hops: Accuracy 00.00% (0/500)
 
-Level 02 Hops: Accuracy 05.00% (25/500)
+Level 02 Hops: Accuracy 00.00% (0/500)
 
-Level 03 Hops: Accuracy 05.60% (28/500)
+Level 03 Hops: Accuracy 00.00% (0/500)
 
-Level 04 Hops: Accuracy 03.00% (15/500)
+Level 04 Hops: Accuracy 00.00% (0/500)
 
-Level 05 Hops: Accuracy 03.40% (17/500)
+Level 05 Hops: Accuracy 00.00% (0/500)
 
-Level 06 Hops: Accuracy 05.00% (25/500)
+Level 06 Hops: Accuracy 00.00% (0/500)
 
-Level 07 Hops: Accuracy 03.60% (18/500)
+Level 07 Hops: Accuracy 00.00% (0/500)
 
-Level 08 Hops: Accuracy 02.60% (13/500)
+Level 08 Hops: Accuracy 00.00% (0/500)
 
-Level 09 Hops: Accuracy 04.40% (22/500)
+Level 09 Hops: Accuracy 00.00% (0/500)
 
-Level 10 Hops: Accuracy 04.20% (21/500)
-
---------------------------------------------------
-
-Overall Dataset Accuracy: 4.20%
-
-Overall Average Fitness:  0.0420
+Level 10 Hops: Accuracy 00.00% (0/500)
 
 --------------------------------------------------
 
-Average Answer Length:    2.10 words
+Overall Dataset Accuracy: 0.00%
 
-Exactly 1-Word Answers:   3060 (61.2%)
+Overall Average Fitness:  0.0000
 
-Exactly 2-Word Answers:   453 (9.1%)
+--------------------------------------------------
+
+Average Answer Length:    1.00 words
+
+Exactly 1-Word Answers:   4998 (100.0%)
+
+Exactly 2-Word Answers:   1 (0.0%)
 
 ==================================================
 
