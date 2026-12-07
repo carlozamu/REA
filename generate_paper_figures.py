@@ -241,93 +241,133 @@ def plot_transfer_matrix():
 # 5. Evolved Topologies & Step Count Contrast (Replaces Placeholder Figure 5)
 # ==============================================================================
 def plot_evolved_topologies():
-    print("Generating fig_evolved_topologies (replaces Figure 5 placeholder)...")
-    # Dual-panel figure:
-    # Panel (a): Step-Count Distribution (CLUTRR vs StepGame)
-    # Panel (b): Visual Motif Architecture (CLUTRR 3-stage vs StepGame 1/2-stage)
-    fig = plt.figure(figsize=(7.1, 3.2), dpi=300)
-    
-    # Subplot A: Step count bar chart
-    ax_a = fig.add_axes([0.08, 0.16, 0.36, 0.74])
+    print("Generating fig_evolved_topologies...")
+    fig = plt.figure(figsize=(14, 7.5), dpi=300, facecolor="white")
+    grid = fig.add_gridspec(1, 2, width_ratios=(1, 1.8), wspace=0.24)
 
-    step_categories = ['1 Step\n(Single)', '2 Steps\n(Pair)', '3 Steps\n(Pipeline)', '4 Steps\n(Deep)']
-    # Data:
-    # CLUTRR (Gemma 1B): 4 (1-step), 15 (2-step), 13 (3-step), 1 (4-step)
-    # StepGame (Gemma 1B): 10 (1-step), 17 (2-step), 5 (3-step), 1 (4-step)
-    clutrr_pct = [4/33 * 100, 15/33 * 100, 13/33 * 100, 1/33 * 100]
-    stepgame_pct = [10/33 * 100, 17/33 * 100, 5/33 * 100, 1/33 * 100]
-
+    # Champion step-count distribution from the archived 33-run experiment set.
+    ax_a = fig.add_subplot(grid[0, 0])
+    step_categories = ["1 node", "2 nodes", "3 nodes", "4 nodes"]
+    clutrr_pct = np.array([4, 15, 13, 1]) / 33 * 100
+    stepgame_pct = np.array([10, 17, 5, 1]) / 33 * 100
     x = np.arange(len(step_categories))
-    width = 0.36
+    width = 0.34
 
-    rects1 = ax_a.bar(x - width/2, clutrr_pct, width, label='CLUTRR (Kinship)', color='#3182ce', edgecolor='#1a365d')
-    rects2 = ax_a.bar(x + width/2, stepgame_pct, width, label='StepGame (Spatial)', color='#38a169', edgecolor='#1c4532')
+    bars_clutrr = ax_a.bar(
+        x - width / 2, clutrr_pct, width, label="CLUTRR (kinship)",
+        color="#3182ce", edgecolor="#1a365d", linewidth=0.8,
+    )
+    bars_stepgame = ax_a.bar(
+        x + width / 2, stepgame_pct, width, label="StepGame (spatial)",
+        color="#38a169", edgecolor="#1c4532", linewidth=0.8,
+    )
 
-    for r in rects1:
-        h = r.get_height()
-        ax_a.text(r.get_x() + r.get_width()/2., h + 1.0, f"{h:.0f}%", ha='center', va='bottom', fontsize=6.8)
-    for r in rects2:
-        h = r.get_height()
-        ax_a.text(r.get_x() + r.get_width()/2., h + 1.0, f"{h:.0f}%", ha='center', va='bottom', fontsize=6.8, color='#1c4532', fontweight='bold')
+    for bars, color, x_offset in (
+        (bars_clutrr, "#1a365d", -0.07),
+        (bars_stepgame, "#1c4532", 0.07),
+    ):
+        for bar in bars:
+            value = bar.get_height()
+            ax_a.text(
+                bar.get_x() + bar.get_width() / 2 + x_offset, value + 1.2,
+                f"{value:.0f}%", ha="center", va="bottom",
+                fontsize=10, color=color, fontweight="bold",
+            )
 
-    ax_a.set_ylabel('% of Evolved Champions (33 runs)', fontsize=8)
-    ax_a.set_title('(a) Champion Complexity Distribution', fontsize=8.5, fontweight='bold', pad=5)
+    ax_a.set_title("Champion complexity (33 runs)", fontsize=16, fontweight="bold", pad=14)
+    ax_a.set_ylabel("Evolved champions (%)", fontsize=13)
     ax_a.set_xticks(x)
-    ax_a.set_xticklabels(step_categories, fontsize=7.2)
-    ax_a.set_ylim(0, 60)
-    ax_a.grid(axis='y', linestyle='--', alpha=0.4, color='#cccccc')
-    ax_a.tick_params(axis='y', labelsize=7.5)
-    ax_a.legend(fontsize=6.8, loc='upper right', framealpha=0.9)
+    ax_a.set_xticklabels(step_categories, fontsize=11)
+    ax_a.tick_params(axis="y", labelsize=11)
+    ax_a.set_ylim(0, 62)
+    ax_a.grid(axis="y", linestyle="--", alpha=0.35, color="#9ca3af")
+    ax_a.set_axisbelow(True)
+    ax_a.legend(fontsize=11, loc="upper right", frameon=True, framealpha=0.95)
+    ax_a.spines["top"].set_visible(False)
+    ax_a.spines["right"].set_visible(False)
 
-    # Subplot B: Architecture Schematic & Cascade Explanation
-    ax_b = fig.add_axes([0.48, 0.08, 0.49, 0.86])
-    ax_b.axis('off')
-    ax_b.set_title('(b) Evolved Cognitive Motifs & Transmission Trade-Off', fontsize=8.5, fontweight='bold', pad=8)
+    # Motif examples are laid out on a larger panel to keep labels readable.
+    ax_b = fig.add_subplot(grid[0, 1])
+    ax_b.set_xlim(0, 1)
+    ax_b.set_ylim(0, 1)
+    ax_b.axis("off")
+    ax_b.set_title("Representative evolved reasoning graphs", fontsize=16, fontweight="bold", pad=14)
 
-    # Box styles
-    def draw_box(x, y, w, h, title, role, color, border_color):
-        rect = patches.FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.015",
-                                     facecolor=color, edgecolor=border_color, linewidth=1.2, zorder=2)
+    def draw_box(x, y, w, h, title, role, fill, border, title_size=11.5, role_size=10.5):
+        rect = patches.FancyBboxPatch(
+            (x, y), w, h, boxstyle="round,pad=0.012,rounding_size=0.02",
+            transform=ax_b.transAxes, facecolor=fill, edgecolor=border,
+            linewidth=1.5, zorder=2,
+        )
         ax_b.add_patch(rect)
-        ax_b.text(x + w/2, y + h*0.65, title, ha='center', va='center', fontsize=6.6, fontweight='bold', color='#111111', zorder=3)
-        ax_b.text(x + w/2, y + h*0.3, role, ha='center', va='center', fontsize=5.8, color='#444444', zorder=3)
+        ax_b.text(
+            x + w / 2, y + h * 0.67, title, transform=ax_b.transAxes,
+            ha="center", va="center", fontsize=title_size, fontweight="bold",
+            color="#111827", zorder=3,
+        )
+        ax_b.text(
+            x + w / 2, y + h * 0.29, role, transform=ax_b.transAxes,
+            ha="center", va="center", fontsize=role_size, color="#374151",
+            zorder=3,
+        )
 
-    # 1. CLUTRR Motif
-    ax_b.text(0.01, 0.90, "CLUTRR Multi-Step Motif (Synthesizes 3 Stages):", fontsize=7.0, fontweight='bold', color='#2b6cb0')
-    draw_box(0.01, 0.72, 0.28, 0.14, "Node 1 [START]", "Variable Extraction", "#ebf8ff", "#3182ce")
-    draw_box(0.35, 0.72, 0.28, 0.14, "Node 5 [MID]", "Relational Alignment", "#ebf8ff", "#3182ce")
-    draw_box(0.69, 0.72, 0.28, 0.14, "Node 2 [END]", "Kinship Grounding", "#ebf8ff", "#3182ce")
+    ax_b.text(
+        0.02, 0.91, "CLUTRR: three-stage reasoning motif",
+        transform=ax_b.transAxes, fontsize=13, fontweight="bold", color="#2b6cb0",
+    )
+    box_y, box_h = 0.72, 0.14
+    for x_box, title, role in (
+        (0.02, "Node 1 [START]", "Variable extraction"),
+        (0.355, "Node 5 [MID]", "Relational alignment"),
+        (0.69, "Node 2 [END]", "Kinship grounding"),
+    ):
+        draw_box(x_box, box_y, 0.28, box_h, title, role, "#ebf8ff", "#3182ce")
+    for x_start, x_end in ((0.305, 0.345), (0.64, 0.68)):
+        ax_b.annotate(
+            "", xy=(x_end, box_y + box_h / 2), xytext=(x_start, box_y + box_h / 2),
+            xycoords="axes fraction", arrowprops={"arrowstyle": "->", "color": "#3182ce", "lw": 1.8},
+        )
 
-    ax_b.annotate('', xy=(0.34, 0.79), xytext=(0.30, 0.79),
-                 arrowprops=dict(arrowstyle="->", color="#3182ce", lw=1.2))
-    ax_b.annotate('', xy=(0.68, 0.79), xytext=(0.64, 0.79),
-                 arrowprops=dict(arrowstyle="->", color="#3182ce", lw=1.2))
+    ax_b.plot([0.02, 0.98], [0.63, 0.63], transform=ax_b.transAxes, color="#d1d5db", lw=1.2)
+    ax_b.text(
+        0.02, 0.55, "StepGame: compact motifs (82% use at most two nodes)",
+        transform=ax_b.transAxes, fontsize=13, fontweight="bold", color="#276749",
+    )
 
-    # Divider
-    ax_b.plot([0.0, 0.99], [0.63, 0.63], color='#e2e8f0', lw=1.0)
+    ax_b.text(
+        0.02, 0.45, "Single node (10 runs won)",
+        transform=ax_b.transAxes, fontsize=11.5, fontweight="bold", color="#2d3748",
+    )
+    draw_box(0.02, 0.27, 0.41, 0.15, "Node 0 [START + END]", "Spatial analysis and parsing", "#f0fff4", "#38a169")
 
-    # 2. StepGame Motif
-    ax_b.text(0.01, 0.54, "StepGame Streamlined Motifs (82% use ≤ 2 Steps):", fontsize=7.0, fontweight='bold', color='#276749')
-    
-    # 1-node winner
-    ax_b.text(0.01, 0.44, "• Single-Node (10 runs won)", fontsize=6.1, fontweight='bold', color='#2d3748')
-    draw_box(0.01, 0.27, 0.42, 0.14, "Node 0 [START+END]", "Direct Spatial Analyst & Parser", "#f0fff4", "#38a169")
+    ax_b.text(
+        0.52, 0.45, "Two-node pipeline (17 runs won)",
+        transform=ax_b.transAxes, fontsize=11.5, fontweight="bold", color="#2d3748",
+    )
+    draw_box(0.52, 0.27, 0.205, 0.15, "Node 15 [START]", "Entity filtering", "#f0fff4", "#38a169", title_size=9.5, role_size=9.5)
+    draw_box(0.775, 0.27, 0.205, 0.15, "Node 0 [END]", "Spatial resolution", "#f0fff4", "#38a169", title_size=9.5, role_size=9.5)
+    ax_b.annotate(
+        "", xy=(0.765, 0.345), xytext=(0.73, 0.345), xycoords="axes fraction",
+        arrowprops={"arrowstyle": "->", "color": "#38a169", "lw": 1.8},
+    )
 
-    # 2-node winner
-    ax_b.text(0.50, 0.44, "• Two-Node Pipeline (17 runs won)", fontsize=6.1, fontweight='bold', color='#2d3748')
-    draw_box(0.50, 0.27, 0.22, 0.14, "Node 15 [START]", "Entity Filtering", "#f0fff4", "#38a169")
-    draw_box(0.77, 0.27, 0.22, 0.14, "Node 0 [END]", "Spatial Resolver", "#f0fff4", "#38a169")
-    ax_b.annotate('', xy=(0.76, 0.34), xytext=(0.73, 0.34),
-                 arrowprops=dict(arrowstyle="->", color="#38a169", lw=1.2))
-
-    # Telephone effect explanation box
-    callout = patches.FancyBboxPatch((0.01, 0.02), 0.96, 0.19, boxstyle="round,pad=0.01",
-                                    facecolor='#fffaf0', edgecolor='#dd6b20', linewidth=1.0, zorder=2)
+    callout = patches.FancyBboxPatch(
+        (0.02, 0.035), 0.96, 0.155, boxstyle="round,pad=0.012,rounding_size=0.02",
+        transform=ax_b.transAxes, facecolor="#fffaf0", edgecolor="#dd6b20",
+        linewidth=1.2, zorder=2,
+    )
     ax_b.add_patch(callout)
-    ax_b.text(0.49, 0.13, "Cascading Distortion Trade-Off ('Telephone without Cables' Effect):",
-              ha='center', va='center', fontsize=6.2, fontweight='bold', color='#9c4221', zorder=3)
-    ax_b.text(0.49, 0.06, "In spatial tracking, multi-pass prompts risk relative direction drift across passes in 1B SLMs.\nEvolution actively prunes redundant nodes, favoring compact 1- or 2-stage topologies.",
-              ha='center', va='center', fontsize=5.5, color='#7b341e', zorder=3)
+    ax_b.text(
+        0.5, 0.145, "StepGame transmission trade-off",
+        transform=ax_b.transAxes, ha="center", va="center", fontsize=11.5,
+        fontweight="bold", color="#9c4221", zorder=3,
+    )
+    ax_b.text(
+        0.5, 0.072,
+        "Multiple reasoning passes can compound relative-direction errors;\nevolution favors compact motifs.",
+        transform=ax_b.transAxes, ha="center", va="center", fontsize=10.5,
+        color="#7b341e", zorder=3,
+    )
 
     pdf_path = os.path.join(OUTPUT_DIR, "fig_evolved_topologies.pdf")
     png_path = os.path.join(OUTPUT_DIR, "fig_evolved_topologies.png")
