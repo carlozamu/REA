@@ -1,14 +1,14 @@
 aiohttp
-Data
-datasets
+# Data/CLUTRR/clutrr.py uses trust_remote_code, removed in Datasets 4.0.
+datasets<4
 matplotlib
 numpy
 pandas
 pytest
 rapidfuzz
-scikit_learn
+scikit-learn
 scipy
-sentence_transformers
+sentence-transformers
 torch
 tqdm
 transformers

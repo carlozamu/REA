@@ -1,0 +1,40 @@
+services:
+  llm-server:
+    image: vllm/vllm-openai-rocm:latest
+    container_name: llm-server-era
+    restart: unless-stopped
+    init: true
+    stop_signal: SIGTERM
+    stop_grace_period: 30s
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/root/.cache/huggingface
+    env_file:
+      - .env
+    environment:
+      - HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN}
+      - HF_HUB_OFFLINE=0
+      - TRANSFORMERS_OFFLINE=0
+    devices:
+      - /dev/kfd
+      - /dev/dri
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined
+    group_add:
+      - video
+      - render
+    ipc: host
+    command: >
+      ${ACTIVE_MODEL}
+      --gpu-memory-utilization ${GPU_MEM_UTIL}
+      --max-model-len ${MAX_LEN}
+      --max-num-seqs ${MAX_NUM_SEQS}
+      --dtype bfloat16
+      --trust-remote-code
+      --host 0.0.0.0
+      --port 8000
+      --no-enable-prefix-caching
+      --language-model-only
