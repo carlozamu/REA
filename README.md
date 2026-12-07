@@ -1,6 +1,10 @@
 # ERA: Evolving Reasoning Agents
 
-**Paper:** “ERA: Evolving Reasoning Agents,” *IEEE Transactions on Evolutionary Computation*, vol. 30, no. 1, 2026.
+[![Conference: GECCO 2027](https://img.shields.io/badge/Conference-GECCO_2027-0A66C2)](https://gecco-2027.sigevo.org/Call+for+Papers)
+[![Submission: Main conference](https://img.shields.io/badge/Submission-Main_Conference-008272)](https://gecco-2027.sigevo.org/Call+for+Papers)
+[![Status: Planned](https://img.shields.io/badge/Status-Planned-E69500)](https://gecco-2027.sigevo.org/Important+Dates)
+
+**Planned submission:** “ERA: Evolving Reasoning Agents,” GECCO 2027 main conference.
 
 **Authors:** Filippo Adami, Edoardo Di Tommaso, Erik Nielsen, Stefano Genetti, Alessandro De Vidi, Carlo Zamuner and Giovanni Iacca.
 
@@ -191,18 +195,7 @@ Run IDs do not seed the evolutionary process. Keeping the same subset files pres
 
 ## Citation
 
-If you use this code, please cite the paper:
-
-```bibtex
-@article{adami2026era,
-  title   = {ERA: Evolving Reasoning Agents},
-  author  = {Filippo Adami, Edoardo Di Tommaso, Erik Nielsen, Stefano Genetti, Alessandro De Vidi, Carlo Zamuner and Giovanni Iacca},
-  journal = {IEEE Transactions on Evolutionary Computation},
-  volume  = {30},
-  number  = {1},
-  year    = {2026}
-}
-```
+The manuscript is planned for submission to GECCO 2027. A publication citation and DOI will be added if it is accepted and published.
 
 ## License
 
